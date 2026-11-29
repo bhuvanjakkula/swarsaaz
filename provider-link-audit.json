@@ -1,0 +1,2622 @@
+{
+  "checkedAt": "2026-11-06T17:31:34.290181+00:00",
+  "records": 1655,
+  "structuralIssues": [],
+  "metadataOnly": 1265,
+  "videoLinked": 113,
+  "playlistLinked": 277,
+  "duplicateGroups": [
+    [
+      "seed-1",
+      "mb-f0e5a1dd-c7ff-4c95-a347-ae01fb52dbcb"
+    ],
+    [
+      "mb-25e1cbb9-054a-404d-aafe-a6426f4cebaf",
+      "mb-6c3757bd-8085-4791-b6c3-b14190687b11"
+    ],
+    [
+      "mb-a96d8f1a-7acf-4d55-9abd-5cae77eab78c",
+      "mb-8b5990ab-e54e-49d9-a016-7b88e44a1e32"
+    ],
+    [
+      "mb-3ae6296a-8498-4627-96ec-8a782ee55dd0",
+      "mb-0f9be209-5057-49a7-a733-af4ae9a747ce"
+    ],
+    [
+      "mb-f43d247a-9a33-47ac-a7a2-a4a72346f740",
+      "mb-6ecb2677-fd30-4462-869b-f203bee9e1e3",
+      "mb-0fefb11c-70c0-4d62-a7e8-7c7d98fa98eb"
+    ],
+    [
+      "mb-981d9224-f5bc-4701-bed4-9081fbe5892f",
+      "mb-a8d21609-b8f1-43a9-9063-92be29577279"
+    ],
+    [
+      "mb-742b50d5-38ff-4205-b0cc-c72e40f0516d",
+      "mb-e7b389b8-f707-4f52-8427-969aa8880395"
+    ]
+  ],
+  "checks": [
+    {
+      "id": "ksgwsHJ-tds",
+      "expected": [
+        {
+          "id": "seed-0",
+          "title": "Aayega Aanewala",
+          "film": "Mahal",
+          "source": "https://www.youtube.com/watch?v=ksgwsHJ-tds"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aayega Aanewala with lyrics | आएगा आनेवाला गाने के बोल | Mahal | Sanjeev Kumar | Lata Mangeshkar",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "-fiPfbomafI",
+      "expected": [
+        {
+          "id": "seed-1",
+          "title": "Awara Hoon",
+          "film": "Awaara",
+          "source": "https://www.youtube.com/watch?v=-fiPfbomafI"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Original LP Recording | Awara Hoon | Raj Kapoor | Awara | Mukesh | LP Classics",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "ydgapb13HEE",
+      "expected": [
+        {
+          "id": "seed-2",
+          "title": "Pyar Hua Ikrar Hua",
+          "film": "Shree 420",
+          "source": "https://www.youtube.com/watch?v=ydgapb13HEE"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Pyar Hua Iqrar Hua | Shree 420 | Lata Mangeshkar | Manna Dey | Shankar-Jaikishan",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "yZ_UkMJHEAk",
+      "expected": [
+        {
+          "id": "seed-3",
+          "title": "Ajeeb Dastan Hai Yeh",
+          "film": "Dil Apna Aur Preet Parai",
+          "source": "https://www.youtube.com/watch?v=yZ_UkMJHEAk"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ajib Dastan Hai Yeh | Video Song | Dil Apna Aur Preet Parai | Raaj Kumar, Meena K | Lata Mangeshkar",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "hJNMhtz0-tM",
+      "expected": [
+        {
+          "id": "seed-4",
+          "title": "Abhi Na Jao Chhod Kar",
+          "film": "Hum Dono",
+          "source": "https://www.youtube.com/watch?v=hJNMhtz0-tM"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Abhi Na Jao Chhod Kar with lyrics | अभी ना जाओ छोड़कर | Mohammed Rafi | Asha Bhosle | Hum Dono",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "br6C4U3Dyfo",
+      "expected": [
+        {
+          "id": "seed-5",
+          "title": "Lag Ja Gale",
+          "film": "Woh Kaun Thi?",
+          "source": "https://www.youtube.com/watch?v=br6C4U3Dyfo"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Lag Ja Gale With Lyrics| लग जा गले | Woh Kaun Thi | Lata Mangeshkar |Sadhana Shivdasani, Manoj Kumar",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "RHYdkkBbEVQ",
+      "expected": [
+        {
+          "id": "seed-6",
+          "title": "Aaj Phir Jeene Ki Tamanna Hai",
+          "film": "Guide",
+          "source": "https://www.youtube.com/watch?v=RHYdkkBbEVQ"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aaj Phir Jeene Ki Tamanna Hai | Guide | Lata Mangeshkar | S.D. Burman | Shailendra",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "JNtZj3NaUFw",
+      "expected": [
+        {
+          "id": "seed-7",
+          "title": "Yeh Shaam Mastani",
+          "film": "Kati Patang",
+          "source": "https://www.youtube.com/watch?v=JNtZj3NaUFw"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Yeh Sham Mastani",
+      "author": "Kishore Kumar - Topic",
+      "authorUrl": "https://www.youtube.com/channel/UC84y82gFQuX0jeqRSrkdERQ",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "-PwDZUbHpuI",
+      "expected": [
+        {
+          "id": "seed-8",
+          "title": "Chingari Koi Bhadke",
+          "film": "Amar Prem",
+          "source": "https://www.youtube.com/watch?v=-PwDZUbHpuI"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Chingari Koi Bhadke with lyrics | चिंगारी कोई भड़के के बोल | Kishore Kumar",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "DqmEJdDZtgA",
+      "expected": [
+        {
+          "id": "seed-9",
+          "title": "Rimjhim Gire Sawan",
+          "film": "Manzil",
+          "source": "https://www.youtube.com/watch?v=DqmEJdDZtgA"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Rimjhim Gire Sawan",
+      "author": "Kishore Kumar - Topic",
+      "authorUrl": "https://www.youtube.com/channel/UC84y82gFQuX0jeqRSrkdERQ",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "TeSbx5cWgRo",
+      "expected": [
+        {
+          "id": "seed-10",
+          "title": "Ek Ladki Ko Dekha",
+          "film": "1942: A Love Story",
+          "source": "https://www.youtube.com/watch?v=TeSbx5cWgRo"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Ladki Ko Dekha",
+      "author": "Kumar Sanu - Topic",
+      "authorUrl": "https://www.youtube.com/channel/UCQd9dydn5gaib_uuVVkYZTQ",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "g0eO74UmRBs",
+      "expected": [
+        {
+          "id": "seed-11",
+          "title": "Kal Ho Naa Ho",
+          "film": "Kal Ho Naa Ho",
+          "source": "https://www.youtube.com/watch?v=g0eO74UmRBs"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kal Ho Naa Ho (Title Track) - Full Video | Shah Rukh Khan, Saif Ali Khan, Preity Zinta | Sonu Nigam",
+      "author": "Sony Music India",
+      "authorUrl": "https://www.youtube.com/@SonyMusicIndia",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "4sMdGz8rbcs",
+      "expected": [
+        {
+          "id": "seed-12",
+          "title": "Iktara",
+          "film": "Wake Up Sid",
+          "source": "https://www.youtube.com/watch?v=4sMdGz8rbcs"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Iktara | Wake Up Sid | Ranbir Kapoor | Konkona Sen | Kavita Seth | Amitabh Bhattacharya | 4K",
+      "author": "Sony Music India",
+      "authorUrl": "https://www.youtube.com/@SonyMusicIndia",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "81qmmlsIE3k",
+      "expected": [
+        {
+          "id": "seed-13",
+          "title": "Tum Hi Ho",
+          "film": "Aashiqui 2",
+          "source": "https://www.youtube.com/watch?v=81qmmlsIE3k"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aashiqui 2: Tum Hi Ho 8K Full Song | Aditya Roy Kapur | Shraddha Kapoor | Arijit Singh | Mithoon",
+      "author": "T-Series",
+      "authorUrl": "https://www.youtube.com/@tseries",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "V3NHpNmYY8U",
+      "expected": [
+        {
+          "id": "seed-14",
+          "title": "Ilahi",
+          "film": "Yeh Jawaani Hai Deewani",
+          "source": "https://www.youtube.com/watch?v=V3NHpNmYY8U"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ilahi 8K Video Song | Ranbir Kapoor, Arijit Singh | Yeh Jawaani Hai Deewani | Pritam, Amitabh B",
+      "author": "T-Series",
+      "authorUrl": "https://www.youtube.com/@tseries",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "BgIpNU0EnDk",
+      "expected": [
+        {
+          "id": "seed-15",
+          "title": "Apna Bana Le",
+          "film": "Bhediya",
+          "source": "https://www.youtube.com/watch?v=BgIpNU0EnDk"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Apna Bana Le 8K Video | Arijit Singh | Bhediya | Varun Dhawan & Kriti Sanon | Sachin-Jigar, Amitabh",
+      "author": "Zee Music Company",
+      "authorUrl": "https://www.youtube.com/@zeemusiccompany",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "ROy7t9TPDPs",
+      "expected": [
+        {
+          "id": "tips-1bf4976a2019321c",
+          "title": "Tere Liye",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tere Liye - Prince | Vivek Oberoi | Atif Aslam, Shreya Ghoshal | Hindi Hits | Dance Songs",
+      "author": "90's Hits",
+      "authorUrl": "https://www.youtube.com/@90shitssong",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "CYdW_f2pNXA",
+      "expected": [
+        {
+          "id": "tips-5daf6259159c9bc7",
+          "title": "Mubarak Mubarak",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Mubarak Mubarak - मुबारक हो तुमको ये शादी | Haan Maine Bhi Pyaar Kiya | Wedding Song",
+      "author": "Best Of Udit Narayan",
+      "authorUrl": "https://www.youtube.com/@BestOfUditNarayanOnly",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "DzBM136liSo",
+      "expected": [
+        {
+          "id": "tips-90ab155f16b770c1",
+          "title": "Jo Bhi Kasmein",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Jo Bhi Kasmein | Raaz | Bipasha Basu | Dino Morea | Udit Narayan | Alka Yagnik",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "sq2MVbuHs-M",
+      "expected": [
+        {
+          "id": "tips-768be3232cfb5866",
+          "title": "Raaj Karega Maalik (From \"Maalik\")",
+          "film": "Maalik",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Raaj Karega Maalik | Maalik | Rajkummar Rao, Manushi Chhillar |Sachin–Jigar|Akasa, MC SQUARE|Amitabh",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "zRaoAWEY9Jo",
+      "expected": [
+        {
+          "id": "tips-a1cd4e655932ca25",
+          "title": "Rang Jo Lagyo",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Rang Jo Lagyo (Special Edition) - Ramaiya Vastavaiya | Girish Kumar, Shruti Haasan | Atif & Shreya",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "T4wr-y_bqB8",
+      "expected": [
+        {
+          "id": "tips-f265d03ebaaf9070",
+          "title": "Yeh Dil Deewana",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Yeh Dil Deewana | Pardes | Shah Rukh | Mahima | Sonu Nigam, Shankar Mahadevan | 90's Hindi Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "G0X3GscNsMc",
+      "expected": [
+        {
+          "id": "tips-b31ee26ce67fb022",
+          "title": "Johnny Johnny",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Johnny Johnny Full Video - Entertainment | Akshay Kumar & Tamannaah | Sachin Jigar, Priya Panchal",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "eAo1d5kx9L8",
+      "expected": [
+        {
+          "id": "tips-5b0b8b3ef8056f2c",
+          "title": "Dil Ka Rishta",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dil Ka Rishta | Kumar Sanu | Alka Yagnik | Udit Narayan | Dil Ka Rishta (2003)",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "3wGPjDTqJxI",
+      "expected": [
+        {
+          "id": "tips-277e6e02c2a9d717",
+          "title": "Aye Dil Laya Hai Bahaar",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aye Dil Laya Hai Bahaar - Video Song | Kya Kehna | Preity Zinta | Kavita Krishnamurthy & Hariharan",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "pGar-UN2cfc",
+      "expected": [
+        {
+          "id": "tips-ee63b352161f0404",
+          "title": "Meri Kahani",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Yeh Hai Meri Kahani - Jhula Jhulaye - Atif Aslam - Album \"Meri Kahani",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "0OLJaYETWoA",
+      "expected": [
+        {
+          "id": "tips-e5bdc8dd7ffcb680",
+          "title": "Hum Pyaar Hai Tumhare",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        },
+        {
+          "id": "tips-4b008ca9057cfbaa",
+          "title": "Hum Yaar Hai Tumhare",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Hum Pyaar Hai Tumhare - Lyrical | Haan Maine Bhi Pyaar Kiya | Kumar Sanu, Alka Yagnik | Love Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "jGBj55PMihM",
+      "expected": [
+        {
+          "id": "tips-25de7988aa936e6e",
+          "title": "Tera Fitoor",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tera Fitoor Full Video - Genius | Utkarsh Sharma, Ishita Chauhan | Arijit Singh | Himesh Reshammiya",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "8XEisjR49QY",
+      "expected": [
+        {
+          "id": "tips-c56d8c3a555f6c06",
+          "title": "Meri Tarah Tum Bhi",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Meri Tarah Tum Bhi - Video Song | Kya Yehi Pyaar Hai | Aftab Shivdasani & Ameesha Patel",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "_nIla8CB1vM",
+      "expected": [
+        {
+          "id": "tips-51dfff0454480409",
+          "title": "Ek Din Teri Raahon",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Din Teri Raahon Mein - Video Song | Naqaab | Akshaye Khanna, Urvashi Sharma | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "j4xlOb3B5Ro",
+      "expected": [
+        {
+          "id": "tips-4f04eb0be836cb8f",
+          "title": "Soldier Soldier Meethi Baaten",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Soldier Soldier | Kumar Sanu | Alka Yagnik | Bobby Deol | Preity Zinta | Anu Malik | 90s Hindi Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "ydWsfNb4GME",
+      "expected": [
+        {
+          "id": "tips-4ccabdae694d603c",
+          "title": "Is This Love",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Is this Love - Kismat Konnection | Shahid Kapoor & Vidya Balan | Mohit & Shreya Ghoshal | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "tSCqmnCayg8",
+      "expected": [
+        {
+          "id": "tips-338c532154f909c8",
+          "title": "Lat Lag Gayee",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Lat Lag Gayee Full Video | Race 2 | Saif Ali khan and Jacqueline fernandez | Pritam | Tips Official",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "dbkBLTaHA1U",
+      "expected": [
+        {
+          "id": "tips-218b2b162dc295a0",
+          "title": "Bade Miyan Toh Bade Miyan",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Bade Miyan Chote Miyan - Title Track | Bade To Bade Miyan Chote Miyan Subhanallah",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "y9pchPAluus",
+      "expected": [
+        {
+          "id": "tips-a8c520612831d8b1",
+          "title": "Dulha Bhi Lajawab Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=1"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dulha Bhi Lajawab Hai | Haseena Man Jaayegi | Govinda, Karisma | Sonu Nigam, Kavita Krishnamurthy",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "OnguJHHi4Yk",
+      "expected": [
+        {
+          "id": "tips-e7ae4ec7592b0dca",
+          "title": "Choti Si Pyarisi Nanhisi",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Choti Si Pyarisi Nanhisi - Male | Anari | Udit Narayan | Venkatesh | Karisma Kapoor",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "uc-17mY-J8w",
+      "expected": [
+        {
+          "id": "tips-16c25319de60a307",
+          "title": "Tere Ishq Mein Naachenge",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tere Ishq Mein Naachenge | Raja Hindustani | Aamir Khan, Karisma Kapoor | Kumar Sanu | 90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "useznoRhrWU",
+      "expected": [
+        {
+          "id": "tips-a7dd6a97e4b3be08",
+          "title": "Tera Hone Laga Hoon",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tera Hone Laga Hoon Full Song Video - Ajab Prem Ki Ghazab Kahani | Atif & Alisha Chinai | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Y_SPdSq-Vak",
+      "expected": [
+        {
+          "id": "tips-0f01bc25f9a44956",
+          "title": "Tu Qatil Tera Dil Qatil",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tu Qatil Tera Dil Qatil - Lyrical | 2001 |Tabu,Rajat |Udit Narayan, Kavita Krishnamurthy |90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Hd2M-_0TCHU",
+      "expected": [
+        {
+          "id": "tips-3f5d9c72328812d7",
+          "title": "Hum Khush Hue",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Hum Khush Hue Lyrical |Akshay Kumar, Karisma Kapoor, Juhi C, Amitabh B | Mohd Aziz., Kumar S, Alka Y",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "DxfACtUpihE",
+      "expected": [
+        {
+          "id": "tips-cd1e90c5cdf99c7d",
+          "title": "College Ki Ladkiyon",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "College Ki Ladkiyon | Aye Meri Natkhati | Yeh Dil Aashiqana | Udit Narayan | Karan Nath, Jividha",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "0KJa6u3Mfpk",
+      "expected": [
+        {
+          "id": "tips-f84a3f69f387fb91",
+          "title": "Haste Suraj Ki",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Haste Suraj Ki Roshni De Di | Dil Ka Rishta | Aishwarya Rai, Arjun Rampal, Priyanshu | Udit Narayan",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "8fBzRDPH04k",
+      "expected": [
+        {
+          "id": "tips-3ce5e252a72ae0c0",
+          "title": "Phoolon Sa Chehra Tera",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Phoolon Sa Chehra Tera | Anari | Karisma Kapoor | Venkatesh | Udit Narayan | 90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "bm_RkWt2uHk",
+      "expected": [
+        {
+          "id": "tips-2ac6b4eb4457129f",
+          "title": "Jadoo Ki Jhappi",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Jadoo Ki Jhappi - Ramaiya Vastavaiya | Jacqueline, Prabhudheva & Girish Kumar | Mika & Neha Kakkar",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "hTCWy4LOReM",
+      "expected": [
+        {
+          "id": "tips-ca0c2a0691322df1",
+          "title": "Qayamat",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Qayamat Qayamat | Ajay Devgan | Urmila Matondkar | Alka Yagnik | Sukhwinder Singh",
+      "author": "Bollywood Junction",
+      "authorUrl": "https://www.youtube.com/@BollywoodJunction-oc3ko",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "VFAnkjtGTcY",
+      "expected": [
+        {
+          "id": "tips-48f87e28961351d0",
+          "title": "Har Kisike Dil Mein",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Har Kisike Dil Mein Ek Ladki Ka Khayal Rehta Hai Song Lyrical |Haan Maine Bhi Pyaar Kiya| Hindi Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "53l2DkivxJs",
+      "expected": [
+        {
+          "id": "tips-b3a7c016926e239e",
+          "title": "Tu Jaane Na",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tu Jaane Na Full Video - Ajab Prem Ki Ghazab Kahani | Ranbir Kapoor, Katrina | Atif Aslam | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "kbkFmB5-KpQ",
+      "expected": [
+        {
+          "id": "tips-ee1cb1fb9b0198f9",
+          "title": "Gela Gela Gela",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Gela Gela Gela | Akshay Kumar | Kareena Kapoor | Adnan Sami | Sunidhi Chauhan | Aitraaz | Hit Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "f92Pa3DWsaw",
+      "expected": [
+        {
+          "id": "tips-3fce260fea00fb68",
+          "title": "Veerey Di Wedding",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Veerey Di Wedding Full Video - Entertainment | Akshay Kumar, Tamannaah | Mika",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "YjWg36dYVYo",
+      "expected": [
+        {
+          "id": "tips-783a89b04ede38e0",
+          "title": "Kitna Pyaara Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kitna Pyaara Hai Yeh Chehra | Udit Narayan | Alka Yagnik | Raaz | 2002",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "QKfGl39ZJWI",
+      "expected": [
+        {
+          "id": "tips-5ee45ae907adbd10",
+          "title": "Pardesi Pardesi",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Pardesi Pardesi Jana Nahi | Raja Hindustani | Aamir, Karisma, Pratibha |Udit, Alka |90's Hindi Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "nD7F40pQpyc",
+      "expected": [
+        {
+          "id": "tips-8827813706e82852",
+          "title": "Be Intehaan",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Be Intehaan - Race 2 | Saif Ali Khan & Deepika Padukone | Atif Aslam, Sunidhi chauhan | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "HTPB7BKte5M",
+      "expected": [
+        {
+          "id": "tips-a3e4114b45c33a27",
+          "title": "Deewana Mujhe Kar Gaya",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Deewana Mujhe Kar Gaya - Lyrical | Khuda Gawah | Amitabh B, Sridevi | Alka Y, Mohammed A | Tips",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "0_8MoEecre8",
+      "expected": [
+        {
+          "id": "tips-bfc7944ccd2ed7b6",
+          "title": "Main Sehra Bandh Ke",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Main Sehra Bandh Ke Aaunga | Aamir Khan, Madhuri Dixit | Udit Narayan | Deewana Mujh Sa Nahin (1994)",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "92sru7hki_U",
+      "expected": [
+        {
+          "id": "tips-f190cbd1f11bc5b4",
+          "title": "Dua Kijiye",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=2"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dua Kijiye | Mohsin Khan, Kanika Mann | Sameer Khan | Jagdiip Sinngh, Kunaal Vermaa, Ranju Varghese",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "ECZp_xpyxN0",
+      "expected": [
+        {
+          "id": "tips-e45bc8fb87b8fb71",
+          "title": "Kisi Din Banoongi Main",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kisi Din Banoongi Main - Video Song | Raja | Madhuri Dixit & Sanjay Kapoor | Alka & Udit",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "ImfYyI_DyEA",
+      "expected": [
+        {
+          "id": "tips-9e13121a44735229",
+          "title": "Tu Mujhe Kabool",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tu Mujhe Kabool | Khuda Gawah | Mohammad Aziz | Kavita Krishnamurthy | 90s Hindi Song",
+      "author": "Nostalgia Hits",
+      "authorUrl": "https://www.youtube.com/@NostalgiaHits-yf9jr",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "2vRdzTzR4tI",
+      "expected": [
+        {
+          "id": "tips-e35068e260de0ba7",
+          "title": "Tera Naam Doon",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tera Naam Doon Full Video - Entertainment | Akshay Kumar, Tamannaah, Atif Aslam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "82Y3gIDsjII",
+      "expected": [
+        {
+          "id": "tips-d2387e2863d89dc3",
+          "title": "Aankh Teri Chalke Toh",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aankh Teri Chalke Toh - Lyrical | Raja | Chot Lage Tujhko Toh | Alka Yagnik, Udit Narayan| 90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Bcbld7PQUk0",
+      "expected": [
+        {
+          "id": "tips-2bb5f6dcff3d8d93",
+          "title": "Chota Bachcha Jaan Ke",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Chhota Baccha Jaan Ke | Children's Day Special | Masoom | Aditya Narayan | 90s Hindi Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Iv3K0sVXmIg",
+      "expected": [
+        {
+          "id": "tips-0e54f87b721936bf",
+          "title": "Tumsa Koi Pyaara",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tumsa Koi Pyaara | Khuddar | Govinda, Karishma | Alka Yagnik, Kumar Sanu | Alka Yagnik | 90s Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "AtBJ6K3zru0",
+      "expected": [
+        {
+          "id": "tips-ea712ab445f9db6b",
+          "title": "Shukriya Shukriya",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Shukriya Shukriya Shukriya Mere Piya | Anil Kapoor, Aishwarya Rai | Love Song",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Qsk8onj4Zh8",
+      "expected": [
+        {
+          "id": "tips-cd0fda9da8b031ad",
+          "title": "Ek Dil Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Dil Hai - Lyrical | Ek Rishtaa | Akshay Kumar | Karisma Kapoor | Alka Yagnik | Kumar Sanu",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "6cGt-j2ze8c",
+      "expected": [
+        {
+          "id": "tips-c6cd0d30353a3292",
+          "title": "Ek Dilruba Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 403,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "JWRYPAiq780",
+      "expected": [
+        {
+          "id": "tips-e58741e441cf3ede",
+          "title": "Khal Nayak Hai Tu",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Khal Nayak Hoon Main| Khal Nayak | Sanjay Dutt | Ramya Krishnan | Kavita Krishnamurthy, Vinod Rathod",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "4r3ONwstDhU",
+      "expected": [
+        {
+          "id": "tips-51c0d0129ddad010",
+          "title": "Sona Kitna Sona Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Sona Kitna Sona Hai | Poornima | Udit Narayan | Hero No. 1 | 1997",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "vBeEy1QT2qY",
+      "expected": [
+        {
+          "id": "tips-33ac088fca33eec9",
+          "title": "Piya O Re Piya",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Piya O Re Piya feat. Atif Aslam - Video Song | Tere Naal Love Ho Gaya | Riteish & Genelia",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "kd1Gpd5b9-c",
+      "expected": [
+        {
+          "id": "tips-2d6b7dee56e9ee7d",
+          "title": "Dheere Dheere Pyar Ko",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dheere Dheere Pyar Ko Lyrical- Phool Aur Kaante | Ajay Devgn & Madhoo | Alka Yagnik, Kumar Sanu",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "_lBlJUjy5Vg",
+      "expected": [
+        {
+          "id": "tips-2f14e640c01b5787",
+          "title": "Raghunandana (From \"HanuMan\") [Kannada]",
+          "film": "HanuMan",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Raghunandana |HanuMan(Kannada)| Prasanth Varma, GowraHari, Saicharan,Lokeshwar,Harshavardhan,Kalyana",
+      "author": "Tips Kannada",
+      "authorUrl": "https://www.youtube.com/@TipsKannada",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "NlMGZsJFk0w",
+      "expected": [
+        {
+          "id": "tips-bc99674ddfc9e2a5",
+          "title": "O Mere Dholna",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "O Mere Dholna O Mere Sajna - Lyrical | Aashiq | Bobby Deol, Karishma |Udit Narayan, Anuradha Paudwal",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "MnR5YqU-0GI",
+      "expected": [
+        {
+          "id": "tips-bc9d9fb99a70da93",
+          "title": "O Mere Khuda",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "O Mere Khuda - Prince | Superhit Hindi Songs | Vivek Oberoi | Atif Aslam, Garima J | Sachin Gupta",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Q7rEqETf5qs",
+      "expected": [
+        {
+          "id": "tips-a1c2df447f17e4c0",
+          "title": "Aakhir Tumhein Aana Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aakhir Tumhein Aana Hai | Yalgaar | Sanjay Dutt | Nagma | Udit Narayan | Sapna Mukherjee | 90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "gzUPV_NaXS4",
+      "expected": [
+        {
+          "id": "tips-5640e55e339c1a4d",
+          "title": "Tu Na Jaa Mere Baadshah",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tu Na Jaa Mere Baadshah Lyrical-  Khuda Gawah | Amitabh Bachchan & Sridevi | Alka  & Mohammad",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "KuysuMXViuE",
+      "expected": [
+        {
+          "id": "tips-8f58476d7247f01b",
+          "title": "Kitna Pyaara Tujhe Rabne Banaya",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=3"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kitna Pyara Tujhe Rab Ne Banaya | Raja Hindustani | Aamir Khan, Karisma | Alka Yagnik, Udit Narayan",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "SwHFlp8X11A",
+      "expected": [
+        {
+          "id": "tips-2082c0f08d0a1665",
+          "title": "Apni Bhi Zindagi Mein",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Apni Bhi Zindagi Mein Khushiyon Ka Pal | Saajan Ka Ghar,Rishi Kapoor, Juhi | Alka Yagnik, Kumar Sanu",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "4BL1RBU_HwE",
+      "expected": [
+        {
+          "id": "tips-8caec3d6fbee7bb6",
+          "title": "Heeriye",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Heeriye Official Song- Happy Hardy And Heer | Himesh Reshammiya, Arijit Singh, Shreya Ghoshal |Sonia",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "EwAxJbaUZtc",
+      "expected": [
+        {
+          "id": "tips-e7f7746e276d058b",
+          "title": "Teri Yaad Yaad Yaad",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Teri Yaad Yaad Yaad | Bewafaa | Anil Kapoor | Kareena Kapoor | Ghulam Ali | Nadeem Shravan",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "B2aHXbnu9dI",
+      "expected": [
+        {
+          "id": "tips-645a8abef2bb3203",
+          "title": "Main Agar Saamne",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Main Agar Saamne | Raaz | Dino Morea | Bipasha Basu | Abhijeet & Alka Yagnik | Hindi Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "NRV3F-rqJ2c",
+      "expected": [
+        {
+          "id": "tips-fb863eae7abcbef8",
+          "title": "Mere Bina Tu",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Mere Bina Tu Full Video - Phata Poster Nikhla Hero | Shahid & Ileana | Rahat Fateh Ali Khan | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "H2id2Uw98_s",
+      "expected": [
+        {
+          "id": "tips-bf7f842d3d0d1151",
+          "title": "Tujhko Hi Dulhan Banaoonga",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tujhko Hi Dulhan Banaonga | Govinda, Rani Mukherji | Sonu Nigam, Alka Yagnik | Chalo Ishq Ladaaye",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "2M4VOboBc-M",
+      "expected": [
+        {
+          "id": "tips-3d333c22bbf92932",
+          "title": "Meri Mehbooba",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 403,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bYWJgi9G8Os",
+      "expected": [
+        {
+          "id": "tips-0fc344377911f29d",
+          "title": "Aaye Ho Meri Zindagi Mein",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aaye Ho Meri Zindagi Mein -Female | Aamir, Karisma | Alka Yagnik | Raja Hindustani | 90's Hindi Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "VAAbKQUJGa4",
+      "expected": [
+        {
+          "id": "tips-6d799b6168bec6a8",
+          "title": "Ek Chumma Tu Mujhko",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Chumma Tu Mujhko Lyrical - Chhote Sarkar | Govinda, Shilpa | Udit Narayan, Alka Yagnik",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "YJUI_IN6PNI",
+      "expected": [
+        {
+          "id": "tips-173ab6e06fd5e004",
+          "title": "Chaaha Hai Tujhko",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Chaaha Hai Tujhko | Udit Narayan | Anuradha Paudwal | Mann (1999) | Bollywood Song",
+      "author": "90's Dard - Bollywood Songs",
+      "authorUrl": "https://www.youtube.com/@90sdard-bollywoodsongs",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Lr7uDm2qNMI",
+      "expected": [
+        {
+          "id": "tips-56da2257bd81fa56",
+          "title": "Khal Nayak Hoon Main",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Khal Nayak Hoon Main | Khal Nayak | Sanjay Dutt |  Kavita Krishnamurthy, Vinod Rathod | 90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "01yGWaKhZ_8",
+      "expected": [
+        {
+          "id": "tips-814669a47c66c1c4",
+          "title": "Aashayein",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aashayein - Slow Version | Iqbal | Naseeruddin Shah, Shreyas Talpade | KK | Hindi Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "l-6T4riV1_M",
+      "expected": [
+        {
+          "id": "tips-e96930ad0a18f349",
+          "title": "Utha Le Jaoonga",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Jhankar Song: Utha Le Jaoonga | Kumar Sanu | Anuradha Paudwal | Yeh Dil Aashiqana | Karan, Jividha",
+      "author": "Tips Jhankar Gaane",
+      "authorUrl": "https://www.youtube.com/@TipsJhankar",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "RQqYw5nJK7A",
+      "expected": [
+        {
+          "id": "tips-d7e3020c0c450af2",
+          "title": "Tu Dharti Pe Chaahe Jahan Bhi",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tu Dharti Pe Chaahe Jahan Bhi Rahegi | Jeet | Karisma, Sunny Deol |Kumar Sanu, Alka Yagnik|90's Hits",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "pHJ4yX69V_k",
+      "expected": [
+        {
+          "id": "tips-b2b101194209f059",
+          "title": "Ek Raja Hai Ek Rani Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Raja Hai Ek Rani Hai - Full Video | Ek Rishtaa | Amitabh Bachchan, Rakhee",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "uQAv2IwrdXo",
+      "expected": [
+        {
+          "id": "tips-2e9e1b0bc903a382",
+          "title": "Mallika Gandha (From \"Telusu Kada\")",
+          "film": "Telusu Kada",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Mallika Gandha - Music Video | Telusu Kada | Siddu Jonnalagadda, Raashii Khanna,Thaman S, Sid Sriram",
+      "author": "Tips Telugu",
+      "authorUrl": "https://www.youtube.com/@TipsTelugu",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "FeD9pnUuSWs",
+      "expected": [
+        {
+          "id": "tips-39c28f300c6bcfa4",
+          "title": "Neendein Meri Churake",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Neendein Meri Churake O Muskurane Wale - Lyrical | Alka Yagnik, Nitin Mukesh | 90s Hindi Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "S1st8FCEgkY",
+      "expected": [
+        {
+          "id": "tips-6b7abf35a3282c71",
+          "title": "Aankhon Mein Base Ho Tum",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aankhon Mein Base Ho Tum Lyrical - Takkar | Sunil Shetty, Sonali Bendre | Abhijeet, Alka Yagnik",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "4gibyw0XnUU",
+      "expected": [
+        {
+          "id": "tips-753f820ec858cfcc",
+          "title": "Itna Main Chaahoon",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Itna Main Chaahoon | Alka Yagnik | Udit Narayan | Raaz | Bollywood Romantic Song",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "W49bb08RErg",
+      "expected": [
+        {
+          "id": "tips-94374e1aa477916e",
+          "title": "Tumse Milne Ko Dil",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=4"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tumse Milne Ko Dil Karta Hai (Lyrical) Ajay Devgn | Madhoo | Alka Y | Kumar S | Phool Aur Kaante",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "3u6lLWGjFLY",
+      "expected": [
+        {
+          "id": "tips-684668c9fcb8d547",
+          "title": "Naina (From \"Crew\")",
+          "film": "Crew",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Naina | Crew | Diljit Dosanjh, Ft. Badshah | Tabu, Kareena Kapoor Khan, Kriti Sanon | Raj Ranjodh",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "E4HtYArLiwc",
+      "expected": [
+        {
+          "id": "tips-0e023ee01752c0ef",
+          "title": "Pucho Zara Pucho",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Pucho Zara Pucho | Aamir Khan,Karisma Kapoor | Alka Yagnik,Kumar Sanu | Raja Hindustani | 90's Hit",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "4-iYxi9yG6w",
+      "expected": [
+        {
+          "id": "tips-75c52358c7d2a6ae",
+          "title": "Yaaron Sun Lo Zara",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Yaaron Sun Lo Zara | Udit Narayan | Chitra | Rangeela | 1995",
+      "author": "90's Gaane",
+      "authorUrl": "https://www.youtube.com/@90sGaane",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "l1lH4y8jC08",
+      "expected": [
+        {
+          "id": "tips-3a0f4226aa40151d",
+          "title": "Hum Aise Karenge Pyar",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Sadhana Sargam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "t01dV5JJsPw",
+      "expected": [
+        {
+          "id": "tips-7be8874fc378858f",
+          "title": "Jaana Na Nain Milake",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Jaana Na Nain Milake - Lyrical | Shankra | Mohammed Aziz, Alka Yagnik | Sunny Deol, Neelam | 90's",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "FNpV3DQWUf8",
+      "expected": [
+        {
+          "id": "tips-051b4bc058589ba2",
+          "title": "Aapke Pyaar Mein Hum",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aap Ke Pyaar Mein Hum Savarne Lage | Raaz | Dino Morea, Malini Sharma, Alka Yagnik | Romantic Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "9JYT_dyGW7k",
+      "expected": [
+        {
+          "id": "tips-ad8e6217d56dc0e8",
+          "title": "Yeh Bandhan Toh",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Yeh Bandhan Toh | Karan Arjun | Shahrukh Khan, Salman Khan | Kumar Sanu, Udit Narayan | Alka Yagnik",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "x8J8FmysCRw",
+      "expected": [
+        {
+          "id": "tips-4e27268d861d1391",
+          "title": "Bairiyaa",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Bairiyaa | Ramaiya Vastavaiya | Girish Kumar & Shruti Haasan | Atif Aslam, Shreya Ghoshal",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "RHF89v5KIjI",
+      "expected": [
+        {
+          "id": "tips-cf423e7684bb8dbc",
+          "title": "Badal Gayi Hai Yeh Duniya",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Badal Gayi Hai Yeh Duniya - Lyrical | Andolan | Sanjay Dutt, Govinda | Roop Kumar, Udit Narayan, 90s",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "_W4Q6SFtHPQ",
+      "expected": [
+        {
+          "id": "tips-822c39fa41e443ab",
+          "title": "Main Rang Sharbaton Ka",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Main Rang Sharbaton Ka Reprise | Phata Poster Nikhla Hero | Arijit Singh | Shahid, Ileana | Pritam",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "3Ns-IT3CTvE",
+      "expected": [
+        {
+          "id": "tips-76a53acfdb77b57d",
+          "title": "Tere Aane Se",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tere Aane Se | Abhishek Bachchan | Bhumika Chawla | Alka Yagnik | Kumar Sanu | Run Movie Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "7BdS3RFs_2s",
+      "expected": [
+        {
+          "id": "tips-c26260e9986380e6",
+          "title": "Chunnari Chunnari",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 403,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "PZYHgQye74c",
+      "expected": [
+        {
+          "id": "tips-a0ecdfe503bddacf",
+          "title": "Dil Deewana Kehta Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dil Deewana Kehta Hai Ki Pyaar Kar - Lyrical | Hogi Pyaar Ki Jeet | Udit Narayan | 90's Hit Songs",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Qr0U87JRL6Q",
+      "expected": [
+        {
+          "id": "tips-b08a66462902c967",
+          "title": "Ek Ladki Hai Ek Ladka Hai",
+          "film": "Tips catalogue · album pending",
+          "source": "https://tipsforbrands.in/see-more-tracks?page=5"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Ek Ladki Hai Ek Ladka Hai | Haqeeqat | Ajay Devgn, Tabu | Udit Narayan, Alka Yagnik | 90s Love Song",
+      "author": "Tips Official",
+      "authorUrl": "https://www.youtube.com/@tipsofficial",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "BSJa1UytM8w",
+      "expected": [
+        {
+          "id": "recent-film-BSJa1UytM8w",
+          "title": "Saiyaara",
+          "film": "Saiyaara",
+          "source": "https://www.yashrajfilms.com/news/detail/2025/06/03/yash-raj-films-has-officially-released-the-title-track-of-its-much-awaited-romantic-drama-saiyaara-directed-by-mohit-suri"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Saiyaara Title Song | Ahaan Panday, Aneet Padda | Tanishk Bagchi, Faheem A, Arslan N | Irshad Kamil",
+      "author": "YRF",
+      "authorUrl": "https://www.youtube.com/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "cUmUOb7j3dc",
+      "expected": [
+        {
+          "id": "recent-film-cUmUOb7j3dc",
+          "title": "Dhun",
+          "film": "Saiyaara",
+          "source": "https://www.youtube.com/watch?v=cUmUOb7j3dc"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Dhun Song | Saiyaara | Ahaan Panday, Aneet Padda | Mithoon | Arijit Singh",
+      "author": "YRF",
+      "authorUrl": "https://www.youtube.com/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "AERdH8Mk238",
+      "expected": [
+        {
+          "id": "indie-AERdH8Mk238",
+          "title": "Tanha Main",
+          "film": "Independent single",
+          "source": "https://www.yashrajfilms.com/news/detail/2026/11/03/raah-records-unveils-tanha-main-the-second-single-by-singer-songwriter-aman"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Tanha Main | AMAN | Official Visualiser | Raah Records | New Release",
+      "author": "YRF",
+      "authorUrl": "https://www.youtube.com/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "DWaZ4MPG7c4",
+      "expected": [
+        {
+          "id": "indie-DWaZ4MPG7c4",
+          "title": "Sahare",
+          "film": "Independent single",
+          "source": "https://sushmitasrivastava.com/upcoming/sahare"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Sahare – Jeena Ye Mera Jeena Hai Tere Sahare | Sushmita Srivastava",
+      "author": "Sushmita Srivastava",
+      "authorUrl": "https://www.youtube.com/@sushmitasrivastava7139",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "1Nf8eQ9dkGY",
+      "expected": [
+        {
+          "title": "Kaho Naa Pyaar Hai",
+          "film": "Kaho Naa... Pyaar Hai"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kaho Naa Pyar Hai - Lyrical Video | Hrithik Roshan | Ameesha Patel | Udit Narayan | Alka Yagnik",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "pDAI7vfjHGo",
+      "expected": [
+        {
+          "title": "Main Shayar To Nahin",
+          "film": "Bobby"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Main Shayar To Nahi | Original Recording | Bobby | Dimple | Rishi Kapoor | Laxmikant Pyarelal",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "nKjDzvVECfk",
+      "expected": [
+        {
+          "title": "Bhanware Ki Gunjan",
+          "film": "Kal Aaj Aur Kal"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Kal Aaj Aur Kal | Aap Yahan Aaye Kisliye | Bhanware Ki Gunjan | Randhir Kapoor | Babita | Raj Kapoor",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "8qhkBTGE_Wo",
+      "expected": [
+        {
+          "title": "Silsila Ye Chaahat Ka",
+          "film": "Devdas"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 404,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "lxGBhu_5cNc",
+      "expected": [
+        {
+          "title": "Mohabbat Bade Kaam Ki Cheez Hai",
+          "film": "Trishul"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Mohabbat Bade Kaam Ki Cheez with lyrics | मोहब्बत बड़े काम की चीज़ के बोल | Lata | Kishore | Yesudas",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "Cm2MqoCvTw8",
+      "expected": [
+        {
+          "title": "Aage Bhi Jane Na Tu",
+          "film": "Waqt"
+        }
+      ],
+      "kind": "video",
+      "httpStatus": 200,
+      "providerTitle": "Aage Bhi Jane Na with lyrics | आगे भी जाने ना गाने के बोल | Waqt | Balraj Sahni, Sunil Dutt, Sadhna",
+      "author": "Saregama Music",
+      "authorUrl": "https://www.youtube.com/@SaregamaMusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLE62730E88C2D4556",
+      "films": [
+        "Daag"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Daag",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLE5AAC17E7AAB025B",
+      "films": [
+        "Kabhi Kabhie"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Kabhi Kabhie | Amitabh Bachchan, Shashi Kapoor, Rakhee, Waheeda Rehman, Rishi Kapoor, Neetu Singh",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL0E5EF4E788F088A9",
+      "films": [
+        "Kaala Patthar"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Kaala Patthar | Amitabh Bachchan | Shashi Kapoor | Shatrughan Sinha | Raakhee | Parveen Babi | Neetu Singh",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL59A2BF76A9EC3A6D",
+      "films": [
+        "Silsila"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Silsila - Amitabh Bachchan | Rekha | Shashi Kapoor | Jaya Bachchan",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLF67E8E00A1DA9E9F",
+      "films": [
+        "Chandni"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Chandni - Sridevi | Rishi Kapoor | Vinod Khanna | Waheeda Rehman",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLB36021B85A36C327",
+      "films": [
+        "Lamhe"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Lamhe",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLF39274874BEB9567",
+      "films": [
+        "Darr"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Darr | Shah Rukh Khan | Juhi Chawla | Sunny Deol",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL9C69BEE963348FB8",
+      "films": [
+        "Dilwale Dulhania Le Jayenge"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol | Aditya Chopra",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLB8894BA4EF13DA73",
+      "films": [
+        "Dil To Pagal Hai"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Dil To Pagal Hai | Shah Rukh Khan | Madhuri Dixit | Karisma Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL070E8147E08EBCFB",
+      "films": [
+        "Mohabbatein"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Mohabbatein | Amitabh Bachchan | Shah Rukh Khan | Aishwarya Rai",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL2C25F22D9028FB0E",
+      "films": [
+        "Hum Tum"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Hum Tum | Saif Ali Khan | Rani Mukerji",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLA0620636734328D4",
+      "films": [
+        "Veer-Zaara"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Veer-Zaara | Shah Rukh Khan | Preity Zinta | Rani Mukerji",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLD5CF6F5DE573933B",
+      "films": [
+        "Bunty Aur Babli"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Bunty Aur Babli | Abhishek Bachchan | Rani Mukerji | Amitabh Bachchan",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL2BF727B09E5BC417",
+      "films": [
+        "Salaam Namaste"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Salaam Namaste | Saif Ali Khan | Preity Zinta",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL6CE78C1B3F896A41",
+      "films": [
+        "Dhoom:2"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Dhoom:2 | Hrithik Roshan | Aishwarya Rai | Abhishek Bachchan | Bipasha Basu | Uday Chopra",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLD0AB96E343585DA1",
+      "films": [
+        "Fanaa"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Fanaa | Aamir Khan | Kajol | Rishi Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL0418961D2800A74A",
+      "films": [
+        "Aaja Nachle"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Aaja Nachle | Madhuri Dixit | Konkona Sen | Kunal Kapoor | Akshaye Khanna",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL2733C85E9CFCC71B",
+      "films": [
+        "Bachna Ae Haseeno"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Bachna Ae Haseeno | Ranbir Kapoor | Deepika Padukone | Bipasha Basu | Minissha Lamba",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL91A20F9AEEDF08A4",
+      "films": [
+        "Rab Ne Bana Di Jodi"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL97514D9F6551AE52",
+      "films": [
+        "Tashan"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Tashan | Akshay Kumar | Saif Ali Khan | Kareena Kapoor | Anil Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL50E9659E2471DAD2",
+      "films": [
+        "New York"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "New York | John Abraham | Katrina Kaif | Neil Nitin Mukesh | Irrfan Khan",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL3137530AC0F0E2FC",
+      "films": [
+        "Band Baaja Baaraat"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Band Baaja Baaraat | Ranveer Singh | Anushka Sharma",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL2A4FF9A42E16D557",
+      "films": [
+        "Mere Brother Ki Dulhan"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Mere Brother Ki Dulhan | Imran Khan | Katrina Kaif | Ali Zafar",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL36F621C258D4F182",
+      "films": [
+        "Ek Tha Tiger"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Ek Tha Tiger | Salman Khan | Katrina Kaif",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL99FCC69ACDA0769A",
+      "films": [
+        "Ishaqzaade"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLyrUPCH7ysIQNE3wzRL91JPp-CH1tQlyp",
+      "films": [
+        "Jab Tak Hai Jaan"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Anushka Sharma",
+      "author": "YRF Music",
+      "authorUrl": "/@yrfmusic",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj9vzbe95I3yeg9G4YrIZK3d",
+      "films": [
+        "Shuddh Desi Romance"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Shuddh Desi Romance | Sushant Singh Rajput | Parineeti Chopra | Vaani Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj8kg7tOcRgY23IXtiqUV-dK",
+      "films": [
+        "Daawat-e-Ishq"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Daawat-e-Ishq | Aditya Roy Kapoor | Parineeti Chopra",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj_MOBSuaEgZZkXwGvQlJLo1",
+      "films": [
+        "Dum Laga Ke Haisha"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Dum Laga Ke Haisha | Ayushmann Khurrana | Bhumi Pednekar",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj_-emFy59-dUj1gp2PevTPW",
+      "films": [
+        "Befikre"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Befikre | Dare to Love | Ranveer Singh | Vaani Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj-xTCuqFcCqMrk_2KfUfUSp",
+      "films": [
+        "Sultan"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Sultan | Salman Khan | Anushka Sharma | Ali Abbas Zafar",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj9pYYi2n51J5YiqUblDwIDW",
+      "films": [
+        "Meri Pyaari Bindu"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Meri Pyaari Bindu | Ayushmann Khurrana | Parineeti Chopra | Akshay Roy",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj_vc9cmjQ9Rov_DVIPa3MsB",
+      "films": [
+        "Sui Dhaaga - Made In India"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Sui Dhaaga - Made In India | Anushka Sharma | Varun Dhawan",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj-4Ipr8fQDq6_LnAZWpUX-J",
+      "films": [
+        "War"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "War | Hrithik Roshan | Tiger Shroff | Vaani Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PLcVfz1-_0rj-CdaAEYtkA01rQq0IcPxrk",
+      "films": [
+        "Pathaan"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Pathaan | Shah Rukh Khan | Deepika Padukone | John Abraham | Siddharth Anand",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "id": "PL267B942947E27013",
+      "films": [
+        "Rocket Singh - Salesman of the Year"
+      ],
+      "kind": "playlist",
+      "httpStatus": 200,
+      "providerTitle": "Rocket Singh - Salesman of the Year | Ranbir Kapoor",
+      "author": "YRF",
+      "authorUrl": "/@yrf",
+      "check": "provider metadata found; browser playback unverified"
+    },
+    {
+      "title": "Krishna Madho Ram Narayan",
+      "artist": "Gauhar Jaan",
+      "year": "1904",
+      "kind": "native",
+      "description": "A voice from the early gramophone era. Surface noise is part of the historical recording.",
+      "file": "Krishna_Madho_Ram_Narayan.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Krishna_Madho_Ram_Narayan.ogg",
+      "license": "Public domain (source designation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "color": "#526b60",
+      "video": false,
+      "moods": [
+        "devotional"
+      ],
+      "httpStatus": 200,
+      "contentType": "application/ogg",
+      "check": "headers received; browser playback unverified"
+    },
+    {
+      "title": "Vivah Geet · विवाह गीत",
+      "artist": "Gayatri2612 (contributor)",
+      "year": "2025",
+      "kind": "native",
+      "description": "A wedding-song field performance from the Enhancing Indic Oral Culture collection. Presented as regional heritage, not a Hindi film recording.",
+      "file": "विवाह_गीत.webm",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9_%E0%A4%97%E0%A5%80%E0%A4%A4.webm",
+      "license": "CC0 1.0 · public-domain dedication",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "color": "#9b6b58",
+      "video": true,
+      "moods": [
+        "folk"
+      ],
+      "httpStatus": 200,
+      "contentType": "video/webm",
+      "check": "headers received; browser playback unverified"
+    },
+    {
+      "title": "Carnatic Flute · Mayamalavagowla",
+      "artist": "Bansuri.arvind",
+      "year": "2011",
+      "kind": "native",
+      "description": "An eight-hole Carnatic flute performance: a short listening detour into the wider Indian music tradition.",
+      "file": "Carnatic_flute.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Carnatic_flute.ogg",
+      "license": "CC BY-SA 3.0 · attribution / share alike",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "color": "#a07748",
+      "video": false,
+      "moods": [
+        "instrumental",
+        "reflective"
+      ],
+      "httpStatus": 200,
+      "contentType": "application/ogg",
+      "check": "headers received; browser playback unverified"
+    },
+    {
+      "title": "Aan Baan Jiya Mein Lago",
+      "artist": "Gauhar Jaan",
+      "year": "1904",
+      "kind": "native",
+      "description": "An early thumri for the romantic listening shelf, preserved in the Gallica collection. Expect the texture and surface noise of a historical disc.",
+      "file": "Aan_Baan_Jiya_Mein_Lago.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Aan_Baan_Jiya_Mein_Lago.ogg",
+      "license": "Public domain (source designation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "color": "#95676f",
+      "video": false,
+      "moods": [
+        "romantic",
+        "reflective"
+      ],
+      "httpStatus": 429,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "title": "Thumri · Gauhar Jaan, 1905",
+      "artist": "Gauhar Jaan",
+      "year": "1905",
+      "kind": "native",
+      "description": "A vintage thumri selected for a romantic, nostalgic listening mood. The source names the genre and recording year, without a verified song title.",
+      "file": "Thumari_By_Gauhar_Jaan_Recorded_in_1905.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Thumari_By_Gauhar_Jaan_Recorded_in_1905.ogg",
+      "license": "Public domain (source designation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "color": "#806477",
+      "video": false,
+      "moods": [
+        "romantic",
+        "reflective"
+      ],
+      "httpStatus": 429,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "title": "Hai Gokul Ghar Ke Chora",
+      "artist": "Gauhar Jaan",
+      "year": "1904",
+      "kind": "native",
+      "description": "An archival Hindustani vocal from the Gallica collection, added to the devotional listening shelf. Presented in its original recording form.",
+      "file": "Hai_Gokul_Ghar_Ke_Chora_-_Khyal_Multani.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hai_Gokul_Ghar_Ke_Chora_-_Khyal_Multani.ogg",
+      "license": "Public domain (source designation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "color": "#9a8050",
+      "video": false,
+      "moods": [
+        "devotional"
+      ],
+      "httpStatus": 429,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "title": "Jangala Kakhano Posh Meneng",
+      "artist": "Gauhar Jaan",
+      "year": "1904",
+      "kind": "native",
+      "description": "A Bengali recording from the early gramophone era. An archival detour beyond Hindi, selected for reflective listening.",
+      "file": "Jangala_Kakhano_Posh_Meneng.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jangala_Kakhano_Posh_Meneng.ogg",
+      "license": "Public domain (source designation)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "color": "#657a70",
+      "video": false,
+      "moods": [
+        "reflective"
+      ],
+      "httpStatus": 429,
+      "check": "provider metadata/header request failed; not proof of removal",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "title": "Sitar · Raga Yaman",
+      "artist": "Tito Dutta (source credit); Santosh Biswas (embedded metadata)",
+      "year": "2011",
+      "kind": "native",
+      "description": "A short Yaman sitar performance for a mellow listening break. Both source-page and embedded creator credits are retained.",
+      "file": "Sitar_sample_yaman.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sitar_sample_yaman.ogg",
+      "license": "CC BY-SA 3.0 · attribution / share alike",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "color": "#6c758c",
+      "video": false,
+      "moods": [
+        "instrumental",
+        "reflective"
+      ],
+      "httpStatus": 200,
+      "contentType": "application/ogg",
+      "check": "headers received; browser playback unverified"
+    }
+  ],
+  "limitations": "oEmbed metadata and HTTP headers do not prove playback. A failed request is not proof of removal. Only player events can confirm playing in the current browser session."
+}

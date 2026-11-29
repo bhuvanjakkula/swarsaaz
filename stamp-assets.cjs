@@ -1,0 +1,3 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');let stamped=0;
+for(const name of fs.readdirSync('dist').filter(n=>n.endsWith('.html'))){const file=path.join('dist',name),html=fs.readFileSync(file,'utf8');const out=html.replace(/(src|href)="([^":?#]+\.(?:js|css))(?:\?[^"]*)?"/g,(whole,attr,asset)=>{const target=path.resolve('dist',asset);if(!target.startsWith(path.resolve('dist')+path.sep)||!fs.existsSync(target))return whole;const hash=crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex').slice(0,12);stamped++;return attr+'="'+asset+'?v='+hash+'"'});fs.writeFileSync(file,out)}console.log(stamped+' local asset references versioned by content.');
+

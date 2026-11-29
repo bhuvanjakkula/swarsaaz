@@ -1,0 +1,254 @@
+{
+  "reviewed": "2026-11-05",
+  "records": 277,
+  "sources": [
+    {
+      "film": "Chandni",
+      "source": "https://www.yashrajfilms.com/music/chandni",
+      "status": "imported",
+      "trackCount": 10
+    },
+    {
+      "film": "Kaho Naa... Pyaar Hai",
+      "status": "not-imported",
+      "reason": "No official album page configured"
+    },
+    {
+      "film": "Bobby",
+      "status": "not-imported",
+      "reason": "No official album page configured"
+    },
+    {
+      "film": "Kal Aaj Aur Kal",
+      "status": "not-imported",
+      "reason": "No official album page configured"
+    },
+    {
+      "film": "Aaja Nachle",
+      "source": "https://www.yashrajfilms.com/music/aaja-nachle",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Bachna Ae Haseeno",
+      "source": "https://www.yashrajfilms.com/music/bachna-ae-haseeno",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Fanaa",
+      "source": "https://www.yashrajfilms.com/music/fanaa",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Sultan",
+      "source": "https://www.yashrajfilms.com/music/sultan",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Daag",
+      "source": "https://www.yashrajfilms.com/music/daag",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Lamhe",
+      "source": "https://www.yashrajfilms.com/music/lamhe",
+      "status": "imported",
+      "trackCount": 10
+    },
+    {
+      "film": "Dilwale Dulhania Le Jayenge",
+      "source": "https://www.yashrajfilms.com/music/dilwale-dulhania-le-jayenge",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Devdas",
+      "status": "not-imported",
+      "reason": "No official album page configured"
+    },
+    {
+      "film": "Veer-Zaara",
+      "source": "https://www.yashrajfilms.com/music/veer-zaara",
+      "status": "imported",
+      "trackCount": 11
+    },
+    {
+      "film": "Rab Ne Bana Di Jodi",
+      "source": "https://www.yashrajfilms.com/music/rab-ne-bana-di-jodi",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Dil To Pagal Hai",
+      "source": "https://www.yashrajfilms.com/music/dil-to-pagal-hai",
+      "status": "imported",
+      "trackCount": 10
+    },
+    {
+      "film": "Mohabbatein",
+      "source": "https://www.yashrajfilms.com/music/mohabbatein",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Jab Tak Hai Jaan",
+      "source": "https://www.yashrajfilms.com/music/jab-tak-hai-jaan",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Kabhi Kabhie",
+      "source": "https://www.yashrajfilms.com/music/kabhi-kabhie",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Silsila",
+      "source": "https://www.yashrajfilms.com/music/silsila",
+      "status": "imported",
+      "trackCount": 17
+    },
+    {
+      "film": "Darr",
+      "source": "https://www.yashrajfilms.com/music/darr",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Hum Tum",
+      "source": "https://www.yashrajfilms.com/music/hum-tum",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Salaam Namaste",
+      "source": "https://www.yashrajfilms.com/music/salaam-namaste",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Bunty Aur Babli",
+      "source": "https://www.yashrajfilms.com/music/bunty-aur-babli",
+      "status": "imported",
+      "trackCount": 6
+    },
+    {
+      "film": "Dhoom:2",
+      "source": "https://www.yashrajfilms.com/music/dhoom-2",
+      "status": "imported",
+      "trackCount": 6
+    },
+    {
+      "film": "Band Baaja Baaraat",
+      "source": "https://www.yashrajfilms.com/music/band-baaja-baaraat",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Ek Tha Tiger",
+      "source": "https://www.yashrajfilms.com/music/ek-tha-tiger",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Befikre",
+      "source": "https://www.yashrajfilms.com/music/befikre",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Pathaan",
+      "source": "https://www.yashrajfilms.com/music/pathaan",
+      "status": "empty-source",
+      "trackCount": 0
+    },
+    {
+      "film": "War",
+      "source": "https://www.yashrajfilms.com/music/war",
+      "status": "imported",
+      "trackCount": 5
+    },
+    {
+      "film": "Tashan",
+      "source": "https://www.yashrajfilms.com/music/tashan",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Kaala Patthar",
+      "source": "https://www.yashrajfilms.com/music/kaala-patthar",
+      "status": "imported",
+      "trackCount": 6
+    },
+    {
+      "film": "Trishul",
+      "source": "https://www.yashrajfilms.com/music/trishul",
+      "status": "empty-source",
+      "trackCount": 0
+    },
+    {
+      "film": "Waqt",
+      "source": "https://www.yashrajfilms.com/music/waqt",
+      "status": "empty-source",
+      "trackCount": 0
+    },
+    {
+      "film": "Ishaqzaade",
+      "source": "https://www.yashrajfilms.com/music/ishaqzaade",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Daawat-e-Ishq",
+      "source": "https://www.yashrajfilms.com/music/daawat-e-ishq",
+      "status": "imported",
+      "trackCount": 7
+    },
+    {
+      "film": "Dum Laga Ke Haisha",
+      "source": "https://www.yashrajfilms.com/music/dum-laga-ke-haisha",
+      "status": "imported",
+      "trackCount": 8
+    },
+    {
+      "film": "Meri Pyaari Bindu",
+      "source": "https://www.yashrajfilms.com/music/meri-pyaari-bindu",
+      "status": "imported",
+      "trackCount": 8
+    },
+    {
+      "film": "Shuddh Desi Romance",
+      "source": "https://www.yashrajfilms.com/music/shuddh-desi-romance",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Sui Dhaaga - Made In India",
+      "source": "https://www.yashrajfilms.com/music/sui-dhaaga-made-in-india",
+      "status": "imported",
+      "trackCount": 5
+    },
+    {
+      "film": "New York",
+      "source": "https://www.yashrajfilms.com/music/new-york",
+      "status": "imported",
+      "trackCount": 8
+    },
+    {
+      "film": "Mere Brother Ki Dulhan",
+      "source": "https://www.yashrajfilms.com/music/mere-brother-ki-dulhan",
+      "status": "imported",
+      "trackCount": 9
+    },
+    {
+      "film": "Rocket Singh - Salesman of the Year",
+      "source": "https://www.yashrajfilms.com/music/rocket-singh-salesman-of-the-year",
+      "status": "empty-source",
+      "trackCount": 0
+    }
+  ]
+}

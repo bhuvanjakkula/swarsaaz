@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SwarSaaz source-linked recording catalogue",
+  "type": "object",
+  "required": ["id", "title", "source", "verification", "singers", "composers", "lyricists", "playback"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "film": {"type": "string"},
+    "filmYear": {"type": ["integer", "null"]},
+    "releaseYear": {"type": ["integer", "null"]},
+    "recordingYear": {"type": ["integer", "null"]},
+    "singers": {"type": "array", "items": {"type": "string"}},
+    "composers": {"type": "array", "items": {"type": "string"}},
+    "lyricists": {"type": "array", "items": {"type": "string"}},
+    "source": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "verification": {"enum": ["editorial-seed", "source-listed", "community-listed", "editor-verified", "unreviewed"]},
+    "category": {"enum": ["film", "independent", "ghazal", "devotional", "folk", "classical", "unclassified"]},
+    "playback": {"type": "object", "required": ["kind"], "properties": {"kind": {"enum": ["source-only", "studio-playlist", "official-video", "licensed-native"]}, "videoId": {"type": ["string", "null"]}, "playlistId": {"type": ["string", "null"]}}}
+  }
+}
+

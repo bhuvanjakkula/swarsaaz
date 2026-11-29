@@ -1,0 +1,7 @@
+const fs=require('fs');let html=fs.readFileSync('dist/index.html','utf8');html=html.replace('</head>','<link rel="stylesheet" href="colour.css"></head>').replace('</body>','<script src="colour.js"></script></body>')
+.replace('THE ROMANCE EDIT · NOV 2026','HINDI MUSIC · EVERY ERA')
+.replace('हर धुन में, थोड़ा सा इश्क़।','हर गीत की अपनी कहानी।')
+.replace('<h1>Fall in love.<br><em>One song at a time.</em></h1>','<h1>Every era.<br><em>A new discovery.</em></h1>')
+.replace('From this week’s new voices to melodies that never leave.<br>Find the song that feels like you.','From overlooked album tracks to unforgettable film music.<br>Follow the voices, the stories, and the songs you love.')
+.replace('SwarKhoj: a romantic journey through Hindi music. Explore new releases, rediscover timeless voices, and build your own listening journey.','SwarKhoj: explore Hindi songs, film soundtracks, artists, alternate versions and new releases in a growing, source-linked music catalogue.');fs.writeFileSync('dist/index.html',html);
+fs.appendFileSync('README.md','\nCompletion update (6 November 2026): 371 song/recording catalogue records, including 355 added source-linked records; 624 cross-entity search entries include overlapping entity/record views and are not a count of unique songs. Festival, Romance and Moonlight palettes persist locally. Real studio/label film artwork is linked to official music players on wide desktop hero cards. Catalogue coverage, record dates, source quality and playback limitations remain explicit.\n');

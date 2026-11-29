@@ -1,0 +1,16 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const c=vm.createContext({URL});
+for(const file of ['search-core','catalogue-core','modern-catalogue','tips-catalogue'])vm.runInContext(fs.readFileSync('dist/'+file+'.js','utf8'),c);
+const get=s=>JSON.parse(JSON.stringify(vm.runInContext(s,c)));
+assert(get('modernCatalogue.length')>0);assert.equal(get('new Set(modernCatalogue.map(r=>r.id)).size'),get('modernCatalogue.length'));
+assert(get('modernCatalogue.every(r=>r.releaseYear>=2020&&r.releaseYear<=catalogueReferenceYear&&r.filmYear===null)'));
+assert(get('modernCatalogue.every(r=>!r.releaseGroupFirstDate||+r.releaseGroupFirstDate.slice(0,4)>=2020)'));
+assert(get('modernCatalogue.every(r=>r.verification==="community-listed"&&r.playback.kind==="source-only")'));
+assert(get('tipsCatalogue.length')>=102);assert.equal(get('new Set(tipsCatalogue.map(r=>r.id)).size'),get('tipsCatalogue.length'));
+assert(get('tipsCatalogue.every(r=>!r.playback.videoId||/^[A-Za-z0-9_-]{11}$/.test(r.playback.videoId))'));
+assert.equal(get('tipsCatalogue.filter(r=>r.film==="Bhoot Police"&&r.releaseYear===2021).length'),3);
+assert(get('catalogueMatches(modernCatalogue,{year:2020}).every(r=>r.releaseYear===2020)'));
+assert.equal(get('catalogueMatches(tipsCatalogue,{provider:"musicbrainz"}).length'),0);
+assert.equal(get('catalogueMatches(tipsCatalogue,{provider:"tips"}).length'),get('tipsCatalogue.length'));
+assert.equal(get('catalogueMatches(tipsCatalogue,{year:2021,provider:"tips"}).filter(r=>r.film==="Bhoot Police").length'),3);
+assert(get('[...modernCatalogue,...tipsCatalogue].every(r=>!Object.hasOwn(r,"lyrics")&&!Object.hasOwn(r,"audioUrl"))'));
+console.log('14 modern catalogue checks passed: stable IDs, exact years, old-album exclusion, source distinctions, Tips references and no audio ingestion.');

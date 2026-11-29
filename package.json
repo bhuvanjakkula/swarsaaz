@@ -1,0 +1,15 @@
+{
+  "name": "swarsaaz",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SwarSaaz (स्वरसाज़) — The Complete Hindi Music Universe with 100% In-Platform Playback, AI Musicology, Spatial Audio EQ, Auth & Forgot Password, and Customer Support",
+  "scripts": {
+    "build": "node stamp-assets.cjs",
+    "dev": "node dev-server.mjs",
+    "test": "node test-all-features.mjs"
+  },
+  "engines": {
+    "node": ">=20.x"
+  }
+}

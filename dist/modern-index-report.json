@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-11-06",
+  "records": 2883,
+  "years": [
+    {
+      "year": 2020,
+      "totalSearchMatches": 338,
+      "retrieved": 332,
+      "failures": [],
+      "completeAgainstReportedCount": false
+    },
+    {
+      "year": 2021,
+      "totalSearchMatches": 387,
+      "retrieved": 376,
+      "failures": [],
+      "completeAgainstReportedCount": false
+    },
+    {
+      "year": 2022,
+      "totalSearchMatches": 507,
+      "retrieved": 507,
+      "failures": [],
+      "previousErrors": [
+        {
+          "offset": 500,
+          "error": "HTTP Error 400: Bad Request"
+        }
+      ],
+      "partitions": [
+        {
+          "query": "lang:hin AND date:[2022-01-01 TO 2022-06-30]",
+          "retrieved": 233,
+          "total": 233
+        },
+        {
+          "query": "lang:hin AND date:[2022-07-01 TO 2022-12-31]",
+          "retrieved": 278,
+          "total": 278
+        }
+      ],
+      "completeAgainstReportedCount": true
+    },
+    {
+      "year": 2023,
+      "totalSearchMatches": 579,
+      "retrieved": 576,
+      "failures": [],
+      "previousErrors": [
+        {
+          "offset": 500,
+          "error": "HTTP Error 503: Service Temporarily Unavailable"
+        }
+      ],
+      "partitions": [
+        {
+          "query": "lang:hin AND date:[2023-01-01 TO 2023-06-30]",
+          "retrieved": 287,
+          "total": 287
+        },
+        {
+          "query": "lang:hin AND date:[2023-07-01 TO 2023-12-31]",
+          "retrieved": 297,
+          "total": 297
+        }
+      ],
+      "completeAgainstReportedCount": false
+    },
+    {
+      "year": 2024,
+      "totalSearchMatches": 370,
+      "retrieved": 363,
+      "failures": [],
+      "completeAgainstReportedCount": false
+    },
+    {
+      "year": 2025,
+      "totalSearchMatches": 416,
+      "retrieved": 392,
+      "failures": [],
+      "completeAgainstReportedCount": false
+    },
+    {
+      "year": 2026,
+      "totalSearchMatches": 364,
+      "retrieved": 337,
+      "failures": [],
+      "completeAgainstReportedCount": false
+    }
+  ],
+  "scope": "All retrieved search pages for Hindi-tagged release dates 2020 through today; not an exhaustive Hindi song or original-recording register",
+  "countingNote": "One release can match multiple years through release events. Year totals count unique IDs within that query; global inventory counts unique release IDs across all years."
+}

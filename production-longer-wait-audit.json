@@ -1,0 +1,374 @@
+{
+  "origin": "https://swarkhoj-music-universe.bhuvanjakkula.chatgpt.site",
+  "results": [
+    {
+      "kind": "video",
+      "id": "-fiPfbomafI",
+      "expectedTitle": "Awara Hoon",
+      "checkedAt": "2026-11-07T11:51:29.504Z",
+      "status": "playing",
+      "actualTitle": "Original LP Recording | Awara Hoon | Raj Kapoor | Awara | Mukesh | LP Classics",
+      "actualVideoId": "-fiPfbomafI"
+    },
+    {
+      "kind": "video",
+      "id": "zzkT8YZ-34U",
+      "expectedTitle": "Jag Gaya Jag Gaya",
+      "checkedAt": "2026-11-07T11:51:51.280Z",
+      "status": "playing",
+      "actualTitle": "Jag Gaya Jag Gaya Song | Kaala Patthar | Amitabh Bachchan, Rakhi | Mahendra, Pamela | Rajesh Roshan",
+      "actualVideoId": "zzkT8YZ-34U"
+    },
+    {
+      "kind": "video",
+      "id": "k3jbejip8Eo",
+      "expectedTitle": "Meri Dooron Se Aai Baraat",
+      "checkedAt": "2026-11-07T11:52:05.287Z",
+      "status": "playing",
+      "actualTitle": "Meri Dooron Se Aai Baraat Song | Kaala Patthar | Shatrughan Sinha, Neetu Singh | Lata Mangeshkar",
+      "actualVideoId": "k3jbejip8Eo"
+    },
+    {
+      "kind": "video",
+      "id": "7dO_MS9tZ5E",
+      "expectedTitle": "Dekha Ek Khwab",
+      "checkedAt": "2026-11-07T11:52:09.999Z",
+      "status": "playing",
+      "actualTitle": "Dekha Ek Khwab Song | Silsila | Amitabh Bachchan, Rekha | Kishore Kumar, Lata Mangeshkar, Shiv-Hari",
+      "actualVideoId": "7dO_MS9tZ5E"
+    },
+    {
+      "kind": "video",
+      "id": "KTLXBc8SrnI",
+      "expectedTitle": "Neela Aasman So Gaya (Female)",
+      "checkedAt": "2026-11-07T11:52:12.004Z",
+      "status": "playing",
+      "actualTitle": "Neela Aasman So Gaya (Female) | Song | Silsila | Amitabh Bachchan, Rekha, Jaya | Lata Mangeshkar",
+      "actualVideoId": "KTLXBc8SrnI"
+    },
+    {
+      "kind": "video",
+      "id": "IlyrsH-asW4",
+      "expectedTitle": "Sar Se Sarke",
+      "checkedAt": "2026-11-07T11:52:16.656Z",
+      "status": "playing",
+      "actualTitle": "Sar Se Sarke | Full Song | Silsila | Shashi Kapoor, Jaya Bachchan | Kishore Kumar, Lata Mangeshkar",
+      "actualVideoId": "IlyrsH-asW4"
+    },
+    {
+      "kind": "video",
+      "id": "EuaCZQtOuEg",
+      "expectedTitle": "Aa Meri Jaan",
+      "checkedAt": "2026-11-07T11:52:18.317Z",
+      "status": "playing",
+      "actualTitle": "Aa Meri Jaan | Full Song | Chandni | Rishi Kapoor, Sridevi, Lata Mangeshkar, Shiv-Hari, Anand Bakshi",
+      "actualVideoId": "EuaCZQtOuEg"
+    },
+    {
+      "kind": "video",
+      "id": "dRvvrAmcCJw",
+      "expectedTitle": "Chandni O Meri Chandni",
+      "checkedAt": "2026-11-07T11:52:21.909Z",
+      "status": "playing",
+      "actualTitle": "Chandni O Meri Chandni | Full Song | Chandni | Sridevi, Rishi Kapoor | Jolly Mukherjee | Shiv-Hari",
+      "actualVideoId": "dRvvrAmcCJw"
+    },
+    {
+      "kind": "video",
+      "id": "_vyH0lskifo",
+      "expectedTitle": "Lagi Aaj Sawan Ki",
+      "checkedAt": "2026-11-07T11:52:25.180Z",
+      "status": "playing",
+      "actualTitle": "Lagi Aaj Sawan Ki Song | Chandni | Vinod Khanna | Sridevi | Anupama Deshpande | Suresh Wadkar",
+      "actualVideoId": "_vyH0lskifo"
+    },
+    {
+      "kind": "video",
+      "id": "9USMYp-Dn5k",
+      "expectedTitle": "Main Sasural Nahin Jaoongi",
+      "checkedAt": "2026-11-07T11:52:26.962Z",
+      "status": "playing",
+      "actualTitle": "Main Sasural Nahin Jaoongi | Full Song | Chandni | Sridevi, Rishi Kapoor | Pamela Chopra | Shiv-Hari",
+      "actualVideoId": "9USMYp-Dn5k"
+    },
+    {
+      "kind": "video",
+      "id": "gDV1G19aai0",
+      "expectedTitle": "Mehbooba",
+      "checkedAt": "2026-11-07T11:52:32.156Z",
+      "status": "playing",
+      "actualTitle": "Mehbooba | Full Song | Chandni | Rishi Kapoor, Sridevi | Lata Mangeshkar, Vinod Rathod | Shiv-Hari",
+      "actualVideoId": "gDV1G19aai0"
+    },
+    {
+      "kind": "video",
+      "id": "ASeNdyCF-4s",
+      "expectedTitle": "Tu Mujhe Suna",
+      "checkedAt": "2026-11-07T11:52:38.658Z",
+      "status": "playing",
+      "actualTitle": "Tu Mujhe Suna | Full Song | Chandni | Rishi Kapoor | Vinod Khanna | Suresh Wadkar | Nitin Mukesh",
+      "actualVideoId": "ASeNdyCF-4s"
+    },
+    {
+      "kind": "video",
+      "id": "8pQxh2HtFXs",
+      "expectedTitle": "Chudiyan Khanak Gayeen",
+      "checkedAt": "2026-11-07T11:52:45.338Z",
+      "status": "playing",
+      "actualTitle": "Chudiyan Khanak Gayeen Song | Lamhe | Anil Kapoor, Sridevi | Ila Arun, Lata Mangeshkar | Shiv-Hari",
+      "actualVideoId": "8pQxh2HtFXs"
+    },
+    {
+      "kind": "video",
+      "id": "ROYoch5G460",
+      "expectedTitle": "Gudiya Rani",
+      "checkedAt": "2026-11-07T11:53:03.956Z",
+      "status": "playing",
+      "actualTitle": "Gudiya Rani Song | Lamhe | Waheeda Rehman, Richa Pallod | Lata Mangeshkar | Shiv-Hari, Anand Bakshi",
+      "actualVideoId": "ROYoch5G460"
+    },
+    {
+      "kind": "video",
+      "id": "Mag04um99xg",
+      "expectedTitle": "Kabhi Main Kahoon",
+      "checkedAt": "2026-11-07T11:53:17.067Z",
+      "status": "playing",
+      "actualTitle": "Kabhi Main Kahoon | Full Song | Lamhe | Anil Kapoor, Sridevi | Hariharan, Lata Mangeshkar, Shiv-Hari",
+      "actualVideoId": "Mag04um99xg"
+    },
+    {
+      "kind": "video",
+      "id": "F-EiO5PM524",
+      "expectedTitle": "Megha Re Megha",
+      "checkedAt": "2026-11-07T11:53:25.330Z",
+      "status": "playing",
+      "actualTitle": "Megha Re Megha Song | Lamhe | Anil Kapoor, Sridevi | Ila Arun, Lata Mangeshkar | Shiv-Hari, Anand B",
+      "actualVideoId": "F-EiO5PM524"
+    },
+    {
+      "kind": "video",
+      "id": "0sUGPDhc5pY",
+      "expectedTitle": "Meri Bindiya",
+      "checkedAt": "2026-11-07T11:53:30.537Z",
+      "status": "playing",
+      "actualTitle": "Meri Bindiya Song | Lamhe | Anil Kapoor, Sridevi | Lata Mangeshkar | Shiv-Hari | Anand Bakshi",
+      "actualVideoId": "0sUGPDhc5pY"
+    },
+    {
+      "kind": "video",
+      "id": "utwhUTxyOjQ",
+      "expectedTitle": "Ghar Aaja Pardesi",
+      "checkedAt": "2026-11-07T11:53:39.474Z",
+      "status": "playing",
+      "actualTitle": "Ghar Aaja Pardesi Song | Dilwale Dulhania Le Jayenge | Amrish Puri | Pamela Chopra | Manpreet Kaur",
+      "actualVideoId": "utwhUTxyOjQ"
+    },
+    {
+      "kind": "video",
+      "id": "-bNwqXvMuB8",
+      "expectedTitle": "Mehndi Laga Ke Rakhna",
+      "checkedAt": "2026-11-07T11:53:47.333Z",
+      "status": "playing",
+      "actualTitle": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
+      "actualVideoId": "-bNwqXvMuB8"
+    },
+    {
+      "kind": "video",
+      "id": "s1LozokQjIg",
+      "expectedTitle": "Mere Khwabon Mein",
+      "checkedAt": "2026-11-07T11:53:59.867Z",
+      "status": "playing",
+      "actualTitle": "Mere Khwabon Mein | Full Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata | DDLJ",
+      "actualVideoId": "s1LozokQjIg"
+    },
+    {
+      "kind": "video",
+      "id": "jBpRItrod-Q",
+      "expectedTitle": "Ruk Ja O Dil Deewane",
+      "checkedAt": "2026-11-07T11:54:14.311Z",
+      "status": "playing",
+      "actualTitle": "Ruk Ja O Dil Deewane - Full Song| Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Udit Narayan",
+      "actualVideoId": "jBpRItrod-Q"
+    },
+    {
+      "kind": "video",
+      "id": "cNV5hLSa9H8",
+      "expectedTitle": "Tujhe Dekha To",
+      "checkedAt": "2026-11-07T11:54:26.027Z",
+      "status": "playing",
+      "actualTitle": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Kumar Sanu | DDLJ",
+      "actualVideoId": "cNV5hLSa9H8"
+    },
+    {
+      "kind": "video",
+      "id": "IsPOtygII-Q",
+      "expectedTitle": "Bholi Si Surat",
+      "checkedAt": "2026-11-07T11:54:48.656Z",
+      "status": "playing",
+      "actualTitle": "Bholi Si Surat Song | Dil To Pagal Hai | Shah Rukh Khan, Madhuri Dixit, Karisma Kapoor | Lata, Udit",
+      "actualVideoId": "IsPOtygII-Q"
+    },
+    {
+      "kind": "video",
+      "id": "PV9mK4igJng",
+      "expectedTitle": "The Dance Of Envy - Instrumental",
+      "checkedAt": "2026-11-07T11:54:58.066Z",
+      "status": "playing",
+      "actualTitle": "The Dance Of Envy | Instrumental | Dil To Pagal Hai | Madhuri Dixit, Karisma Kapoor",
+      "actualVideoId": "PV9mK4igJng"
+    },
+    {
+      "kind": "video",
+      "id": "iELLSW46b_s",
+      "expectedTitle": "U-n-I (Mere Dil Vich Hum Tum)",
+      "checkedAt": "2026-11-07T11:55:01.877Z",
+      "status": "playing",
+      "actualTitle": "U-n-I (Mere Dil Vich Hum Tum) Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Veronica Mehta, Juggy D",
+      "actualVideoId": "iELLSW46b_s"
+    },
+    {
+      "kind": "video",
+      "id": "D_ShYllfh9I",
+      "expectedTitle": "Aaya Tere Dar Par",
+      "checkedAt": "2026-11-07T11:55:16.419Z",
+      "status": "playing",
+      "actualTitle": "Aaya Tere Dar Par | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Madan Mohan, Javed Akhtar",
+      "actualVideoId": "D_ShYllfh9I"
+    },
+    {
+      "kind": "video",
+      "id": "wDheWYmNEhQ",
+      "expectedTitle": "Aisa Des Hai Mera",
+      "checkedAt": "2026-11-07T11:55:30.191Z",
+      "status": "playing",
+      "actualTitle": "Aisa Des Hai Mera Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Lata Mangeshkar, Udit Narayan",
+      "actualVideoId": "wDheWYmNEhQ"
+    },
+    {
+      "kind": "video",
+      "id": "RHxR4n2MaPQ",
+      "expectedTitle": "Hum To Bhai Jaise Hain",
+      "checkedAt": "2026-11-07T11:55:41.606Z",
+      "status": "playing",
+      "actualTitle": "Lyrical: Hum To Bhai Jaise Hain Full Song with Lyrics | Veer-Zaara | Preity Zinta | Javed Akhtar",
+      "actualVideoId": "RHxR4n2MaPQ"
+    },
+    {
+      "kind": "video",
+      "id": "xQ-34j4jKes",
+      "expectedTitle": "Yeh Hum Aa Gaye Hain Kahaan",
+      "checkedAt": "2026-11-07T11:55:47.461Z",
+      "status": "playing",
+      "actualTitle": "Yeh Hum Aa Gaye Hain Kahaan Song | Veer-Zaara, Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Udit N",
+      "actualVideoId": "xQ-34j4jKes"
+    },
+    {
+      "kind": "video",
+      "id": "4dsFQFCvVGU",
+      "expectedTitle": "Kajra Re",
+      "checkedAt": "2026-11-07T11:55:54.912Z",
+      "status": "playing",
+      "actualTitle": "Kajra Re | Full Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy",
+      "actualVideoId": "4dsFQFCvVGU"
+    },
+    {
+      "kind": "video",
+      "id": "MP4F0ZcW_G0",
+      "expectedTitle": "Aaja Nachle",
+      "checkedAt": "2026-11-07T11:56:04.196Z",
+      "status": "playing",
+      "actualTitle": "Aaja Nachle Title Song | Madhuri Dixit | Sunidhi Chauhan | Salim–Sulaiman, Piyush Mishra | Full Song",
+      "actualVideoId": "MP4F0ZcW_G0"
+    },
+    {
+      "kind": "video",
+      "id": "Cg2waiF4-BY",
+      "expectedTitle": "Dance With Me",
+      "checkedAt": "2026-11-07T11:56:10.149Z",
+      "status": "playing",
+      "actualTitle": "Dance With Me | Full Song | Aaja Nachle | Madhuri Dixit | Sonia Saigal, Salim-Sulaiman, Asif Ali Beg",
+      "actualVideoId": "Cg2waiF4-BY"
+    },
+    {
+      "kind": "video",
+      "id": "l7wqkrtE2ZI",
+      "expectedTitle": "Dil Dance Maare",
+      "checkedAt": "2026-11-07T11:56:18.829Z",
+      "status": "playing",
+      "actualTitle": "Dil Dance Maare Song | Tashan | Akshay Kumar, Saif Ali Khan, Kareena Kapoor | Vishal and Shekhar",
+      "actualVideoId": "l7wqkrtE2ZI"
+    },
+    {
+      "kind": "video",
+      "id": "fqjXS7X9_5s",
+      "expectedTitle": "Jhalla Wallah",
+      "checkedAt": "2026-11-07T11:56:24.748Z",
+      "status": "playing",
+      "actualTitle": "Jhalla Wallah | Song | Ishaqzaade | Parineeti Chopra | Gauahar Khan | Shreya Ghoshal | Amit Trivedi",
+      "actualVideoId": "fqjXS7X9_5s"
+    },
+    {
+      "kind": "video",
+      "id": "3t0dsPbruok",
+      "expectedTitle": "Tere Mere Beech Mein",
+      "checkedAt": "2026-11-07T11:56:37.337Z",
+      "status": "playing",
+      "actualTitle": "Tere Mere Beech Mein | Full Song | Shuddh Desi Romance | Sushant Singh Rajput, Parineeti Chopra",
+      "actualVideoId": "3t0dsPbruok"
+    },
+    {
+      "kind": "video",
+      "id": "zkU_0IAI9sk",
+      "expectedTitle": "Rangreli",
+      "checkedAt": "2026-11-07T11:56:41.084Z",
+      "status": "playing",
+      "actualTitle": "Rangreli | Full Song | Daawat-e-Ishq | Aditya Roy Kapur | Parineeti Chopra | Wajid | Shreya Ghoshal",
+      "actualVideoId": "zkU_0IAI9sk"
+    },
+    {
+      "kind": "video",
+      "id": "2CeoFnb16l4",
+      "expectedTitle": "Dard Karaara",
+      "checkedAt": "2026-11-07T11:56:48.349Z",
+      "status": "playing",
+      "actualTitle": "Dard Karaara | Full Song | Dum Laga Ke Haisha, Ayushmann Khurrana, Bhumi, Kumar Sanu, Sadhana Sargam",
+      "actualVideoId": "2CeoFnb16l4"
+    },
+    {
+      "kind": "video",
+      "id": "o1naAWn2IsY",
+      "expectedTitle": "Labon Ka Karobaar",
+      "checkedAt": "2026-11-07T11:56:54.585Z",
+      "status": "playing",
+      "actualTitle": "Labon Ka Karobaar Song | Befikre | Ranveer Singh, Vaani Kapoor | Papon | Vishal and Shekhar, Jaideep",
+      "actualVideoId": "o1naAWn2IsY"
+    },
+    {
+      "kind": "video",
+      "id": "HoCwa6gnmM0",
+      "expectedTitle": "Nashe Si Chadh Gayi",
+      "checkedAt": "2026-11-07T11:56:59.823Z",
+      "status": "playing",
+      "actualTitle": "Nashe Si Chadh Gayi | Full Song | Befikre, Ranveer Singh, Vaani Kapoor, Arijit Singh, Vishal-Shekhar",
+      "actualVideoId": "HoCwa6gnmM0"
+    },
+    {
+      "kind": "video",
+      "id": "gXe-KWe-YMs",
+      "expectedTitle": "Ude Dil Befikre",
+      "checkedAt": "2026-11-07T11:57:05.895Z",
+      "status": "playing",
+      "actualTitle": "Ude Dil Befikre | Full Song | Befikre | Ranveer Singh, Vaani, Benny Dayal, Vishal & Shekhar, Jaideep",
+      "actualVideoId": "gXe-KWe-YMs"
+    },
+    {
+      "kind": "video",
+      "id": "yutKUteoZIA",
+      "expectedTitle": "Sachi Muchi",
+      "checkedAt": "2026-11-07T11:57:11.942Z",
+      "status": "playing",
+      "actualTitle": "Sachi Muchi | Full Song | Sultan | Salman, Anushka, Vishal & Shekhar | Mohit Chauhan, Harshdeep Kaur",
+      "actualVideoId": "yutKUteoZIA"
+    }
+  ]
+}

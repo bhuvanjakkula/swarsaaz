@@ -1,0 +1,774 @@
+{
+  "checkedAt": "2026-11-06T17:41:21.949779+00:00",
+  "checks": [
+    {
+      "url": "https://open.spotify.com/track/0fCQRUbk8LIQTdQYGNtGyv",
+      "expected": [
+        {
+          "id": "tips-1bf4976a2019321c",
+          "title": "Tere Liye"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tere Liye"
+    },
+    {
+      "url": "https://open.spotify.com/track/718X8tCUXeTBokGAG0TAuP",
+      "expected": [
+        {
+          "id": "tips-5daf6259159c9bc7",
+          "title": "Mubarak Mubarak"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Mubarak Mubarak"
+    },
+    {
+      "url": "https://open.spotify.com/track/6NfXjIsNGXaRaDzdbdxY4m",
+      "expected": [
+        {
+          "id": "tips-90ab155f16b770c1",
+          "title": "Jo Bhi Kasmein"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Jo Bhi Kasmein"
+    },
+    {
+      "url": "https://open.spotify.com/track/6q4GmJDbiZ7viOqLHP76cs",
+      "expected": [
+        {
+          "id": "tips-a1cd4e655932ca25",
+          "title": "Rang Jo Lagyo"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Rang Jo Lagyo"
+    },
+    {
+      "url": "https://open.spotify.com/track/37ifKffZwHJqOs2IdA4a7l",
+      "expected": [
+        {
+          "id": "tips-b31ee26ce67fb022",
+          "title": "Johnny Johnny"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Johnny Johnny (From \"Entertainment\")"
+    },
+    {
+      "url": "https://open.spotify.com/track/6epkXOG46GPPYhsp1OQscE",
+      "expected": [
+        {
+          "id": "tips-5b0b8b3ef8056f2c",
+          "title": "Dil Ka Rishta"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Dil Ka Rishta"
+    },
+    {
+      "url": "https://open.spotify.com/track/3EnvKQwpr6Sev6b4DJ4iD0",
+      "expected": [
+        {
+          "id": "tips-277e6e02c2a9d717",
+          "title": "Aye Dil Laya Hai Bahaar"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Aye Dil Laya Hai Bahaar"
+    },
+    {
+      "url": "https://open.spotify.com/track/0ShD5dxdAfDHx01sm20ybX",
+      "expected": [
+        {
+          "id": "tips-ee63b352161f0404",
+          "title": "Meri Kahani"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Meri Kahani"
+    },
+    {
+      "url": "https://open.spotify.com/track/0MXIjsWCk0fo7qpYtR4CkS",
+      "expected": [
+        {
+          "id": "tips-e5bdc8dd7ffcb680",
+          "title": "Hum Yaar Hai Tumhare"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Hum Pyaar Hai Tumhare"
+    },
+    {
+      "url": "https://open.spotify.com/track/5LvzYAKvDEKqoJT1TcsJtR",
+      "expected": [
+        {
+          "id": "tips-c56d8c3a555f6c06",
+          "title": "Meri Tarah Tum Bhi"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Meri Tarah Tum Bhi"
+    },
+    {
+      "url": "https://open.spotify.com/track/6UEhNvccAc4OyEDJYB5brb",
+      "expected": [
+        {
+          "id": "tips-51dfff0454480409",
+          "title": "Ek Din Teri Raahon"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Ek Din Teri Raahon"
+    },
+    {
+      "url": "https://open.spotify.com/track/0GVPRo9LEjxjT4C4o8BGot",
+      "expected": [
+        {
+          "id": "tips-4ccabdae694d603c",
+          "title": "Is This Love"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Is This Love"
+    },
+    {
+      "url": "https://open.spotify.com/track/5XsoDbDt98b0FkFLOhsJuS",
+      "expected": [
+        {
+          "id": "tips-338c532154f909c8",
+          "title": "Lat Lag Gayee"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Lat Lag Gayee"
+    },
+    {
+      "url": "https://open.spotify.com/track/3IrqaQsgbLRdkp24Vd5HbP",
+      "expected": [
+        {
+          "id": "tips-218b2b162dc295a0",
+          "title": "Bade Miyan Toh Bade Miyan"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Bade Miyan Toh Bade Miyan"
+    },
+    {
+      "url": "https://open.spotify.com/track/1vzj00vxBL1yWQjnc0kID4",
+      "expected": [
+        {
+          "id": "tips-e7ae4ec7592b0dca",
+          "title": "Choti Si Pyarisi Nanhisi"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Choti Si Pyarisi Nanhisi - Male Version"
+    },
+    {
+      "url": "https://open.spotify.com/track/6WvdfYCOHdM5p72uYRh1ir",
+      "expected": [
+        {
+          "id": "tips-16c25319de60a307",
+          "title": "Tere Ishq Mein Naachenge"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tere Ishq Mein Naachenge"
+    },
+    {
+      "url": "https://open.spotify.com/track/0G3SHV2YYTYuxjl03pSvR7",
+      "expected": [
+        {
+          "id": "tips-3f5d9c72328812d7",
+          "title": "Hum Khush Hue"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Hum Khush Hue"
+    },
+    {
+      "url": "https://open.spotify.com/track/1bibueacn1eEYnQiofP8dB",
+      "expected": [
+        {
+          "id": "tips-cd1e90c5cdf99c7d",
+          "title": "College Ki Ladkiyon"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "College Ki Ladkiyon"
+    },
+    {
+      "url": "https://open.spotify.com/track/6lTbwN0aSoK9MRSfOXl1jk",
+      "expected": [
+        {
+          "id": "tips-f84a3f69f387fb91",
+          "title": "Haste Suraj Ki"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Haste Suraj Ki"
+    },
+    {
+      "url": "https://open.spotify.com/track/45K7nXEmCuJ8Ne0rMrv8nQ",
+      "expected": [
+        {
+          "id": "tips-3ce5e252a72ae0c0",
+          "title": "Phoolon Sa Chehra Tera"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Phoolon Sa Chehra Tera"
+    },
+    {
+      "url": "https://open.spotify.com/track/1kptwDq9gbWOdmTm6C2bCm",
+      "expected": [
+        {
+          "id": "tips-2ac6b4eb4457129f",
+          "title": "Jadoo Ki Jhappi"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Jadoo Ki Jhappi"
+    },
+    {
+      "url": "https://open.spotify.com/track/31grulk7jiqH0lsDlEbYXK",
+      "expected": [
+        {
+          "id": "tips-ca0c2a0691322df1",
+          "title": "Qayamat"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Qayamat"
+    },
+    {
+      "url": "https://open.spotify.com/track/0ljxcs7CEX2dLe5RrrCVOu",
+      "expected": [
+        {
+          "id": "tips-48f87e28961351d0",
+          "title": "Har Kisike Dil Mein"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Har Kisike Dil Mein"
+    },
+    {
+      "url": "https://open.spotify.com/track/4iFPsNzNV7V9KJgcOX7TEO",
+      "expected": [
+        {
+          "id": "tips-b3a7c016926e239e",
+          "title": "Tu Jaane Na"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tu Jaane Na"
+    },
+    {
+      "url": "https://open.spotify.com/track/6vwGvxyf8MheLLPUjktu14",
+      "expected": [
+        {
+          "id": "tips-ee1cb1fb9b0198f9",
+          "title": "Gela Gela Gela"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Gela Gela Gela"
+    },
+    {
+      "url": "https://open.spotify.com/track/66eUlx0WYK1Jc56bIinkF9",
+      "expected": [
+        {
+          "id": "tips-783a89b04ede38e0",
+          "title": "Kitna Pyaara Hai"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Kitna Pyaara Hai"
+    },
+    {
+      "url": "https://open.spotify.com/track/01bXxpjsD4ARa6ZOP8dmLY",
+      "expected": [
+        {
+          "id": "tips-5ee45ae907adbd10",
+          "title": "Pardesi Pardesi"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Pardesi Pardesi"
+    },
+    {
+      "url": "https://open.spotify.com/track/6g0HHWLJwfe2PlbgHi8pBj",
+      "expected": [
+        {
+          "id": "tips-8827813706e82852",
+          "title": "Be Intehaan"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Be Intehaan"
+    },
+    {
+      "url": "https://open.spotify.com/track/7rxfPJ3mzyI6HrCU0Ffy60",
+      "expected": [
+        {
+          "id": "tips-bfc7944ccd2ed7b6",
+          "title": "Main Sehra Bandh Ke"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Main Sehra Bandh Ke"
+    },
+    {
+      "url": "https://open.spotify.com/track/3qbSubaQIBgUM13S7kzWOd",
+      "expected": [
+        {
+          "id": "tips-e45bc8fb87b8fb71",
+          "title": "Kisi Din Banoongi Main"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Kisi Din Banoongi Main"
+    },
+    {
+      "url": "https://open.spotify.com/track/4MLhaRe0dotOyITn2kOpMy",
+      "expected": [
+        {
+          "id": "tips-9e13121a44735229",
+          "title": "Tu Mujhe Kabool"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tu Mujhe Kabool"
+    },
+    {
+      "url": "https://open.spotify.com/track/01I4D5IdfGsZUcFuTBN9Ia",
+      "expected": [
+        {
+          "id": "tips-2bb5f6dcff3d8d93",
+          "title": "Chota Bachcha Jaan Ke"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Chota Bachcha Jaan Ke"
+    },
+    {
+      "url": "https://open.spotify.com/track/7ucrojjQI5AuW3E1ol11VW",
+      "expected": [
+        {
+          "id": "tips-0e54f87b721936bf",
+          "title": "Tumsa Koi Pyaara"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tumsa Koi Pyaara"
+    },
+    {
+      "url": "https://open.spotify.com/track/5OsM2RtXHyzEfsl9bxfTGU",
+      "expected": [
+        {
+          "id": "tips-cd0fda9da8b031ad",
+          "title": "Ek Dil Hai"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Ek Dil Hai"
+    },
+    {
+      "url": "https://open.spotify.com/track/6Bced39JHV3XanQlG76ZZL",
+      "expected": [
+        {
+          "id": "tips-c6cd0d30353a3292",
+          "title": "Ek Dilruba Hai"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Ek Dilruba Hai"
+    },
+    {
+      "url": "https://open.spotify.com/track/2xBX0LSqGAKDfY660fzHAI",
+      "expected": [
+        {
+          "id": "tips-51c0d0129ddad010",
+          "title": "Sona Kitna Sona Hai"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Sona Kitna Sona Hai"
+    },
+    {
+      "url": "https://open.spotify.com/track/5a11x5PUFvJEadMRqtNtTr",
+      "expected": [
+        {
+          "id": "tips-33ac088fca33eec9",
+          "title": "Piya O Re Piya"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Piya O Re Piya"
+    },
+    {
+      "url": "https://open.spotify.com/track/4RkLFtq9zmFxWFqM7zXGWX",
+      "expected": [
+        {
+          "id": "tips-bc99674ddfc9e2a5",
+          "title": "O Mere Dholna"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "O Mere Dholna"
+    },
+    {
+      "url": "https://open.spotify.com/track/68IoPplcSgQ2xO4WSsUAaI",
+      "expected": [
+        {
+          "id": "tips-5640e55e339c1a4d",
+          "title": "Tu Na Jaa Mere Baadshah"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tu Na Jaa Mere Baadshah"
+    },
+    {
+      "url": "https://open.spotify.com/track/1o8MqUvBiDIXxof2TuuPSX",
+      "expected": [
+        {
+          "id": "tips-8f58476d7247f01b",
+          "title": "Kitna Pyaara Tujhe Rabne Banaya"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Kitna Pyaara Tujhe Rabne Banaya"
+    },
+    {
+      "url": "https://open.spotify.com/track/4zWHluAiPLx4tJ7T3K5vt8",
+      "expected": [
+        {
+          "id": "tips-8caec3d6fbee7bb6",
+          "title": "Heeriye"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Heeriye"
+    },
+    {
+      "url": "https://open.spotify.com/track/42OnkdXwkKo5NzkdOmvE75",
+      "expected": [
+        {
+          "id": "tips-645a8abef2bb3203",
+          "title": "Main Agar Saamne"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Main Agar Saamne"
+    },
+    {
+      "url": "https://open.spotify.com/track/1CuwiLMKJA333cx1lN0zeX",
+      "expected": [
+        {
+          "id": "tips-fb863eae7abcbef8",
+          "title": "Mere Bina Tu"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Mere Bina Tu"
+    },
+    {
+      "url": "https://open.spotify.com/track/3ZzLwS1nq1rQs1pNmTNBqM",
+      "expected": [
+        {
+          "id": "tips-bf7f842d3d0d1151",
+          "title": "Tujhko Hi Dulhan Banaoonga"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tujhko Hi Dulhan Banaoonga"
+    },
+    {
+      "url": "https://open.spotify.com/track/3CVsfCGtVJGLH9UQMKmBMC",
+      "expected": [
+        {
+          "id": "tips-3d333c22bbf92932",
+          "title": "Meri Mehbooba"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Meri Mehbooba"
+    },
+    {
+      "url": "https://open.spotify.com/track/0MOJU1KKbcDTgkdUtLs8G3",
+      "expected": [
+        {
+          "id": "tips-0fc344377911f29d",
+          "title": "Aaye Ho Meri Zindagi Mein"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Aaye Ho Meri Zindagi Mein - Female Version"
+    },
+    {
+      "url": "https://open.spotify.com/track/4tKG9kymEIRHaBEND9G5eL",
+      "expected": [
+        {
+          "id": "tips-6d799b6168bec6a8",
+          "title": "Ek Chumma Tu Mujhko"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Ek Chumma Tu Mujhko"
+    },
+    {
+      "url": "https://open.spotify.com/track/7ynyU7I8T6aWEaKIOrKTxE",
+      "expected": [
+        {
+          "id": "tips-173ab6e06fd5e004",
+          "title": "Chaaha Hai Tujhko"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Chaaha Hai Tujhko"
+    },
+    {
+      "url": "https://open.spotify.com/track/3ZoYlyHYGnD3tchJ4RD2al",
+      "expected": [
+        {
+          "id": "tips-56da2257bd81fa56",
+          "title": "Khal Nayak Hoon Main"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Khal Nayak Hoon Main"
+    },
+    {
+      "url": "https://open.spotify.com/track/0d54B7VI12WOMK8AoIWllf",
+      "expected": [
+        {
+          "id": "tips-814669a47c66c1c4",
+          "title": "Aashayein"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Aashayein"
+    },
+    {
+      "url": "https://open.spotify.com/track/5cy8huWJdTRHKOU0g3ijDU",
+      "expected": [
+        {
+          "id": "tips-d7e3020c0c450af2",
+          "title": "Tu Dharti Pe Chaahe Jahan Bhi"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tu Dharti Pe Chaahe Jahan Bhi"
+    },
+    {
+      "url": "https://open.spotify.com/track/2gcxE9tLP1pAnK5Np1MVKp",
+      "expected": [
+        {
+          "id": "tips-6b7abf35a3282c71",
+          "title": "Aankhon Mein Base Ho Tum"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Aankhon Mein Base Ho Tum - Male Version"
+    },
+    {
+      "url": "https://open.spotify.com/track/02nbJMpnovYSXre1J1SfRm",
+      "expected": [
+        {
+          "id": "tips-753f820ec858cfcc",
+          "title": "Itna Main Chaahoon"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Itna Main Chaahoon - Duet Version"
+    },
+    {
+      "url": "https://open.spotify.com/track/34y1d4i8uru6aQSWd8ewPT",
+      "expected": [
+        {
+          "id": "tips-94374e1aa477916e",
+          "title": "Tumse Milne Ko Dil"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Tumse Milne Ko Dil"
+    },
+    {
+      "url": "https://open.spotify.com/track/1eZefeDb8uOsjvcbl1fJrG",
+      "expected": [
+        {
+          "id": "tips-684668c9fcb8d547",
+          "title": "Naina (From \"Crew\")"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Naina (From \"Crew\")"
+    },
+    {
+      "url": "https://open.spotify.com/track/2EG7WoRvVEb1LcAq0n8qME",
+      "expected": [
+        {
+          "id": "tips-0e023ee01752c0ef",
+          "title": "Pucho Zara Pucho"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Pucho Zara Pucho"
+    },
+    {
+      "url": "https://open.spotify.com/track/6yvhCbJl8NFzZsqJMhVcYF",
+      "expected": [
+        {
+          "id": "tips-75c52358c7d2a6ae",
+          "title": "Yaaron Sun Lo Zara"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Yaaron Sun Lo Zara"
+    },
+    {
+      "url": "https://open.spotify.com/track/0O94RRp7qZukZ1FBlsz8Gg",
+      "expected": [
+        {
+          "id": "tips-7be8874fc378858f",
+          "title": "Jaana Na Nain Milake"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Jaana Na Nain Milake"
+    },
+    {
+      "url": "https://open.spotify.com/track/7rlUYt3JTteF5OqEnx1UYf",
+      "expected": [
+        {
+          "id": "tips-051b4bc058589ba2",
+          "title": "Aapke Pyaar Mein Hum"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Aapke Pyaar Mein Hum"
+    },
+    {
+      "url": "https://open.spotify.com/track/5pzEanHs9tAUe4tS9EpTTY",
+      "expected": [
+        {
+          "id": "tips-ad8e6217d56dc0e8",
+          "title": "Yeh Bandhan Toh"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Yeh Bandhan Toh"
+    },
+    {
+      "url": "https://open.spotify.com/track/0FSzNhQsAe3uVMy5ukATMO",
+      "expected": [
+        {
+          "id": "tips-4e27268d861d1391",
+          "title": "Bairiyaa"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Bairiyaa"
+    },
+    {
+      "url": "https://open.spotify.com/track/2sryZMs4aLRCLbXiOl69lP",
+      "expected": [
+        {
+          "id": "tips-822c39fa41e443ab",
+          "title": "Main Rang Sharbaton Ka"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Main Rang Sharbaton Ka - Reprise"
+    },
+    {
+      "url": "https://open.spotify.com/track/18AId3X5GULxDCCjyRTCIQ",
+      "expected": [
+        {
+          "id": "tips-c26260e9986380e6",
+          "title": "Chunnari Chunnari"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Chunnari Chunnari"
+    },
+    {
+      "url": "https://open.spotify.com/track/5RgXwI9fQkRMaYTIaaa0Yj",
+      "expected": [
+        {
+          "id": "tips-a0ecdfe503bddacf",
+          "title": "Dil Deewana Kehta Hai"
+        }
+      ],
+      "check": "metadata only; playback not verified",
+      "httpStatus": 200,
+      "providerTitle": "Dil Deewana Kehta Hai"
+    }
+  ],
+  "limitations": "Public metadata title checks do not confirm full playback, subscription entitlement or region availability."
+}

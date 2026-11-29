@@ -1,0 +1,15 @@
+const fs=require('node:fs'),vm=require('node:vm');const c=vm.createContext({URL});
+const run=(file,end)=>{let s=fs.readFileSync('dist/'+file+'.js','utf8');if(end)s=s.slice(0,s.indexOf(end));vm.runInContext(s,c)};
+run('app','let saved;');run('latest','const latestSection=');run('listen','const listening=');run('cinema-data');run('playback','function officialEmbedUrl');
+for(const file of ['catalogue-data','early-catalogue','modern-catalogue','tips-catalogue','search-core','catalogue-core'])run(file);
+run('catalogue','let catalogueState=');
+const data=JSON.parse(vm.runInContext('JSON.stringify({records:broadCatalogue,native:openRecordings,films:cinemaFilms})',c));
+const videos=new Map(),playlists=new Map();for(const r of data.records){if(r.playback.videoId){const id=r.playback.videoId;if(!videos.has(id))videos.set(id,{id,expected:[]});videos.get(id).expected.push({id:r.id,title:r.title,film:r.film,source:r.source})}if(r.playback.playlistId){const id=r.playback.playlistId;if(!playlists.has(id))playlists.set(id,{id,films:[]});if(!playlists.get(id).films.includes(r.film))playlists.get(id).films.push(r.film)}}
+for(const f of data.films){if(f.videoId&&!videos.has(f.videoId))videos.set(f.videoId,{id:f.videoId,expected:[{title:f.song,film:f.title}]});if(f.playlistId&&!playlists.has(f.playlistId))playlists.set(f.playlistId,{id:f.playlistId,films:[f.title]})}
+const issues=[];const seen=new Set();for(const r of data.records){if(!r.title?.trim())issues.push({id:r.id,issue:'Missing title'});if(seen.has(r.id))issues.push({id:r.id,issue:'Duplicate record ID'});seen.add(r.id);try{if(new URL(r.source).protocol!=='https:')throw Error()}catch{issues.push({id:r.id,issue:'Invalid source URL'})}}
+const groups={};for(const r of data.records){const k=(r.title+'|'+r.film).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}|]/gu,'');(groups[k]??=[]).push(r.id)}
+const report={checkedAt:new Date().toISOString(),recordCount:data.records.length,metadataOnly:data.records.filter(r=>!r.playback.videoId&&!r.playback.playlistId).length,videoLinked:data.records.filter(r=>r.playback.videoId).length,playlistLinked:data.records.filter(r=>r.playback.playlistId&&!r.playback.videoId).length,structuralIssues:issues,possibleCrossSourceDuplicates:Object.values(groups).filter(g=>g.length>1),videos:[...videos.values()],playlists:[...playlists.values()],native:data.native};
+report.recordChecks=data.records.map(r=>({id:r.id,title:r.title,film:r.film,source:r.source,videoId:r.playback.videoId||null,playlistId:r.playback.playlistId||null,spotifyUrl:r.spotifyUrl||null,providerTitle:r.providerTitle||null,playbackReview:r.playbackReview||null,rejectedVideoIds:r.rejectedVideoIds||[]}));
+fs.writeFileSync('playback-audit-input.json',JSON.stringify(report,null,2));fs.writeFileSync('dist/playback-audit-input.json',JSON.stringify(report));console.log(JSON.stringify({records:report.recordCount,metadataOnly:report.metadataOnly,videoLinked:report.videoLinked,playlistLinked:report.playlistLinked,uniqueVideos:videos.size,uniquePlaylists:playlists.size,structuralIssues:issues.length,duplicateGroups:report.possibleCrossSourceDuplicates.length}));
+
+

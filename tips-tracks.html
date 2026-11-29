@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tips Music | Branding Website</title>
+  <meta name="description" content="Discover, search, and license your favorite Tips Music tracks and albums with ease." />
+  <meta name="keywords" content="Tips Music,Branding Website,Licensing,Songs,Playlists,Sync Work" />
+  <meta name="author" content="Tips Music" />
+  <link rel="shortcut icon" href="../assets/img/favicon.png" type="image/png" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assets/css/plugins.css" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=7">
+  <link rel="stylesheet" href="../assets/css/colors/red.css" />
+
+  <style>
+    /* ✅ Fix scroll offset for all sections */
+    html {
+      scroll-padding-top: 100px;
+      /* Adjust based on header height */
+      scroll-behavior: smooth;
+    }
+
+    /* Mobile: adjust for smaller header */
+    @media (max-width: 992px) {
+      html {
+        scroll-padding-top: 70px;
+      }
+    }
+
+    /* 🔴 Active underline for nav item */
+    .tips-nav-menu a {
+      position: relative;
+      padding-bottom: 4px;
+      transition: all 0.3s ease;
+    }
+
+    .tips-nav-menu a.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background-color: #e60000;
+      /* red underline */
+      transition: width 0.3s ease;
+    }
+
+    .search-with-cart {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* =========================
+       ✅ Mobile Search UI (IMPROVED)
+       - Desktop untouched
+       ========================= */
+
+    /* Mobile Search Toggle Button */
+    .mobile-search-toggle {
+      display: none;
+      /* Hidden on desktop */
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mobile-search-toggle:active {
+      transform: scale(0.96);
+    }
+
+    /* Mobile Search Bar (dropdown row under header) */
+    .mobile-search-bar-container {
+      display: none;
+      /* Hidden by default */
+      background: #0f1521;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: absolute;
+      /* top: 100%; */
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      animation: slideDown 0.25s ease-out;
+      backdrop-filter: blur(8px);
+    }
+
+    .mobile-search-inner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .mobile-search-form {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      /* padding: 10px 12px; */
+    }
+
+    .mobile-search-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #fff;
+      padding: 6px 13px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .mobile-search-input::placeholder {
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .mobile-search-submit {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fff;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mobile-search-submit:active {
+      transform: scale(0.96);
+    }
+
+    /* Close (X) button on the right side */
+    .mobile-search-close {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .mobile-search-close:active {
+      transform: scale(0.96);
+    }
+
+    @media (max-width: 992px) {
+      .mobile-search-toggle {
+        display: inline-flex;
+      }
+
+      /* Hide the desktop search bar on mobile */
+      .header-search {
+        display: none !important;
+      }
+      .cart-tooltip{
+        top: 30px !important;
+        position: absolute;
+    }
+    }
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cart-tooltip {
+      position: absolute;
+      top: 45px;
+      right: 0;
+      background: #ffffff;
+      color: #000;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      display: none;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      z-index: 9999;
+    }
+    .close-btn {
+    position: absolute;
+    top: 21px;
+    right: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 10;
+    width: 32px;
+    height: 32px;
+    transition: all 0.2s ease;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  </style>
+</head>
+
+<body>
+  <!-- 🔝 Header -->
+  <header class="tips-header">
+    <div class="tips-container">
+      <div class="tips-nav">
+
+        <!-- ✅ Logo -->
+        <a href="/" class="logo">
+          <img src="../assets/img/logo-light.png" alt="Logo" class="logo-img">
+        </a>
+
+        <!-- 🌐 Nav Menu -->
+        <nav class="tips-nav-menu" id="navbar">
+          <a href="/home#home" class="active">Home</a>
+          <a href="/home#sync-work">Recent Works</a>
+          <!-- <a href="/home#licensing-intro">Top Tracks</a> -->
+          <a href="/home#top-tracks">Popular Tracks</a>
+          <a href="/home#playlists">Playlists</a>
+
+        </nav>
+
+        <!-- Desktop Search -->
+        <div class="header-search">
+          <form action="/search-song-results" method="GET" id="searchForm">
+            <input type="text" name="search" id="searchInput" placeholder="Search for songs..." autocomplete="off"
+              required>
+            <i class="fas fa-search" id="searchIcon" onclick="this.parentElement.submit()"></i>
+            <i class="fas fa-times" id="clearIcon"
+              style="position: absolute; right: 10px; cursor: pointer; display: none; color: #e60000;"></i>
+          </form>
+        </div>
+
+        <div class="search-with-cart">
+          <!-- ✅ Mobile Search Icon (only button in header row) -->
+          <button class="mobile-search-toggle" type="button" aria-label="Search" onclick="toggleMobileSearch()">
+            <i class="fas fa-search"></i>
+          </button>
+
+          <!-- 🛒 Cart Icon -->
+          <div style="position: relative;">
+            <button class="cart-icon" type="button" onclick="handleCartClick()">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count" id="selectedCount">0</span>
+            </button>
+
+            <!-- Tooltip -->
+            <div id="cartTooltip" class="cart-tooltip">Your cart is empty. Add a song to continue</div>
+          </div>
+
+
+          <button class="hamburger" type="button" aria-label="Open menu" onclick="toggleDrawer()"
+            aria-controls="drawerMenu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+
+        <!-- ✅ Mobile Search Bar (dropdown row under header, with X on right) -->
+        <div id="mobileSearchBar" class="mobile-search-bar-container" aria-hidden="true">
+          <div class="mobile-search-inner">
+            <form action="/search-song-results" method="GET" class="mobile-search-form" autocomplete="off">
+              <input type="text" name="search" placeholder="Search for songs..." class="mobile-search-input"
+                autocomplete="off" />
+              <button type="submit" class="mobile-search-submit" aria-label="Submit search">
+                <i class="fas fa-search"></i>
+              </button>
+            </form>
+
+            <button type="button" class="mobile-search-close" aria-label="Close search" onclick="toggleMobileSearch()">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <script>
+      function toggleMobileSearch() {
+        const bar = document.getElementById('mobileSearchBar');
+        const isOpen = (bar.style.display === 'block');
+
+        if (isOpen) {
+          bar.style.display = 'none';
+          bar.setAttribute('aria-hidden', 'true');
+        } else {
+          bar.style.display = 'block';
+          bar.setAttribute('aria-hidden', 'false');
+
+          const input = bar.querySelector('input');
+          if (input) input.focus();
+        }
+      }
+    </script>
+  </header>
+
+  <!-- ✅ Drawer Menu -->
+  <div class="drawer" id="drawerMenu">
+    <div>
+      <div class="drawer-header">
+        <span>Tips Music Licensing</span>
+        <button class="close-btn" onclick="toggleDrawer()">&times;</button>
+      </div>
+
+      <div class="drawer-menu">
+        <a href="/home#home" onclick="closeDrawerAfterClick()"><i class="fas fa-home"></i> Home</a>
+        <a href="/home#sync-work" onclick="closeDrawerAfterClick()"><i class="fas fa-link"></i>Recent Works</a>
+
+        <a href="/home#top-tracks" onclick="closeDrawerAfterClick()"><i class="fas fa-fire"></i>Popular Tracks</a>
+        <a href="/home#playlists" onclick="closeDrawerAfterClick()"><i class="fas fa-headphones"></i> Playlists</a>
+        <a href="/home#licensing-intro" onclick="closeDrawerAfterClick()"><i class="fas fa-music"></i> Licensing</a>
+
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+      <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="x-twitter"><i class="fab fa-x-twitter"></i></a>
+    </div>
+  </div>
+
+  <!-- 🔧 Script -->
+  <script>
+    // Toggle mobile drawer
+    function toggleDrawer() {
+      document.getElementById('drawerMenu').classList.toggle('open');
+    }
+    function closeDrawerAfterClick() {
+      document.getElementById('drawerMenu').classList.remove('open');
+    }
+
+    // ✅ Active link underline on click + scroll
+    const navLinks = document.querySelectorAll('.tips-nav-menu a');
+    const sections = document.querySelectorAll('section[id]');
+
+    // Highlight on scroll
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Highlight on click
+    navLinks.forEach(link => {
+      link.addEventListener('click', function () {
+        navLinks.forEach(l => l.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const input = document.getElementById('searchInput');
+      const searchBtn = document.getElementById('searchIcon');
+      const clearBtn = document.getElementById('clearIcon');
+
+      if (input && searchBtn && clearBtn) {
+        // 1. Listen for typing
+        input.addEventListener('input', function () {
+          if (this.value.length > 0) {
+            searchBtn.style.setProperty('display', 'none', 'important');
+            clearBtn.style.setProperty('display', 'block', 'important');
+          } else {
+            searchBtn.style.setProperty('display', 'block', 'important');
+            clearBtn.style.setProperty('display', 'none', 'important');
+          }
+        });
+
+        // 2. Clear input when cross is clicked
+        clearBtn.addEventListener('click', function () {
+          input.value = '';
+          searchBtn.style.setProperty('display', 'block', 'important');
+          clearBtn.style.setProperty('display', 'none', 'important');
+          input.focus(); // Keep the cursor in the box
+        });
+      }
+
+      // --- GLOBAL CART SYNC ---
+      try {
+        const cart = JSON.parse(localStorage.getItem('tips_cart') || '[]');
+        console.log('HEADER: Global Cart Sync. Items found:', cart.length);
+        const countEl = document.getElementById('selectedCount');
+        if (countEl) {
+          countEl.innerText = cart.length;
+          // Hide badge if empty for cleaner UI
+          countEl.style.display = cart.length > 0 ? 'flex' : 'none';
+        }
+      } catch (e) {
+        console.error('HEADER: Global Cart Sync Error:', e);
+      }
+    });
+    function handleCartClick() {
+      const count = document.getElementById('selectedCount');
+      const tooltip = document.getElementById('cartTooltip');
+
+      if (!count || parseInt(count.innerText) === 0) {
+        if (tooltip) {
+          tooltip.style.display = "block";
+          setTimeout(() => { tooltip.style.display = "none"; }, 2000);
+        }
+        return;
+      }
+
+      // If on search-song-results page, open the modal directly
+      if (window.location.pathname.includes('search-song-results') && typeof openCartModal === 'function') {
+        openCartModal();
+      } else {
+        // On all other pages (home, see-more-tracks, etc.), redirect to search page and open modal there
+        window.location.href = '/search-song-results?open_cart=1';
+      }
+    }
+
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b088adbcc82746759251e9ce5cdd8981","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
+<style>
+    :root {
+        --accent-red: #f36b6b;
+        --card-bg: #161c2e;
+        --card-bg-hover: #1a2238;
+        --border-color: rgba(255, 255, 255, 0.08);
+        --text-main: #ffffff;
+        --text-muted: #9ca3af;
+        --text-soft: #6b7280;
+        --green-btn: #22c55e;
+        --green-btn-hover: #16a34a;
+    }
+
+    .bg-dark-theme {
+        background-color: #0f1521;
+        min-height: 100vh;
+        color: var(--text-main);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .see-more-tracks-section {
+        padding: 28px 0 70px;
+    }
+
+    .tracks-container {
+        max-width: 1380px;
+        margin: 0 auto;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    .tracks-topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 18px;
+        margin-top: 70px;
+        margin-bottom: 24px;
+    }
+
+    .header-titles {
+        min-width: 0;
+    }
+
+    .page-title-modern {
+        font-size: 25px;
+        line-height: 1.15;
+        font-weight: 700;
+        margin: 0 0 8px;
+        color: #fff;
+        letter-spacing: -0.3px;
+        margin-top:19px;
+    }
+
+    .page-title-modern::after {
+        content: '';
+    display: block;
+    width: 170px;
+    height: 3px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00e5ff, #7c4dff, #ff4d9d);
+    margin-top: 8px;
+    }
+
+    .page-subtitle-modern {
+        color: var(--text-muted);
+        margin: 0;
+        font-size: 0.98rem;
+        line-height: 1.5;
+        margin-top:20px;
+    }
+
+    .back-btn-pill-modern {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 22px;
+        min-height: 42px;
+        background: var(--accent-red);
+        color: #fff;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        white-space: nowrap;
+        box-shadow: 0 6px 15px rgba(243, 107, 107, 0.18);
+        transition: 0.25s ease;
+    }
+
+    .back-btn-pill-modern:hover {
+        transform: translateY(-1px);
+        background: #e55a5a;
+        color: #fff;
+    }
+
+    .search-form-container {
+        margin-bottom: 30px;
+    }
+
+    .tracks-search-form {
+        width: 100%;
+    }
+
+    .modern-search-pill {
+        position: relative;
+        max-width: 560px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 999px;
+        padding: 5px 6px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+        box-sizing: border-box;
+    }
+
+    .search-icon-left {
+        color: #5d9db1;
+        margin: 0 12px 0 14px;
+        font-size: 1rem;
+        flex-shrink: 0;
+    }
+
+    .modern-search-pill input {
+        flex: 1;
+        min-width: 0;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: #fff;
+        font-size: 0.95rem;
+        padding: 9px 0;
+        line-height: 1.2;
+    }
+
+    .modern-search-pill input::placeholder {
+        color: #7d8797;
+    }
+
+    .clear-cross-btn {
+        background: transparent;
+        border: none;
+        color: #9ca3af;
+        font-size: 1.35rem;
+        line-height: 1;
+        cursor: pointer;
+        padding: 0 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .search-submit-btn {
+        background: var(--green-btn);
+        color: #fff;
+        border: none;
+        border-radius: 999px;
+        padding: 10px 22px;
+        min-width: 102px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        cursor: pointer;
+        transition: 0.25s ease;
+        margin-left: 8px;
+        flex-shrink: 0;
+    }
+
+    .search-submit-btn:hover {
+        background: var(--green-btn-hover);
+        transform: scale(1.01);
+    }
+
+    .tracks-horizontal-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px 18px;
+        margin-bottom: 34px;
+    }
+
+    .track-row-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 14px;
+        padding: 5px 18px;
+        min-height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        transition: all 0.2s ease;
+        box-sizing: border-box;
+        overflow: hidden;
+        margin-top: 7px;
+    }
+
+    .track-row-card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(255, 255, 255, 0.13);
+        background: var(--card-bg-hover);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .track-left-content {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-width: 0;
+        flex: 1;
+    }
+
+    .track-thumb-box {
+        width: 75px;
+        height: 58px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #0b0f18;
+        flex-shrink: 0;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+    }
+
+    .track-thumb-img {
+        width: 99%;
+        height: 92%;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 12px;
+        background: #111827;
+    }
+
+    .track-info-box {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .track-name {
+        font-size: 0.95rem;
+        line-height: 1.35;
+        font-weight: 650;
+        color: #fff;
+        margin: 0 0 4px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .track-artist {
+        font-size: 0.88rem;
+        line-height: 1.35;
+        color: var(--text-muted);
+        margin: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .track-right-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+    }
+
+    .track-action-btn {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        border-radius: 50%;
+        border: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        cursor: pointer;
+        color: #fff;
+        transition: 0.2s ease;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 0;
+    }
+
+    .track-action-btn:hover {
+        transform: translateY(-1px);
+        filter: brightness(1.08);
+    }
+
+    .track-action-btn.yt {
+        background: #ef4444;
+        box-shadow: 0 4px 10px rgba(239, 68, 68, 0.22);
+    }
+
+    .track-action-btn.spot {
+        background: #22c55e;
+        box-shadow: 0 4px 10px rgba(34, 197, 94, 0.22);
+    }
+
+    .no-tracks-found {
+        grid-column: 1 / -1;
+        text-align: center;
+        background: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 16px;
+        padding: 28px 18px;
+    }
+
+    .no-tracks-found p {
+        margin: 0 0 12px;
+        color: var(--text-muted);
+        font-size: 0.98rem;
+    }
+
+    .reset-link {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .reset-link:hover {
+        text-decoration: underline;
+    }
+
+    .pagination-modern-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 24px 0 0;
+        width: 100%;
+    }
+
+    .pagination-modern-container {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        background: var(--card-bg);
+        padding: 8px 10px;
+        border-radius: 999px;
+        border: 1px solid var(--border-color);
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .pagi-btn {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.07);
+        color: #fff;
+        text-decoration: none;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: 0.2s ease;
+        font-weight: 600;
+        font-size: 0.9rem;
+        box-sizing: border-box;
+    }
+
+    .pagi-btn:hover {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+    }
+
+    .pagi-btn.active {
+        background: rgba(70, 130, 180, 0.95);
+        border-color: rgba(70, 130, 180, 0.95);
+        color: #fff;
+        font-weight: 700;
+    }
+
+    .pagi-btn.disabled {
+        opacity: 0.25;
+        pointer-events: none;
+    }
+
+    .video-modal-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.95);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 10000;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .video-modal-overlay.is-active {
+        display: flex;
+    }
+
+    .track-modal-box {
+        width: 100%;
+        max-width: 900px;
+        border-radius: 20px;
+        overflow: visible;
+        position: relative;
+    }
+
+    .track-modal-close {
+        position: absolute;
+        top: -46px;
+        right: 0;
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 2.1rem;
+        line-height: 1;
+        cursor: pointer;
+    }
+
+    .track-iframe-wrap {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 18px;
+        overflow: hidden;
+    }
+
+    .track-iframe-wrap iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        display: block;
+    }
+
+    @media (max-width: 1280px) {
+        .tracks-container {
+            max-width: 1140px;
+        }
+
+        .track-row-card {
+            padding: 11px 14px;
+        }
+
+        .track-thumb-box {
+            width: 52px;
+            height: 52px;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .tracks-topbar {
+            margin-top: 52px;
+            margin-bottom: 22px;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .page-title-modern {
+            font-size: 1.75rem;
+            margin-top: 63px;
+        }
+
+        .page-subtitle-modern {
+            font-size: 0.93rem;
+        }
+
+        .tracks-horizontal-grid {
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .back-btn-pill-modern {
+            width: auto;
+            align-self: flex-end;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .see-more-tracks-section {
+            padding: 18px 0 50px;
+        }
+
+        .tracks-container {
+            padding: 0 12px;
+        }
+
+        .modern-search-pill {
+            max-width: 100%;
+        }
+
+        .page-title-modern {
+            font-size: 1.45rem;
+        }
+
+        .page-title-modern::after {
+            width: 160px;
+        }
+
+        .page-subtitle-modern {
+            font-size: 0.9rem;
+            max-width: 92%;
+        }
+
+        .track-row-card {
+            padding: 10px 12px;
+            min-height: 74px;
+            gap: 10px;
+        }
+
+        .track-left-content {
+            gap: 10px;
+        }
+
+        .track-thumb-box {
+            width: 46px;
+            height: 46px;
+            border-radius: 10px;
+        }
+
+        .track-thumb-img {
+            border-radius: 10px;
+        }
+
+        .track-name {
+            font-size: 0.89rem;
+        }
+
+        .track-artist {
+            font-size: 0.81rem;
+        }
+
+        .track-action-btn {
+            width: 33px;
+            height: 33px;
+            min-width: 33px;
+            font-size: 0.92rem;
+        }
+
+        .pagination-modern-container {
+            gap: 6px;
+            padding: 7px 8px;
+            border-radius: 18px;
+        }
+
+        .pagi-btn {
+            width: 34px;
+            height: 34px;
+            min-width: 34px;
+            font-size: 0.82rem;
+        }
+
+        .back-btn-pill-modern {
+            padding: 7px 16px;
+            min-height: 34px;
+            font-size: 0.82rem;
+            align-self: flex-end;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .tracks-topbar {
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .header-titles {
+            width: 100%;
+        }
+
+        .back-btn-pill-modern {
+            width: auto;
+            min-width: 82px;
+            padding: 6px 14px;
+            min-height: 32px;
+            font-size: 0.8rem;
+            border-radius: 999px;
+            margin-left: auto;
+        }
+
+        .modern-search-pill {
+            padding: 4px 5px;
+        }
+
+        .search-icon-left {
+            margin: 0 9px 0 11px;
+            font-size: 0.92rem;
+        }
+
+        .modern-search-pill input {
+            font-size: 0.88rem;
+            padding: 8px 0;
+        }
+
+        .search-submit-btn {
+            padding: 9px 14px;
+            min-width: 84px;
+            font-size: 0.86rem;
+            margin-left: 5px;
+        }
+
+        .track-row-card {
+            align-items: center;
+            gap: 8px;
+        }
+
+        .track-left-content {
+            gap: 9px;
+        }
+
+        .track-info-box {
+            min-width: 0;
+        }
+
+        .track-name,
+        .track-artist {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .track-right-actions {
+            gap: 8px;
+        }
+    }
+
+    @media (max-width: 420px) {
+        .track-row-card {
+            padding: 10px;
+        }
+
+        .track-thumb-box {
+            width: 42px;
+            height: 42px;
+        }
+
+        .track-thumb-img {
+            border-radius: 9px;
+        }
+
+        .track-name {
+            font-size: 0.84rem;
+        }
+
+        .track-artist {
+            font-size: 0.77rem;
+        }
+
+        .track-action-btn {
+            width: 30px;
+            height: 30px;
+            min-width: 30px;
+            font-size: 0.84rem;
+        }
+
+        .pagi-btn {
+            width: 32px;
+            height: 32px;
+            min-width: 32px;
+        }
+
+        .back-btn-pill-modern {
+            padding: 6px 12px;
+            min-height: 30px;
+            font-size: 0.76rem;
+        }
+    }
+</style>
+
+<div class="content-wrapper bg-dark-theme">
+    <section class="see-more-tracks-section">
+        <div class="tracks-container">
+
+            <div class="tracks-topbar">
+                <div class="header-titles">
+                    <h1 class="page-title-modern">Popular Tracks</h1>
+                    <p class="page-subtitle-modern">Explore our most popular and manually curated licensing tracks.</p>
+                </div>
+
+                <a href="/" class="back-btn-pill-modern">
+                    <i class="fa-solid fa-arrow-left"></i> Back
+                </a>
+            </div>
+
+            <div class="search-form-container">
+                <form method="GET" action="" class="tracks-search-form" id="tracksSearchForm">
+                    <input type="hidden" name="page" value="1">
+
+                    <div class="modern-search-pill">
+                        <i class="fas fa-search search-icon-left"></i>
+
+                        <input
+                            type="text"
+                            name="search"
+                            id="searchTracksInput"
+                            placeholder="Search by song name or artist..."
+                            autocomplete="off"
+                            value="" />
+
+                        
+                        <button type="submit" class="search-submit-btn">Search</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="tracks-horizontal-grid" id="tracksGridContainer">
+                                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/ROy7t9TPDPs/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Tere Liye"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Tere Liye</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'ROy7t9TPDPs')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '0fCQRUbk8LIQTdQYGNtGyv')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/CYdW_f2pNXA/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Mubarak Mubarak"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Mubarak Mubarak</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'CYdW_f2pNXA')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '718X8tCUXeTBokGAG0TAuP')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/DzBM136liSo/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Jo Bhi Kasmein"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Jo Bhi Kasmein</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'DzBM136liSo')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '6NfXjIsNGXaRaDzdbdxY4m')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/sq2MVbuHs-M/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Raaj Karega Maalik (From &quot;Maalik&quot;)"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Raaj Karega Maalik (From &quot;Maalik&quot;)</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'sq2MVbuHs-M')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/zRaoAWEY9Jo/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Rang Jo Lagyo"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Rang Jo Lagyo</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'zRaoAWEY9Jo')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '6q4GmJDbiZ7viOqLHP76cs')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/T4wr-y_bqB8/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Yeh Dil Deewana"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Yeh Dil Deewana</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'T4wr-y_bqB8')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/G0X3GscNsMc/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Johnny Johnny"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Johnny Johnny</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'G0X3GscNsMc')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '37ifKffZwHJqOs2IdA4a7l')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/eAo1d5kx9L8/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Dil Ka Rishta"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Dil Ka Rishta</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'eAo1d5kx9L8')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '6epkXOG46GPPYhsp1OQscE')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/3wGPjDTqJxI/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Aye Dil Laya Hai Bahaar"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Aye Dil Laya Hai Bahaar</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', '3wGPjDTqJxI')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '3EnvKQwpr6Sev6b4DJ4iD0')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/pGar-UN2cfc/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Meri Kahani"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Meri Kahani</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'pGar-UN2cfc')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '0ShD5dxdAfDHx01sm20ybX')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/0OLJaYETWoA/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Hum Pyaar Hai Tumhare"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Hum Pyaar Hai Tumhare</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', '0OLJaYETWoA')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '0MXIjsWCk0fo7qpYtR4CkS')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/jGBj55PMihM/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Tera Fitoor"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Tera Fitoor</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'jGBj55PMihM')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/8XEisjR49QY/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Meri Tarah Tum Bhi"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Meri Tarah Tum Bhi</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', '8XEisjR49QY')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '5LvzYAKvDEKqoJT1TcsJtR')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/_nIla8CB1vM/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Ek Din Teri Raahon"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Ek Din Teri Raahon</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', '_nIla8CB1vM')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '6UEhNvccAc4OyEDJYB5brb')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/j4xlOb3B5Ro/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Soldier Soldier Meethi Baaten"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Soldier Soldier Meethi Baaten</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'j4xlOb3B5Ro')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/ydWsfNb4GME/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Is This Love"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Is This Love</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'ydWsfNb4GME')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '0GVPRo9LEjxjT4C4o8BGot')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/tSCqmnCayg8/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Lat Lag Gayee"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Lat Lag Gayee</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'tSCqmnCayg8')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '5XsoDbDt98b0FkFLOhsJuS')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/dbkBLTaHA1U/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Bade Miyan Toh Bade Miyan"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Bade Miyan Toh Bade Miyan</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'dbkBLTaHA1U')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                            <button
+                                            class="track-action-btn spot"
+                                            title="Play Audio"
+                                            onclick="openVideoModalTrack('spotify', '3IrqaQsgbLRdkp24Vd5HbP')">
+                                            <i class="fab fa-spotify"></i>
+                                        </button>
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/y9pchPAluus/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Dulha Bhi Lajawab Hai"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Dulha Bhi Lajawab Hai</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', 'y9pchPAluus')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                                    <div class="track-row-card">
+                            <div class="track-left-content">
+                                <div class="track-thumb-box">
+                                    <img
+                                        src="https://img.youtube.com/vi/0OLJaYETWoA/hqdefault.jpg"
+                                        data-fallback="/assets/img/logo-tips_black.png"
+                                        data-default="/assets/img/logo-tips_black.png"
+                                        alt="Hum Yaar Hai Tumhare"
+                                        class="track-thumb-img"
+                                        loading="lazy"
+                                        onerror="handleTrackImageError(this)">
+                                </div>
+
+                                <div class="track-info-box">
+                                    <h3 class="track-name">Hum Yaar Hai Tumhare</h3>
+
+                                                                    </div>
+                            </div>
+
+                                                            <div class="track-right-actions">
+                                                                            <button
+                                            class="track-action-btn yt"
+                                            title="Watch Video"
+                                            onclick="openVideoModalTrack('youtube', '0OLJaYETWoA')">
+                                            <i class="fab fa-youtube"></i>
+                                        </button>
+                                    
+                                                                    </div>
+                                                    </div>
+                                                </div>
+
+                            <div class="pagination-modern-wrapper">
+                    <div class="pagination-modern-container">
+                        <a
+                            class="pagi-btn disabled"
+                            href="?page=1">
+                            &lt;
+                        </a>
+
+                                                    <a
+                                class="pagi-btn page-num active"
+                                href="?page=1">
+                                1                            </a>
+                                                    <a
+                                class="pagi-btn page-num "
+                                href="?page=2">
+                                2                            </a>
+                                                    <a
+                                class="pagi-btn page-num "
+                                href="?page=3">
+                                3                            </a>
+                                                    <a
+                                class="pagi-btn page-num "
+                                href="?page=4">
+                                4                            </a>
+                                                    <a
+                                class="pagi-btn page-num "
+                                href="?page=5">
+                                5                            </a>
+                        
+                        <a
+                            class="pagi-btn "
+                            href="?page=2">
+                            &gt;
+                        </a>
+                    </div>
+                </div>
+            
+        </div>
+    </section>
+</div>
+
+<div class="video-modal-overlay" id="trackVideoModal" onclick="handleTrackModalClick(event)">
+    <div class="track-modal-box">
+        <button class="track-modal-close" onclick="closeTrackVideo()">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <div class="track-iframe-wrap" id="trackIframeContainer">
+            <iframe
+                id="trackVideoIframe"
+                src=""
+                frameborder="0"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<script>
+    function handleTrackImageError(img) {
+        const fallback = img.getAttribute('data-fallback') || '';
+        const defaultImg = img.getAttribute('data-default') || '';
+
+        if (!img.dataset.errorStep) {
+            img.dataset.errorStep = '1';
+            if (fallback && img.src !== fallback) {
+                img.src = fallback;
+                return;
+            }
+        }
+
+        if (img.dataset.errorStep === '1') {
+            img.dataset.errorStep = '2';
+            if (defaultImg && img.src !== defaultImg) {
+                img.src = defaultImg;
+                return;
+            }
+        }
+
+        img.onerror = null;
+    }
+
+    function openVideoModalTrack(type, id) {
+        const modal = document.getElementById('trackVideoModal');
+        const iframe = document.getElementById('trackVideoIframe');
+        const container = document.getElementById('trackIframeContainer');
+
+        let src = "";
+
+        if (type === 'youtube') {
+            src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&enablejsapi=1`;
+            container.style.aspectRatio = "16/9";
+            container.style.height = "auto";
+        } else if (type === 'spotify') {
+            src = `https://open.spotify.com/embed/track/${id}`;
+            container.style.aspectRatio = "unset";
+            container.style.height = "352px";
+        }
+
+        iframe.src = src;
+        modal.classList.add('is-active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeTrackVideo() {
+        const modal = document.getElementById('trackVideoModal');
+        const iframe = document.getElementById('trackVideoIframe');
+
+        iframe.src = "";
+        modal.classList.remove('is-active');
+        document.body.style.overflow = '';
+    }
+
+    function handleTrackModalClick(event) {
+        if (event.target.id === 'trackVideoModal') {
+            closeTrackVideo();
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const clearBtn = document.getElementById('clearSearchBtn');
+        const searchInput = document.getElementById('searchTracksInput');
+        const searchForm = document.getElementById('tracksSearchForm');
+
+        if (clearBtn) {
+            clearBtn.addEventListener('click', () => {
+                window.location.href = '?page=1';
+            });
+        }
+
+        if (searchInput && searchForm) {
+            let searchTimer = null;
+            let lastValue = searchInput.value.trim();
+
+          searchInput.addEventListener('input', function () {
+    const currentValue = this.value.trim();
+    clearTimeout(searchTimer);
+
+    searchTimer = setTimeout(() => {
+        // Fetch the new content without reloading the page
+        fetch(`?search=${encodeURIComponent(currentValue)}&page=1`)
+            .then(response => response.text())
+            .then(html => {
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(html, 'text/html');
+                
+                // Only replace the grid and pagination
+                const newGrid = doc.getElementById('tracksGridContainer');
+                const newPagi = doc.querySelector('.pagination-modern-wrapper');
+                
+                document.getElementById('tracksGridContainer').innerHTML = newGrid.innerHTML;
+                
+                const pagiWrapper = document.querySelector('.pagination-modern-wrapper');
+                if (newPagi && pagiWrapper) {
+                    pagiWrapper.innerHTML = newPagi.innerHTML;
+                } else if (newPagi) {
+                    // If pagination didn't exist before but does now
+                    document.querySelector('.tracks-container').appendChild(newPagi);
+                }
+                
+                // Update URL without reloading (optional, for bookmarking)
+                const newUrl = window.location.protocol + "//" + window.location.host + window.location.pathname + `?search=${encodeURIComponent(currentValue)}&page=1`;
+                window.history.pushState({path:newUrl}, '', newUrl);
+            });
+    }, 400); // Increased slightly for better typing experience
+});
+        }
+    });
+</script>
+
+<footer class="tips-footer" id="contact">
+  <div class="tips-footer-container">
+    <div class="tips-footer-top">
+
+      <div class="tips-footer-logo">
+        <img src="../assets/img/logo-light.png" alt="Tips Music Logo" />
+        <p>India’s leading music label and production house.</p>
+      </div>
+
+      <div class="tips-footer-links">
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="licensing-proces">Licensing Process</a></li>
+            <li><a href="faq">FAQ’s</a></li>
+            <li><a href="#" onclick="openMapModal()" style="color:#ffffff;">Locate Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <p><i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bbd7d2d8ded5c8d2d5dcfbcfd2cbc895d2d5">[email&#160;protected]</a></p>
+          <p><i class="fas fa-phone"></i> 9833873030</p>
+          <p><i class="fas fa-map-marker-alt"></i> Mumbai</p>
+        </div>
+
+      </div>
+
+      <div class="tips-footer-social">
+        <h4>Follow Us</h4>
+        <div class="tips-social-icons">
+          <a href="https://www.youtube.com/@tipsofficial" class="youtube" target="_blank"><i
+              class="fab fa-youtube"></i></a>
+          <a href="https://www.instagram.com/tips?igsh=aHVpbGpjM3EybTBo" class="instagram" target="_blank"><i
+              class="fab fa-instagram"></i></a>
+          <a href="https://whatsapp.com/channel/0029Va4VLV5B4hdKfgWRip2G" class="whatsapp" target="_blank"><i
+              class="fab fa-whatsapp"></i></a>
+          <a href="https://m.facebook.com/TipsMusic/" class="facebook" target="_blank"><i
+              class="fab fa-facebook-f"></i></a>
+          <a href="https://x.com/tipsofficial" class="x-twitter" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" viewBox="0 0 512 512">
+              <path
+                d="M389.2 48H470L304.8 238.7 500 464H356.2L248 337.3 121.6 464H42L216.6 259.5 28 48H176.2l97.5 115.8L389.2 48z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tips-footer-bottom">
+    <p>© 2026 Tips Music. All rights reserved.</p>
+      </div>
+  </div>
+</footer>
+
+
+<!-- Map Modal -->
+<div id="mapModal" class="map-modal">
+  <div class="map-modal-content">
+    <span class="close-map" onclick="closeMapModal()">&times;</span>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.803369487553!2d72.83164011427424!3d19.072380987090003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c90e80208a9f%3A0xb6e29a5f26786229!2sTips+Industries+Ltd+%26+Tips+Films!5e0!3m2!1sen!2sin!4v1532656330639"
+      width="100%" height="450" style="border:0" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  function openMapModal() {
+    document.getElementById("mapModal").style.display = "flex";
+  }
+  function closeMapModal() {
+    document.getElementById("mapModal").style.display = "none";
+  }
+</script>
+
+<style>
+  /* ===== Map Modal Styles ===== */
+  .map-modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(20, 20, 20, 0.8);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .map-modal-content {
+    background: #fff;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 0.4s ease;
+  }
+
+  .map-modal iframe {
+    border-radius: 0 0 16px 16px;
+    display: block;
+  }
+
+  .close-map {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    color: #333;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    z-index: 10;
+  }
+
+  .close-map:hover {
+    color: #ff4b2b;
+  }
+
+  /* Animation */
+  @keyframes fadeInUp {
+    from {
+      transform: translateY(30px);
+      opacity: 0;
+    }
+
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .map-modal-content {
+      width: 90%;
+      height: 70%;
+    }
+
+    .map-modal iframe {
+      height: 100%;
+    }
+  }
+</style>
+
+<!-- Video Popup (Global) -->
+<div id="videoPopup" class="video-popup">
+  <div class="video-popup-content">
+    <button class="close-popup" onclick="closeVideoPopup()">&times;</button>
+    <iframe id="videoFrame" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<script>
+  function openVideoPopup(url) {
+    // Auto-play fix
+    const videoUrl = url + "?autoplay=1";
+    document.getElementById('videoFrame').src = videoUrl;
+    document.getElementById('videoPopup').style.display = 'flex';
+  }
+
+  function closeVideoPopup() {
+    document.getElementById('videoPopup').style.display = 'none';
+    document.getElementById('videoFrame').src = '';
+  }
+</script>
+
+<style>
+  /* Video Popup Styles */
+  .video-popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 20000;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+  }
+
+  .video-popup-content {
+    width: 90%;
+    max-width: 800px;
+    aspect-ratio: 16/9;
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  }
+
+  .video-popup-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .close-popup {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    /* Outside or corner */
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 20001;
+    /* Ensure clickable */
+    top: 10px;
+    right: 15px;
+    /* Inside top right for mobile/easy click */
+    background: rgba(0, 0, 0, 0.5);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .close-popup:hover {
+    background: #e50914;
+  }
+</style>

@@ -1,0 +1,345 @@
+{
+  "checkedAt": "2026-11-07",
+  "scope": "Pending IDs from the retrieved modern inventory; not complete Hindi film coverage",
+  "beforeRecords": 567,
+  "processed": [
+    {
+      "id": "e252d9cb-55a1-4f88-bd40-eb8e3a8fcf11",
+      "title": "Deva Hamare Ganpati Bappa",
+      "year": 2020,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "18d8b040-959b-4180-80a8-833642021b8f",
+      "title": "Har Har Mahadev Bholenath",
+      "year": 2021,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "3343b2bf-7a66-41e0-8a5d-6e0a46d0c0ff",
+      "title": "Dariya Hai (From “ Do Baaraa”)",
+      "year": 2022,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "f04cb395-21f5-4912-9a03-ddd4dcb7e060",
+      "title": "Instrumental transition",
+      "year": 2023,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "85ede07d-3455-4e10-b0cd-c67ddde8493f",
+      "title": "Bezaar",
+      "year": 2024,
+      "sourceTracks": 0,
+      "newRecords": 0,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "494be5b5-991f-485e-9ee3-8ff438cf7e68",
+      "title": "Kya Ye Main Hoon",
+      "year": 2025,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "82552e1c-675b-4575-a126-902d1ff245f8",
+      "title": "Jee Liya",
+      "year": 2026,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "fb0c8592-ec02-4f1f-b278-82a35038967b",
+      "title": "Shri Durga Chalisa",
+      "year": 2020,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "78371504-461a-4e69-a946-7a4d560952ed",
+      "title": "Hamsar",
+      "year": 2021,
+      "sourceTracks": 0,
+      "newRecords": 0,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "6570d626-80c9-4312-8b75-b149b8ffb3f4",
+      "title": "Chali Jaa",
+      "year": 2022,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "8ef08f9e-e111-4d27-9d08-e1cb5961989a",
+      "title": "Mere Ho Jao",
+      "year": 2023,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "e5a8b91c-dcfd-4614-8756-dbf2512a091c",
+      "title": "Chuigam Fobari",
+      "year": 2024,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "e95fea39-4580-4eaa-b96a-9d408ebc454f",
+      "title": "Kaash",
+      "year": 2025,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "75d85460-be0a-4540-9149-f2d1e3a9822c",
+      "title": "Arzoo",
+      "year": 2026,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "971a30b4-7c89-4d8e-a271-bfac20b70f61",
+      "title": "Tu Hi Tu Meri Nas-Nas Mein",
+      "year": 2020,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "34caf20d-b3b9-49b9-92fa-db173e28fdfa",
+      "title": "Jai Hind",
+      "year": 2021,
+      "sourceTracks": 6,
+      "newRecords": 6,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "dd55438a-3c60-4256-9f57-ce7319d1706d",
+      "title": "Liger (Original Motion Picture Soundtrack)",
+      "year": 2022,
+      "sourceTracks": 8,
+      "newRecords": 7,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "4cc3fb16-50b7-43d7-a062-9e6c2047eb90",
+      "title": "Kya Leke Aaya Jagat Mein",
+      "year": 2023,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "6de70341-9eb7-43d0-9dd1-7fee3014f1da",
+      "title": "Aaj Bhi",
+      "year": 2024,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "75f3835e-45cd-42ea-9344-446858f8e7f4",
+      "title": "Fern der Wurzel (Neuaufnahme 2025)",
+      "year": 2025,
+      "sourceTracks": 11,
+      "newRecords": 11,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "ea820d16-71a2-4d82-bc57-e9aab1573ead",
+      "title": "Thodi Kam",
+      "year": 2026,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "6f08aab7-ba4a-44bf-8617-48b135064df0",
+      "title": "The Mashup",
+      "year": 2020,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "96977a17-38e2-4969-879d-e3cd8897e631",
+      "title": "Buri Nazar",
+      "year": 2021,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "50c0987b-50f4-40d7-a031-2c22dcc64b87",
+      "title": "Happy Life",
+      "year": 2022,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "7fec0ef4-497d-42bd-a456-44aacabb7911",
+      "title": "Future Mehbooba",
+      "year": 2023,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "351a0d90-88a3-4810-994b-1322a3ef6836",
+      "title": "Out of Control",
+      "year": 2024,
+      "sourceTracks": 9,
+      "newRecords": 9,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "51e9ff9f-2147-44c1-b848-c6ad1801f823",
+      "title": "The Royals",
+      "year": 2025,
+      "sourceTracks": 6,
+      "newRecords": 6,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "42a7c6be-1527-4005-89a3-3049204f7532",
+      "title": "Ladki Kathiyawadi",
+      "year": 2026,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "9a48144d-38ff-41ce-885b-d0da7379981a",
+      "title": "Bandish Bandits",
+      "year": 2020,
+      "sourceTracks": 11,
+      "newRecords": 11,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "868779ae-c7d1-41ee-83ee-d60ceffb72d1",
+      "title": "Up wale bhaiya",
+      "year": 2021,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "429f1274-baba-41b4-a927-4fc6b2b49c35",
+      "title": "Mazaak",
+      "year": 2022,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "0b739e1a-804d-4c12-969f-91a1beb286ad",
+      "title": "Hum Tum Tum Hum",
+      "year": 2023,
+      "sourceTracks": 2,
+      "newRecords": 2,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "053a3d19-333a-4789-9d33-7aa8e4e3a98b",
+      "title": "Jigra",
+      "year": 2024,
+      "sourceTracks": 7,
+      "newRecords": 7,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "3aef3cdc-cf0c-4d14-a75d-56ce50c2c0f9",
+      "title": "TERE BAAT ME DAM NAHI",
+      "year": 2025,
+      "sourceTracks": 0,
+      "newRecords": 0,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "89b93a98-8818-4ce8-a190-b029979f1303",
+      "title": "Agyakaari 2",
+      "year": 2026,
+      "sourceTracks": 10,
+      "newRecords": 10,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "7cb7b66b-721b-4af0-a5e3-c8addb482492",
+      "title": "Chhori Patata Hai (Meme Remix)",
+      "year": 2020,
+      "sourceTracks": 0,
+      "newRecords": 0,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "9b8e11e9-c381-41fd-858d-eb54e543ba4e",
+      "title": "Insaaf dilao",
+      "year": 2021,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "3bfc50f9-8472-47a7-a142-e7e9c8ad0cb6",
+      "title": "CHASE DOWN",
+      "year": 2022,
+      "sourceTracks": 5,
+      "newRecords": 5,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "f3fec587-f83e-49c0-814b-22e22cdb055d",
+      "title": "Kalla Ve",
+      "year": 2023,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "823102b7-84dd-4d45-aa13-3be6d14c2c90",
+      "title": "जीवन की यादें",
+      "year": 2024,
+      "sourceTracks": 2,
+      "newRecords": 2,
+      "status": "tracklist imported"
+    },
+    {
+      "id": "3c3900d8-0e7a-4250-ba98-8ae25aba3213",
+      "title": "Shehron Ki Shaam",
+      "year": 2025,
+      "sourceTracks": 1,
+      "newRecords": 1,
+      "status": "tracklist imported"
+    }
+  ],
+  "failures": [
+    {
+      "id": "3c0e869c-1a33-43cc-801c-2f9359790f8e",
+      "reason": "HTTP Error 503: Service Temporarily Unavailable"
+    }
+  ],
+  "skippedUncached": 0,
+  "afterRecords": 669,
+  "remainingPendingReleases": 2632,
+  "stoppedReason": "Provider rate limit or temporary outage"
+}

@@ -1,0 +1,6 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const elements=new Map();const element=()=>({value:'',dataset:{},classList:{toggle(){}},scrollIntoView(){},focus(){},showModal(){},close(){}});
+const context=vm.createContext({document:{querySelector(s){if(!elements.has(s))elements.set(s,element());return elements.get(s)},querySelectorAll(){return []},addEventListener(){}},localStorage:{getItem(){return '[]'},setItem(){}},console});
+vm.runInContext(fs.readFileSync('dist/app.js','utf8'),context);
+vm.runInContext(`assertions = [songs.length===16,score(songs[1],'Mukesh')>0,score(songs[2],'rain')>0,score(songs[5],'लग जा गले')>0];state.query='Kishore';render();assertions.push(document.querySelector('#resultCount').textContent.startsWith('3 songs'));state.query='';state.year=1930;render();assertions.push(!document.querySelector('#empty').hidden);state.year=null;state.view='saved';saved=[0];render();assertions.push(document.querySelector('#resultCount').textContent.startsWith('1 songs'));detail(0);assertions.push(document.querySelector('#dialogBody').innerHTML.includes('youtube.com/results'));`,context);
+assert(context.assertions.every(Boolean));console.log('8 checks passed: catalogue, artist/clue/Hindi search, ranked results, empty year, saved collection, listening links.');

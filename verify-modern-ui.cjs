@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const nodes=new Map(),inserted=[],navigation=[];const node=()=>({value:'',innerHTML:'',prepend(){},append(){},addEventListener(){},querySelector(){return node()},scrollIntoView(){}});
+const arq=s=>{if(!nodes.has(s))nodes.set(s,node());return nodes.get(s)};
+let renders=0;const c=vm.createContext({catalogueReferenceYear:2026,arq,artistEscape:String,catalogueYear:r=>r.releaseYear??null,broadCatalogue:[{id:'x',releaseYear:2024}],tipsCatalogue:[],catalogueState:{query:'old',decade:1950},renderExtendedCatalogue:()=>renders++,archivePanel:{before:x=>inserted.push(x),addEventListener(){},scrollIntoView(){}},document:{createElement:node,addEventListener(){},querySelector:()=>({prepend:x=>navigation.push(x)})},openCatalogueRecord(){}});
+arq('#resetArchive').click=()=>{c.catalogueState={query:'',decade:'',limit:30}};arq('#archiveDecade').onchange=()=>{};
+vm.runInContext(fs.readFileSync('dist/modern.js','utf8'),c);
+assert.equal(inserted.length,1);assert.equal(navigation.length,1);
+vm.runInContext('browseModern("2024","tips")',c);
+assert.equal(c.catalogueState.year,'2024');assert.equal(c.catalogueState.provider,'tips');assert.equal(c.catalogueState.query,'');assert.equal(c.catalogueState.decade,'');
+arq('#archiveYear').onchange({target:{value:'2021'}});assert.equal(c.catalogueState.year,'2021');assert.equal(arq('#archiveDecade').value,'');
+arq('#archiveDecade').onchange({target:{value:'1990'}});assert.equal(c.catalogueState.year,'');assert(renders>=2);
+console.log('10 modern navigation checks passed: controls render, year/source routes clear stale filters, and decade changes clear exact years.');

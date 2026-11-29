@@ -1,0 +1,15 @@
+const fs=require('node:fs');
+let html=fs.readFileSync('dist/index.html','utf8');
+if(!html.includes('src="modern-catalogue.js"'))html=html.replace('<script src="catalogue-core.js">','<script src="modern-catalogue.js"></script><script src="tips-catalogue.js"></script><script src="catalogue-core.js">');
+if(!html.includes('src="modern.js"'))html=html.replace('</body>','<script src="modern.js"></script></body>');
+fs.writeFileSync('dist/index.html',html);
+let core=fs.readFileSync('dist/catalogue-core.js','utf8');
+core=core.replace("return (!q||", "return (!filter.year||year===+filter.year)&&(!filter.provider||filter.provider==='all'||discoveryNormalize(r.sourceLabel).includes(filter.provider))&&(!q||");
+fs.writeFileSync('dist/catalogue-core.js',core);
+let cat=fs.readFileSync('dist/catalogue.js','utf8');
+cat=cat.replace('...soundtrackCatalogue,...earlyCatalogue,','...soundtrackCatalogue,...earlyCatalogue,...modernCatalogue,...tipsCatalogue,');
+fs.writeFileSync('dist/catalogue.js',cat);
+let sources=fs.readFileSync('dist/sources.js','utf8');
+sources=sources.replace("const musicSources=[","const musicSources=[\n {name:'Tips Music',url:'https://tipsforbrands.in/see-more-tracks',kind:'Official label',status:'Imported',detail:()=>`${tipsCatalogue.length} source-linked track records. Public directory provider links are retained; missing dates and credits stay pending. This is not the complete Tips commercial catalogue.`},");
+sources=sources.replace('${earlyCatalogue.length} historical recording IDs retained.','${earlyCatalogue.length} historical and ${modernCatalogue.length} modern recording IDs retained.');
+fs.writeFileSync('dist/sources.js',sources);

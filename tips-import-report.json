@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-11-06",
+  "records": 96,
+  "scope": "Five public directory pages; not the complete Tips commercial catalogue; dates/language/credits require further review",
+  "pages": [
+    {
+      "page": 1,
+      "source": "https://tipsforbrands.in/see-more-tracks?page=1",
+      "status": "imported",
+      "records": 20
+    },
+    {
+      "page": 2,
+      "source": "https://tipsforbrands.in/see-more-tracks?page=2",
+      "status": "imported",
+      "records": 20
+    },
+    {
+      "page": 3,
+      "source": "https://tipsforbrands.in/see-more-tracks?page=3",
+      "status": "imported",
+      "records": 20
+    },
+    {
+      "page": 4,
+      "source": "https://tipsforbrands.in/see-more-tracks?page=4",
+      "status": "imported",
+      "records": 20
+    },
+    {
+      "page": 5,
+      "source": "https://tipsforbrands.in/see-more-tracks?page=5",
+      "status": "imported",
+      "records": 16
+    }
+  ],
+  "reviewedAlbumRecords": 6,
+  "totalRetainedRecords": 102
+}

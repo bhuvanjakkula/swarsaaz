@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novex | Music Licensing & Public Performance Rights</title>
+    <meta
+      name="description"
+      content="India's trusted music licensing company. Get public performance rights for your business, events, and venues. Licensed music from Saregama, Zee Music, Yash Raj Films & more."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://novex.audio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Novex" />
+    <meta property="og:title" content="Novex | Music Licensing & Public Performance Rights" />
+    <meta
+      property="og:description"
+      content="India's trusted music licensing company. Get public performance rights for your business, events, and venues."
+    />
+    <meta property="og:url" content="https://novex.audio/" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=1200&auto=format&fit=crop"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Novex | Music Licensing & Public Performance Rights" />
+    <meta
+      name="twitter:description"
+      content="India's trusted music licensing company. Get public performance rights for your business, events, and venues."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=1200&auto=format&fit=crop"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=70&w=800&auto=format&fit=crop"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://novex.audio/#organization",
+            "name": "Novex",
+            "url": "https://novex.audio/",
+            "logo": "https://novex.audio/favicon.svg",
+            "email": "contact@novex.in",
+            "telephone": "+91-22-26748800",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "B-301, Remi BizCourt, Plot No.9, Shah Industrial Estate, Off Veera Desai Road",
+              "addressLocality": "Andheri (West)",
+              "addressRegion": "Mumbai",
+              "postalCode": "400058",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://novex.audio/#website",
+            "url": "https://novex.audio/",
+            "name": "Novex",
+            "publisher": {
+              "@id": "https://novex.audio/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://novex.audio/#webpage",
+            "url": "https://novex.audio/",
+            "name": "Novex | Music Licensing & Public Performance Rights",
+            "description": "India's trusted music licensing company for public performance rights, copyright protection, and anti-piracy services.",
+            "isPartOf": {
+              "@id": "https://novex.audio/#website"
+            }
+          }
+        ]
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script defer project-code="7ip30cizgxdr" src="https://easysite.ai/ezsite-api.js"></script>
+    <script defer src="https://easysite.ai/ezsite-chatbot.js"></script>
+    <script type="module" crossorigin src="/assets/index-r4fEOxM5.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C9iGNNvY.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"df93dad832f6405caa4c5fc7b4f176c7","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

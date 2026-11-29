@@ -1,0 +1,1376 @@
+{
+  "origin": "https://swarkhoj-music-universe.bhuvanjakkula.chatgpt.site",
+  "results": [
+    {
+      "kind": "video",
+      "id": "-fiPfbomafI",
+      "expectedTitle": "Awara Hoon",
+      "checkedAt": "2026-11-07T11:24:38.790Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "IPjqtVGdijk",
+      "expectedTitle": "Hawa Chale Kaise",
+      "checkedAt": "2026-11-07T11:24:50.153Z",
+      "status": "playing",
+      "actualTitle": "Hawa Chale Kaise | Full Song | Daag | Rajesh Khanna, Sharmila | Lata Mangeshkar | Laxmikant-Pyarelal",
+      "actualVideoId": "IPjqtVGdijk"
+    },
+    {
+      "kind": "video",
+      "id": "nm6drB5O-OY",
+      "expectedTitle": "Jab Bhi Jee Chahe",
+      "checkedAt": "2026-11-07T11:24:56.853Z",
+      "status": "playing",
+      "actualTitle": "Jab Bhi Jee Chahe | Full Song | Daag | Rajesh Khanna, Sharmila | Lata Mangeshkar, Laxmikant-Pyarelal",
+      "actualVideoId": "nm6drB5O-OY"
+    },
+    {
+      "kind": "video",
+      "id": "IsKN8iylATk",
+      "expectedTitle": "Mere Dil Mein Aaj Kya Hai",
+      "checkedAt": "2026-11-07T11:25:02.357Z",
+      "status": "playing",
+      "actualTitle": "Mere Dil Mein Aaj Kya Hai | Full Song | Daag | Rajesh Khanna, Sharmila Tagore | Kishore Kumar",
+      "actualVideoId": "IsKN8iylATk"
+    },
+    {
+      "kind": "video",
+      "id": "OiTrVNa6x00",
+      "expectedTitle": "Ni Main Yaar Manana Ni",
+      "checkedAt": "2026-11-07T11:25:11.026Z",
+      "status": "playing",
+      "actualTitle": "Ni Main Yaar Manana Ni | Full Song | Daag | Rajesh Khanna, Sharmila Tagore | Lata Mangeshkar",
+      "actualVideoId": "OiTrVNa6x00"
+    },
+    {
+      "kind": "video",
+      "id": "xMnHrWi3LGE",
+      "expectedTitle": "Main Pal Do Pal Ka Shair Hoon",
+      "checkedAt": "2026-11-07T11:25:17.055Z",
+      "status": "playing",
+      "actualTitle": "Main Pal Do Pal Ka Shair Hoon Song | मैं पल दो पल का शायर हूँ | Kabhi Kabhie | Amitabh | Mukesh",
+      "actualVideoId": "xMnHrWi3LGE"
+    },
+    {
+      "kind": "video",
+      "id": "6XMMfyw0ZOw",
+      "expectedTitle": "Pyar Kar Liya To Kya",
+      "checkedAt": "2026-11-07T11:25:27.593Z",
+      "status": "playing",
+      "actualTitle": "Pyar Kar Liya To Kya | Full Song | Kabhi Kabhie | Rishi Kapoor, Neetu Singh | Kishore Kumar, Khayyam",
+      "actualVideoId": "6XMMfyw0ZOw"
+    },
+    {
+      "kind": "video",
+      "id": "HyCJVyohW44",
+      "expectedTitle": "Tera Phoolon Jaisa Rang",
+      "checkedAt": "2026-11-07T11:25:37.788Z",
+      "status": "playing",
+      "actualTitle": "Tera Phoolon Jaisa Rang | Full Song | Kabhi Kabhie | Rishi Kapoor, Neetu Singh | Kishore Kumar, Lata",
+      "actualVideoId": "HyCJVyohW44"
+    },
+    {
+      "kind": "video",
+      "id": "q5t2w6YLHao",
+      "expectedTitle": "Dhoom Mache Dhoom",
+      "checkedAt": "2026-11-07T11:25:45.341Z",
+      "status": "playing",
+      "actualTitle": "Dhoom Mache Dhoom | Full Song | Kaala Patthar | Shashi, Shatrughan, Neetu, Parveen | Lata, Mahendra",
+      "actualVideoId": "q5t2w6YLHao"
+    },
+    {
+      "kind": "video",
+      "id": "zzkT8YZ-34U",
+      "expectedTitle": "Jag Gaya Jag Gaya",
+      "checkedAt": "2026-11-07T11:25:57.349Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "k3jbejip8Eo",
+      "expectedTitle": "Meri Dooron Se Aai Baraat",
+      "checkedAt": "2026-11-07T11:26:09.365Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "7dO_MS9tZ5E",
+      "expectedTitle": "Dekha Ek Khwab",
+      "checkedAt": "2026-11-07T11:26:21.369Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "XJguMcymgMo",
+      "expectedTitle": "Ladki Hai Ya Shola",
+      "checkedAt": "2026-11-07T11:26:33.198Z",
+      "status": "playing",
+      "actualTitle": "Ladki Hai Ya Shola | Full Song | Silsila | Amitabh Bachchan, Rekha | Kishore Kumar, Lata Mangeshkar",
+      "actualVideoId": "XJguMcymgMo"
+    },
+    {
+      "kind": "video",
+      "id": "KTLXBc8SrnI",
+      "expectedTitle": "Neela Aasman So Gaya (Female)",
+      "checkedAt": "2026-11-07T11:26:45.214Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "IlyrsH-asW4",
+      "expectedTitle": "Sar Se Sarke",
+      "checkedAt": "2026-11-07T11:26:57.228Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "EuaCZQtOuEg",
+      "expectedTitle": "Aa Meri Jaan",
+      "checkedAt": "2026-11-07T11:27:09.233Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "dRvvrAmcCJw",
+      "expectedTitle": "Chandni O Meri Chandni",
+      "checkedAt": "2026-11-07T11:27:21.247Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "_vyH0lskifo",
+      "expectedTitle": "Lagi Aaj Sawan Ki",
+      "checkedAt": "2026-11-07T11:27:33.267Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "9USMYp-Dn5k",
+      "expectedTitle": "Main Sasural Nahin Jaoongi",
+      "checkedAt": "2026-11-07T11:27:45.272Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "gDV1G19aai0",
+      "expectedTitle": "Mehbooba",
+      "checkedAt": "2026-11-07T11:27:57.274Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "ASeNdyCF-4s",
+      "expectedTitle": "Tu Mujhe Suna",
+      "checkedAt": "2026-11-07T11:28:09.283Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "8pQxh2HtFXs",
+      "expectedTitle": "Chudiyan Khanak Gayeen",
+      "checkedAt": "2026-11-07T11:28:21.298Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "ROYoch5G460",
+      "expectedTitle": "Gudiya Rani",
+      "checkedAt": "2026-11-07T11:28:33.306Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "Mag04um99xg",
+      "expectedTitle": "Kabhi Main Kahoon",
+      "checkedAt": "2026-11-07T11:28:45.312Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "F-EiO5PM524",
+      "expectedTitle": "Megha Re Megha",
+      "checkedAt": "2026-11-07T11:28:57.315Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "0sUGPDhc5pY",
+      "expectedTitle": "Meri Bindiya",
+      "checkedAt": "2026-11-07T11:29:09.321Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "TDuoNoUPnIk",
+      "expectedTitle": "Mohe Chhedo Na",
+      "checkedAt": "2026-11-07T11:29:18.308Z",
+      "status": "playing",
+      "actualTitle": "Mohe Chhedo Na | Full Song | Lamhe | Anil Kapoor, Sridevi | Lata Mangeshkar, Shiv-Hari, Anand Bakshi",
+      "actualVideoId": "TDuoNoUPnIk"
+    },
+    {
+      "kind": "video",
+      "id": "ckJIT0vUPqk",
+      "expectedTitle": "Yaad Nahin Bhool Gaya",
+      "checkedAt": "2026-11-07T11:29:23.547Z",
+      "status": "playing",
+      "actualTitle": "Yaad Nahin Bhool Gaya Song | Lamhe | Sridevi | Lata Mangeshkar, Suresh Wadkar | Shiv-Hari | Anand B",
+      "actualVideoId": "ckJIT0vUPqk"
+    },
+    {
+      "kind": "video",
+      "id": "ReJ5ZQhu3Bw",
+      "expectedTitle": "Yeh Lamhe Yeh Pal",
+      "checkedAt": "2026-11-07T11:29:31.907Z",
+      "status": "playing",
+      "actualTitle": "Yeh Lamhe Yeh Pal Song | Lamhe | Anil Kapoor, Sridevi | Hariharan | Shiv-Hari | Anand Bakshi",
+      "actualVideoId": "ReJ5ZQhu3Bw"
+    },
+    {
+      "kind": "video",
+      "id": "bue7fClXlkI",
+      "expectedTitle": "Ang Se Ang Lagana",
+      "checkedAt": "2026-11-07T11:29:42.527Z",
+      "status": "playing",
+      "actualTitle": "Ang Se Ang Lagana | Holi Song | Darr | Shah Rukh Khan, Juhi, Sunny Deol, अंग से अंग लगाना, होली Song",
+      "actualVideoId": "bue7fClXlkI"
+    },
+    {
+      "kind": "video",
+      "id": "dIsqDRLD7c8",
+      "expectedTitle": "Darwaza Band Karlo",
+      "checkedAt": "2026-11-07T11:29:52.673Z",
+      "status": "playing",
+      "actualTitle": "Darwaza Band Karlo Song | Darr | Sunny Deol, Juhi Chawla | Abhijeet Bhattacharya, Lata Mangeshkar",
+      "actualVideoId": "dIsqDRLD7c8"
+    },
+    {
+      "kind": "video",
+      "id": "n_oP9Onj0r0",
+      "expectedTitle": "Jaadu Teri Nazar",
+      "checkedAt": "2026-11-07T11:30:01.565Z",
+      "status": "playing",
+      "actualTitle": "Jaadu Teri Nazar Song | Darr | Shah Rukh Khan, Juhi Chawla | Udit Narayan | Shiv-Hari | Anand Bakshi",
+      "actualVideoId": "n_oP9Onj0r0"
+    },
+    {
+      "kind": "video",
+      "id": "tfSqvusJiFI",
+      "expectedTitle": "Likha Hai Yeh",
+      "checkedAt": "2026-11-07T11:30:11.529Z",
+      "status": "playing",
+      "actualTitle": "Likha Hai Yeh | Full Song | Darr | Sunny Deol, Juhi Chawla | A Hariharan, Lata Mangeshkar, Shiv-Hari",
+      "actualVideoId": "tfSqvusJiFI"
+    },
+    {
+      "kind": "video",
+      "id": "utwhUTxyOjQ",
+      "expectedTitle": "Ghar Aaja Pardesi",
+      "checkedAt": "2026-11-07T11:30:23.531Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "-bNwqXvMuB8",
+      "expectedTitle": "Mehndi Laga Ke Rakhna",
+      "checkedAt": "2026-11-07T11:30:35.537Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "s1LozokQjIg",
+      "expectedTitle": "Mere Khwabon Mein",
+      "checkedAt": "2026-11-07T11:30:47.542Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "jBpRItrod-Q",
+      "expectedTitle": "Ruk Ja O Dil Deewane",
+      "checkedAt": "2026-11-07T11:30:59.557Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "cNV5hLSa9H8",
+      "expectedTitle": "Tujhe Dekha To",
+      "checkedAt": "2026-11-07T11:31:11.565Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "96YVQBjrtWE",
+      "expectedTitle": "Zara Sa Jhoom Loon Main",
+      "checkedAt": "2026-11-07T11:31:21.635Z",
+      "status": "playing",
+      "actualTitle": "Zara Sa Jhoom Loon Main | Full Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | DDLJ",
+      "actualVideoId": "96YVQBjrtWE"
+    },
+    {
+      "kind": "video",
+      "id": "OEpFiDKqH7E",
+      "expectedTitle": "Are Re Are",
+      "checkedAt": "2026-11-07T11:31:27.695Z",
+      "status": "playing",
+      "actualTitle": "Are Re Are Song | Dil To Pagal Hai | Shah Rukh Khan, Madhuri Dixit | Lata Mangeshkar, Udit Narayan",
+      "actualVideoId": "OEpFiDKqH7E"
+    },
+    {
+      "kind": "video",
+      "id": "IsPOtygII-Q",
+      "expectedTitle": "Bholi Si Surat",
+      "checkedAt": "2026-11-07T11:31:39.702Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "bWNkpJdkOj4",
+      "expectedTitle": "Dil To Pagal Hai",
+      "checkedAt": "2026-11-07T11:31:43.828Z",
+      "status": "playing",
+      "actualTitle": "Dholna | Full Song | Dil To Pagal Hai | Shah Rukh Khan, Madhuri Dixit, Lata Mangeshkar, Udit Narayan",
+      "actualVideoId": "bWNkpJdkOj4"
+    },
+    {
+      "kind": "video",
+      "id": "b4zBHwwVmi0",
+      "expectedTitle": "Ek Duje Ke Vaaste",
+      "checkedAt": "2026-11-07T11:31:55.228Z",
+      "status": "playing",
+      "actualTitle": "Ek Duje Ke Vaaste | Full Song (with Dailogues) | Dil To Pagal Hai | Shah Rukh Khan, Madhuri Dixit",
+      "actualVideoId": "b4zBHwwVmi0"
+    },
+    {
+      "kind": "video",
+      "id": "u6bk53x2Kno",
+      "expectedTitle": "Koi Ladki Hai",
+      "checkedAt": "2026-11-07T11:32:05.236Z",
+      "status": "playing",
+      "actualTitle": "Koi Ladki Hai Song | Dil To Pagal Hai | Shah Rukh Khan, Madhuri Dixit, Karisma Kapoor | Lata, Udit",
+      "actualVideoId": "u6bk53x2Kno"
+    },
+    {
+      "kind": "video",
+      "id": "tvxXAZo1Hlg",
+      "expectedTitle": "Pyar Kar",
+      "checkedAt": "2026-11-07T11:32:16.594Z",
+      "status": "playing",
+      "actualTitle": "Pyar Kar Song | Dil To Pagal Hai | Shah Rukh Khan, Madhuri, Karisma | Lata Mangeshkar, Udit Narayan",
+      "actualVideoId": "tvxXAZo1Hlg"
+    },
+    {
+      "kind": "video",
+      "id": "PV9mK4igJng",
+      "expectedTitle": "The Dance Of Envy - Instrumental",
+      "checkedAt": "2026-11-07T11:32:28.597Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "eM8Mjuq4MwQ",
+      "expectedTitle": "Aankhein Khuli",
+      "checkedAt": "2026-11-07T11:32:40.552Z",
+      "status": "playing",
+      "actualTitle": "Aankhein Khuli Song | Mohabbatein | Shah Rukh Khan, Aishwarya Rai | Lata Mangeshkar, Udit Narayan",
+      "actualVideoId": "eM8Mjuq4MwQ"
+    },
+    {
+      "kind": "video",
+      "id": "kzTWRX9Dhrg",
+      "expectedTitle": "Chalte Chalte",
+      "checkedAt": "2026-11-07T11:32:52.549Z",
+      "status": "playing",
+      "actualTitle": "Chalte Chalte | Full Song | Mohabbatein | Shah Rukh Khan, Uday Chopra, Jugal Hansraj, Jimmy Shergill",
+      "actualVideoId": "kzTWRX9Dhrg"
+    },
+    {
+      "kind": "video",
+      "id": "zWPsjhBaRb0",
+      "expectedTitle": "Humko Humise Chura Lo",
+      "checkedAt": "2026-11-07T11:33:02.928Z",
+      "status": "playing",
+      "actualTitle": "Humko Humise Chura Lo Song | Mohabbatein | Shah Rukh Khan, Aishwarya Rai | Lata Mangeshkar, Udit N",
+      "actualVideoId": "zWPsjhBaRb0"
+    },
+    {
+      "kind": "video",
+      "id": "bC7RmYYMqTw",
+      "expectedTitle": "Pairon Mein Bandhan Hai",
+      "checkedAt": "2026-11-07T11:33:10.890Z",
+      "status": "playing",
+      "actualTitle": "Pairon Mein Bandhan Hai | Full Song | Mohabbatein | Shah Rukh Khan | Jatin-Lalit | Anand Bakshi",
+      "actualVideoId": "bC7RmYYMqTw"
+    },
+    {
+      "kind": "video",
+      "id": "4vwqlLkymIE",
+      "expectedTitle": "Rhythms Of Mohabbatein (Instrumental)",
+      "checkedAt": "2026-11-07T11:33:18.898Z",
+      "status": "playing",
+      "actualTitle": "Rhythms of Mohabbatein (Instrumental) | Uday, Jugal, Jimmy, Shamita, Kim, Preeti | Jatin-Lalit",
+      "actualVideoId": "4vwqlLkymIE"
+    },
+    {
+      "kind": "video",
+      "id": "OpLD97fG9Hw",
+      "expectedTitle": "Soni Soni",
+      "checkedAt": "2026-11-07T11:33:29.466Z",
+      "status": "playing",
+      "actualTitle": "Soni Soni Full Song | Holi Song | Mohabbatein | Shah Rukh Khan, Aishwarya Rai | Jatin-Lalit, Anand B",
+      "actualVideoId": "OpLD97fG9Hw"
+    },
+    {
+      "kind": "video",
+      "id": "1cWR8QVhJLE",
+      "expectedTitle": "Zinda Rehti Hain Mohabbatein",
+      "checkedAt": "2026-11-07T11:33:38.124Z",
+      "status": "playing",
+      "actualTitle": "Zinda Rehti Hain Mohabbatein Song | Mohabbatein | Shah Rukh Khan, Aishwarya Rai | Lata Mangeshkar",
+      "actualVideoId": "1cWR8QVhJLE"
+    },
+    {
+      "kind": "video",
+      "id": "I6lsonkZ_0I",
+      "expectedTitle": "Gore Gore",
+      "checkedAt": "2026-11-07T11:33:46.651Z",
+      "status": "playing",
+      "actualTitle": "Gore Gore Song | Hum Tum | Saif Ali Khan | Rani Mukerji | Alka Yagnik | Jatin-Lalit | Prasoon Joshi",
+      "actualVideoId": "I6lsonkZ_0I"
+    },
+    {
+      "kind": "video",
+      "id": "6WLugDJYXmM",
+      "expectedTitle": "Ladki Kyon",
+      "checkedAt": "2026-11-07T11:33:55.689Z",
+      "status": "playing",
+      "actualTitle": "Ladki Kyon | Full Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Shaan | Jatin-Lalit",
+      "actualVideoId": "6WLugDJYXmM"
+    },
+    {
+      "kind": "video",
+      "id": "iELLSW46b_s",
+      "expectedTitle": "U-n-I (Mere Dil Vich Hum Tum)",
+      "checkedAt": "2026-11-07T11:34:07.694Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "D_ShYllfh9I",
+      "expectedTitle": "Aaya Tere Dar Par",
+      "checkedAt": "2026-11-07T11:34:19.709Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "wDheWYmNEhQ",
+      "expectedTitle": "Aisa Des Hai Mera",
+      "checkedAt": "2026-11-07T11:34:31.712Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "RHxR4n2MaPQ",
+      "expectedTitle": "Hum To Bhai Jaise Hain",
+      "checkedAt": "2026-11-07T11:34:43.720Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "rIx3YkMmX9Y",
+      "expectedTitle": "Kyon Hawa",
+      "checkedAt": "2026-11-07T11:34:50.444Z",
+      "status": "playing",
+      "actualTitle": "Kyon Hawa Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Yash Chopra, Lata Mangeshkar, Sonu Nigam",
+      "actualVideoId": "rIx3YkMmX9Y"
+    },
+    {
+      "kind": "video",
+      "id": "m6Y8xEfyXTs",
+      "expectedTitle": "Main Yahaan Hoon",
+      "checkedAt": "2026-11-07T11:34:58.779Z",
+      "status": "playing",
+      "actualTitle": "Main Yahaan Hoon | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan, Udit Narayan",
+      "actualVideoId": "m6Y8xEfyXTs"
+    },
+    {
+      "kind": "video",
+      "id": "jo6iAkSoraY",
+      "expectedTitle": "Tere Liye",
+      "checkedAt": "2026-11-07T11:35:06.682Z",
+      "status": "playing",
+      "actualTitle": "Tere Liye Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Roop Kumar, Madan Mohan",
+      "actualVideoId": "jo6iAkSoraY"
+    },
+    {
+      "kind": "video",
+      "id": "xQ-34j4jKes",
+      "expectedTitle": "Yeh Hum Aa Gaye Hain Kahaan",
+      "checkedAt": "2026-11-07T11:35:18.684Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "4dsFQFCvVGU",
+      "expectedTitle": "Bunty Aur Babli / Kajra Re",
+      "checkedAt": "2026-11-07T11:35:30.697Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "0MIr2VrA62Y",
+      "expectedTitle": "Chup Chup Ke",
+      "checkedAt": "2026-11-07T11:35:34.092Z",
+      "status": "playing",
+      "actualTitle": "Chup Chup Ke Song | Bunty Aur Babli, Abhishek Bachchan, Rani Mukerji, Shankar-Ehsaan-Loy, Sonu Nigam",
+      "actualVideoId": "0MIr2VrA62Y"
+    },
+    {
+      "kind": "video",
+      "id": "Db4Gj-vm97Y",
+      "expectedTitle": "Dhadak Dhadak",
+      "checkedAt": "2026-11-07T11:35:40.746Z",
+      "status": "playing",
+      "actualTitle": "Dhadak Dhadak Song | Bunty Aur Babli | Abhishek, Rani | Shankar-Ehsaan-Loy, Gulzar | Udit, Sunidhi",
+      "actualVideoId": "Db4Gj-vm97Y"
+    },
+    {
+      "kind": "video",
+      "id": "OLEFphZ5Pm0",
+      "expectedTitle": "Nach Baliye",
+      "checkedAt": "2026-11-07T11:35:47.793Z",
+      "status": "playing",
+      "actualTitle": "Nach Baliye Song | Bunty Aur Babli | Abhishek Bachchan, Rani Mukerji | Shankar-Ehsaan-Loy | Gulzar",
+      "actualVideoId": "OLEFphZ5Pm0"
+    },
+    {
+      "kind": "video",
+      "id": "fV4x7OCqFLA",
+      "expectedTitle": "My Dil Goes Mmmm",
+      "checkedAt": "2026-11-07T11:35:54.905Z",
+      "status": "playing",
+      "actualTitle": "My Dil Goes Mmmm | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer",
+      "actualVideoId": "fV4x7OCqFLA"
+    },
+    {
+      "kind": "video",
+      "id": "nFKteKPVU5E",
+      "expectedTitle": "Salaam Namaste",
+      "checkedAt": "2026-11-07T11:36:01.049Z",
+      "status": "playing",
+      "actualTitle": "Salaam Namaste Full Song | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Vasundhara, Vishal-Shekhar",
+      "actualVideoId": "nFKteKPVU5E"
+    },
+    {
+      "kind": "video",
+      "id": "wW_ZjNUwe0M",
+      "expectedTitle": "Tu Jahaan",
+      "checkedAt": "2026-11-07T11:36:07.987Z",
+      "status": "playing",
+      "actualTitle": "Tu Jahaan | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Sonu Nigam, Mahalaxmi Iyer",
+      "actualVideoId": "wW_ZjNUwe0M"
+    },
+    {
+      "kind": "video",
+      "id": "lsMCNDtgGhE",
+      "expectedTitle": "Whats Goin' On",
+      "checkedAt": "2026-11-07T11:36:12.973Z",
+      "status": "playing",
+      "actualTitle": "Whats Goin' On | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Sunidhi",
+      "actualVideoId": "lsMCNDtgGhE"
+    },
+    {
+      "kind": "video",
+      "id": "J2Bh68GTUOU",
+      "expectedTitle": "Crazy Kiya Re",
+      "checkedAt": "2026-11-07T11:36:16.937Z",
+      "status": "playing",
+      "actualTitle": "Crazy Kiya Re | Full Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan, Sunidhi Chauhan, Pritam, Sameer",
+      "actualVideoId": "J2Bh68GTUOU"
+    },
+    {
+      "kind": "video",
+      "id": "WGXmDsOwW4k",
+      "expectedTitle": "Dhoom Again",
+      "checkedAt": "2026-11-07T11:36:23.311Z",
+      "status": "playing",
+      "actualTitle": "Dhoom Again | Full Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Pritam, Vishal Dadlani, Dominique",
+      "actualVideoId": "WGXmDsOwW4k"
+    },
+    {
+      "kind": "video",
+      "id": "gavPKwaMFyc",
+      "expectedTitle": "Dil Laga Na",
+      "checkedAt": "2026-11-07T11:36:27.087Z",
+      "status": "playing",
+      "actualTitle": "Dil Laga Na | Full Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Abhishek, Uday, Bipasha | Pritam",
+      "actualVideoId": "gavPKwaMFyc"
+    },
+    {
+      "kind": "video",
+      "id": "nChQqMR-zko",
+      "expectedTitle": "My Name Is Ali",
+      "checkedAt": "2026-11-07T11:36:31.827Z",
+      "status": "playing",
+      "actualTitle": "My Name Is Ali | Full Song | Dhoom:2 | Uday Chopra | Bipasha Basu | Sonu Nigam | Pritam | Sameer",
+      "actualVideoId": "nChQqMR-zko"
+    },
+    {
+      "kind": "video",
+      "id": "TWcSSDtSz0o",
+      "expectedTitle": "Touch Me",
+      "checkedAt": "2026-11-07T11:36:34.578Z",
+      "status": "playing",
+      "actualTitle": "Touch Me | Full Song | Dhoom:2 | Abhishek Bachchan | Bipasha Basu | Uday Chopra | KK | Alisha Chinai",
+      "actualVideoId": "TWcSSDtSz0o"
+    },
+    {
+      "kind": "video",
+      "id": "zWEOx7TSM6I",
+      "expectedTitle": "Chand Sifarish",
+      "checkedAt": "2026-11-07T11:36:37.263Z",
+      "status": "playing",
+      "actualTitle": "Chand Sifarish | Full Song | Fanaa | Aamir Khan, Kajol | Shaan, Kailash Kher | Jatin-Lalit | Prasoon",
+      "actualVideoId": "zWEOx7TSM6I"
+    },
+    {
+      "kind": "video",
+      "id": "1JCszwP5tl8",
+      "expectedTitle": "Chanda Chamke",
+      "checkedAt": "2026-11-07T11:36:39.560Z",
+      "status": "playing",
+      "actualTitle": "Chanda Chamke | Full Song | Fanaa | Aamir Khan, Kajol, Rishi Kapoor, Ali Haji | Jatin-Lalit, Prasoon",
+      "actualVideoId": "1JCszwP5tl8"
+    },
+    {
+      "kind": "video",
+      "id": "v4h5iPlxj0c",
+      "expectedTitle": "Dekho Na",
+      "checkedAt": "2026-11-07T11:36:43.078Z",
+      "status": "playing",
+      "actualTitle": "Dekho Na | Full Song | Fanaa | Aamir Khan, Kajol | Sonu Nigam, Sunidhi Chauhan, Jatin-Lalit, Prasoon",
+      "actualVideoId": "v4h5iPlxj0c"
+    },
+    {
+      "kind": "video",
+      "id": "drlfr5Rtb1o",
+      "expectedTitle": "Des Rangila",
+      "checkedAt": "2026-11-07T11:36:49.699Z",
+      "status": "playing",
+      "actualTitle": "Des Rangila | Full Song | Fanaa | Aamir Khan | Kajol | Mahalaxmi Iyer | Jatin-Lalit | Prasoon Joshi",
+      "actualVideoId": "drlfr5Rtb1o"
+    },
+    {
+      "kind": "video",
+      "id": "qtz5mpvgAM0",
+      "expectedTitle": "Mere Haath Mein",
+      "checkedAt": "2026-11-07T11:36:53.666Z",
+      "status": "playing",
+      "actualTitle": "Mere Haath Mein | Full Song | Fanaa | Aamir Khan, Kajol | Sonu Nigam, Sunidhi Chauhan | Jatin-Lalit",
+      "actualVideoId": "qtz5mpvgAM0"
+    },
+    {
+      "kind": "video",
+      "id": "MP4F0ZcW_G0",
+      "expectedTitle": "Aaja Nachle",
+      "checkedAt": "2026-11-07T11:37:05.676Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "Cg2waiF4-BY",
+      "expectedTitle": "Dance With Me",
+      "checkedAt": "2026-11-07T11:37:17.679Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "CgQn3gsrIRc",
+      "expectedTitle": "Ishq Hua",
+      "checkedAt": "2026-11-07T11:37:28.231Z",
+      "status": "playing",
+      "actualTitle": "Ishq Hua | Full Song | Aaja Nachle | Konkona Sen, Kunal Kapoor, Madhuri | Sonu Nigam, Shreya Ghoshal",
+      "actualVideoId": "CgQn3gsrIRc"
+    },
+    {
+      "kind": "video",
+      "id": "RhWefHi4YMk",
+      "expectedTitle": "Koi Patthar Se Na Maare",
+      "checkedAt": "2026-11-07T11:37:37.439Z",
+      "status": "playing",
+      "actualTitle": "Koi Patthar Se Na Maare Song | Aaja Nachle | Madhuri Dixit | Konkana Sen | Kunal Kapoor",
+      "actualVideoId": "RhWefHi4YMk"
+    },
+    {
+      "kind": "video",
+      "id": "ZM0R_1jGHdY",
+      "expectedTitle": "Nachle (Reprise)",
+      "checkedAt": "2026-11-07T11:37:47.730Z",
+      "status": "playing",
+      "actualTitle": "Nachle Reprise Song | Aaja Nachle | Madhuri Dixit | Sunidhi Chauhan | Salim-Sulaiman | Piyush Mishra",
+      "actualVideoId": "ZM0R_1jGHdY"
+    },
+    {
+      "kind": "video",
+      "id": "Ko5Mn5SBCe4",
+      "expectedTitle": "O Re Piya",
+      "checkedAt": "2026-11-07T11:37:55.334Z",
+      "status": "playing",
+      "actualTitle": "O Re Piya Song | Extended Version | Aaja Nachle | Madhuri Dixit, Rahat Fateh Ali Khan, Jaideep Sahni",
+      "actualVideoId": "Ko5Mn5SBCe4"
+    },
+    {
+      "kind": "video",
+      "id": "2DHYL87Bns4",
+      "expectedTitle": "Show Me Your Jalwa",
+      "checkedAt": "2026-11-07T11:38:03.551Z",
+      "status": "playing",
+      "actualTitle": "Show Me Your Jalwa | Full Song | Aaja Nachle | Madhuri Dixit | Richa | Kailash | Salim | Jaideep",
+      "actualVideoId": "2DHYL87Bns4"
+    },
+    {
+      "kind": "video",
+      "id": "UhS0EFWn1Bs",
+      "expectedTitle": "Soniye Mil Ja",
+      "checkedAt": "2026-11-07T11:38:08.691Z",
+      "status": "playing",
+      "actualTitle": "Soniye Mil Ja Song | Aaja Nachle | Madhuri Dixit | Sukhwinder Singh, Sunidhi Chauhan, Salim-Sulaiman",
+      "actualVideoId": "UhS0EFWn1Bs"
+    },
+    {
+      "kind": "video",
+      "id": "-m9IGI5EgyM",
+      "expectedTitle": "Aahista Aahista",
+      "checkedAt": "2026-11-07T11:38:18.498Z",
+      "status": "playing",
+      "actualTitle": "Aahista Aahista Song | Bachna Ae Haseeno | Ranbir Kapoor, Minissha Lamba | Lucky Ali, Shreya Ghoshal",
+      "actualVideoId": "-m9IGI5EgyM"
+    },
+    {
+      "kind": "video",
+      "id": "cmMiyZaSELo",
+      "expectedTitle": "Bachna Ae Haseeno / Khuda Jaane",
+      "checkedAt": "2026-11-07T11:38:26.027Z",
+      "status": "playing",
+      "actualTitle": "Khuda Jaane | Full Song | Bachna Ae Haseeno | Ranbir Kapoor, Deepika | Vishal & Shekhar, KK, Shilpa",
+      "actualVideoId": "cmMiyZaSELo"
+    },
+    {
+      "kind": "video",
+      "id": "GKyMgyNsRKI",
+      "expectedTitle": "Jogi Mahi",
+      "checkedAt": "2026-11-07T11:38:34.197Z",
+      "status": "playing",
+      "actualTitle": "Jogi Mahi Song | Bachna Ae Haseeno | Ranbir Kapoor | Minissha Lamba | Sukhwinder, Shekhar, Himani",
+      "actualVideoId": "GKyMgyNsRKI"
+    },
+    {
+      "kind": "video",
+      "id": "0AqZzax9_Og",
+      "expectedTitle": "Lucky Boy",
+      "checkedAt": "2026-11-07T11:38:37.730Z",
+      "status": "playing",
+      "actualTitle": "Lucky Boy Song | Bachna Ae Haseeno | Bipasha Basu | Sunidhi Chauhan, Hard Kaur, Raja, Vishal-Shekhar",
+      "actualVideoId": "0AqZzax9_Og"
+    },
+    {
+      "kind": "video",
+      "id": "VKdseOYqtOE",
+      "expectedTitle": "Small Town Girl",
+      "checkedAt": "2026-11-07T11:38:40.998Z",
+      "status": "playing",
+      "actualTitle": "Small Town Girl Song | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu | Shankar Mahadevan",
+      "actualVideoId": "VKdseOYqtOE"
+    },
+    {
+      "kind": "video",
+      "id": "rap8SoUIPaw",
+      "expectedTitle": "Dance Pe Chance",
+      "checkedAt": "2026-11-07T11:38:49.620Z",
+      "status": "playing",
+      "actualTitle": "Dance Pe Chance | Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka | Sunidhi, Labh Janjua",
+      "actualVideoId": "rap8SoUIPaw"
+    },
+    {
+      "kind": "video",
+      "id": "ZOEmagVFe1o",
+      "expectedTitle": "Dancing Jodi",
+      "checkedAt": "2026-11-07T11:38:54.874Z",
+      "status": "playing",
+      "actualTitle": "Dancing Jodi Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
+      "actualVideoId": "ZOEmagVFe1o"
+    },
+    {
+      "kind": "video",
+      "id": "XgdY_s1LsZc",
+      "expectedTitle": "Haule Haule",
+      "checkedAt": "2026-11-07T11:39:00.969Z",
+      "status": "playing",
+      "actualTitle": "Haule Haule - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma | Sukhwinder Singh",
+      "actualVideoId": "XgdY_s1LsZc"
+    },
+    {
+      "kind": "video",
+      "id": "jDErhADhhmg",
+      "expectedTitle": "Phir Milenge Chalte Chalte",
+      "checkedAt": "2026-11-07T11:39:09.503Z",
+      "status": "playing",
+      "actualTitle": "Phir Milenge Chalte Chalte - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Sonu Nigam",
+      "actualVideoId": "jDErhADhhmg"
+    },
+    {
+      "kind": "video",
+      "id": "qoq8B8ThgEM",
+      "expectedTitle": "Tujh Mein Rab Dikhta Hai",
+      "checkedAt": "2026-11-07T11:39:20.619Z",
+      "status": "playing",
+      "actualTitle": "Tujh Mein Rab Dikhta Hai Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka Sharma | Roop Kumar",
+      "actualVideoId": "qoq8B8ThgEM"
+    },
+    {
+      "kind": "video",
+      "id": "YPpOqfIQ5ME",
+      "expectedTitle": "Chhaliya",
+      "checkedAt": "2026-11-07T11:39:29.066Z",
+      "status": "playing",
+      "actualTitle": "Chhaliya Song | Tashan | Kareena Kapoor, Sunidhi Chauhan, Piyush Mishra, Vishal-Shekhar, Anvita Dutt",
+      "actualVideoId": "YPpOqfIQ5ME"
+    },
+    {
+      "kind": "video",
+      "id": "l7wqkrtE2ZI",
+      "expectedTitle": "Dil Dance Maare",
+      "checkedAt": "2026-11-07T11:39:41.073Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "zZBs_v2nS6c",
+      "expectedTitle": "Dil Haara",
+      "checkedAt": "2026-11-07T11:39:48.982Z",
+      "status": "playing",
+      "actualTitle": "Dil Haara | Full Song Audio | Tashan | Sukhwinder Singh | Vishal and Shekhar | Piyush Mishra",
+      "actualVideoId": "zZBs_v2nS6c"
+    },
+    {
+      "kind": "video",
+      "id": "vr8RaNuWjWc",
+      "expectedTitle": "Falak Tak",
+      "checkedAt": "2026-11-07T11:39:56.001Z",
+      "status": "playing",
+      "actualTitle": "Falak Tak Song | Tashan | Akshay Kumar, Kareena Kapoor, Udit Narayan, Mahalaxmi Iyer, Vishal-Shekhar",
+      "actualVideoId": "vr8RaNuWjWc"
+    },
+    {
+      "kind": "video",
+      "id": "TYMmuhac6kE",
+      "expectedTitle": "Tashan Mein",
+      "checkedAt": "2026-11-07T11:40:00.086Z",
+      "status": "playing",
+      "actualTitle": "Tashan Mein | Full Song Audio | Tashan | Vishal Dadlani, Saleem | Vishal and Shekhar | Piyush Mishra",
+      "actualVideoId": "TYMmuhac6kE"
+    },
+    {
+      "kind": "video",
+      "id": "_hEgNwyHlAU",
+      "expectedTitle": "Hai Junoon",
+      "checkedAt": "2026-11-07T11:40:03.367Z",
+      "status": "playing",
+      "actualTitle": "Audio | Hai Junoon | Full Song | New York | KK | Pritam | Sandeep Shrivastava",
+      "actualVideoId": "_hEgNwyHlAU"
+    },
+    {
+      "kind": "video",
+      "id": "Lby5imWVHa8",
+      "expectedTitle": "Mere Sang",
+      "checkedAt": "2026-11-07T11:40:08.234Z",
+      "status": "playing",
+      "actualTitle": "Mere Sang | Full Song | New York | John Abraham, Katrina Kaif | Sunidhi Chauhan | Pritam, Sandeep S",
+      "actualVideoId": "Lby5imWVHa8"
+    },
+    {
+      "kind": "video",
+      "id": "dTu5dTEzVM4",
+      "expectedTitle": "Tune Jo Na Kaha",
+      "checkedAt": "2026-11-07T11:40:15.364Z",
+      "status": "playing",
+      "actualTitle": "Tune Jo Na Kaha Song | New York | John Abraham, Katrina Kaif, Neil Nitin M | Mohit Chauhan | Pritam",
+      "actualVideoId": "dTu5dTEzVM4"
+    },
+    {
+      "kind": "video",
+      "id": "AWjQgUDfZG0",
+      "expectedTitle": "Aadha Ishq",
+      "checkedAt": "2026-11-07T11:40:27.315Z",
+      "status": "playing",
+      "actualTitle": "Aadha Ishq | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
+      "actualVideoId": "AWjQgUDfZG0"
+    },
+    {
+      "kind": "video",
+      "id": "pElk1ShPrcE",
+      "expectedTitle": "Ainvayi Ainvayi",
+      "checkedAt": "2026-11-07T11:40:35.603Z",
+      "status": "playing",
+      "actualTitle": "Ainvayi Ainvayi Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma |  Sunidhi Chauhan, Salim",
+      "actualVideoId": "pElk1ShPrcE"
+    },
+    {
+      "kind": "video",
+      "id": "-h3enp1vbnI",
+      "expectedTitle": "Baari Barsi",
+      "checkedAt": "2026-11-07T11:40:43.069Z",
+      "status": "playing",
+      "actualTitle": "Baari Barsi | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Harshdeep Kaur, Salim",
+      "actualVideoId": "-h3enp1vbnI"
+    },
+    {
+      "kind": "video",
+      "id": "pWWElJVwik8",
+      "expectedTitle": "Tarkeebein",
+      "checkedAt": "2026-11-07T11:40:55.008Z",
+      "status": "playing",
+      "actualTitle": "Tarkeebein | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim",
+      "actualVideoId": "pWWElJVwik8"
+    },
+    {
+      "kind": "video",
+      "id": "F_jIFDLu30Y",
+      "expectedTitle": "Choomantar",
+      "checkedAt": "2026-11-07T11:40:58.871Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "m66aEQ3Ssdw",
+      "expectedTitle": "Do Dhaari Talwaar",
+      "checkedAt": "2026-11-07T11:41:06.683Z",
+      "status": "playing",
+      "actualTitle": "Do Dhaari Talwaar | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar, Tara",
+      "actualVideoId": "m66aEQ3Ssdw"
+    },
+    {
+      "kind": "video",
+      "id": "pHu4PLhuKgQ",
+      "expectedTitle": "Isq Risk / Mere Brother Ki Dulhan",
+      "checkedAt": "2026-11-07T11:41:12.556Z",
+      "status": "playing",
+      "actualTitle": "Isq Risk | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan | Rahat Fateh Ali Khan",
+      "actualVideoId": "pHu4PLhuKgQ"
+    },
+    {
+      "kind": "video",
+      "id": "8ZPhtWRtntU",
+      "expectedTitle": "Madhubala",
+      "checkedAt": "2026-11-07T11:41:20.787Z",
+      "status": "playing",
+      "actualTitle": "Madhubala | Holi Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar | Shweta Pandit",
+      "actualVideoId": "8ZPhtWRtntU"
+    },
+    {
+      "kind": "video",
+      "id": "7QF7z76ehyo",
+      "expectedTitle": "Banjaara",
+      "checkedAt": "2026-11-07T11:41:27.148Z",
+      "status": "playing",
+      "actualTitle": "Banjaara - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh | Sohail Sen",
+      "actualVideoId": "7QF7z76ehyo"
+    },
+    {
+      "kind": "video",
+      "id": "3PqxT1VqyNc",
+      "expectedTitle": "Laapata",
+      "checkedAt": "2026-11-07T11:41:34.336Z",
+      "status": "playing",
+      "actualTitle": "Laapata - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | KK | Palak Muchhal",
+      "actualVideoId": "3PqxT1VqyNc"
+    },
+    {
+      "kind": "video",
+      "id": "-F5Q3RsRKXg",
+      "expectedTitle": "Mashallah",
+      "checkedAt": "2026-11-07T11:41:44.914Z",
+      "status": "playing",
+      "actualTitle": "Lyrical: Mashallah Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Kausar Munir",
+      "actualVideoId": "-F5Q3RsRKXg"
+    },
+    {
+      "kind": "video",
+      "id": "A5pSnIwbpaM",
+      "expectedTitle": "Saiyaara",
+      "checkedAt": "2026-11-07T11:41:51.995Z",
+      "status": "playing",
+      "actualTitle": "Saiyaara Full Song | Ek Tha Tiger | Salman Khan, Katrina Kaif | Mohit Chauhan, Tarannum, Sohail Sen",
+      "actualVideoId": "A5pSnIwbpaM"
+    },
+    {
+      "kind": "video",
+      "id": "KvaIBOu0GiA",
+      "expectedTitle": "Aafaton Ke Parinde",
+      "checkedAt": "2026-11-07T11:41:59.984Z",
+      "status": "playing",
+      "actualTitle": "Aafaton Ke Parinde - Full Song | Ishaqzaade | Arjun Kapoor, Parineeti Chopra | Amit Trivedi, Kausar",
+      "actualVideoId": "KvaIBOu0GiA"
+    },
+    {
+      "kind": "video",
+      "id": "T4tedh_11hg",
+      "expectedTitle": "Chokra Jawaan",
+      "checkedAt": "2026-11-07T11:42:07.074Z",
+      "status": "playing",
+      "actualTitle": "Chokra Jawaan | Full Song | Ishaqzaade | Arjun Kapoor, Gauhar Khan | Amit Trivedi | Sunidhi, Vishal",
+      "actualVideoId": "T4tedh_11hg"
+    },
+    {
+      "kind": "video",
+      "id": "zQl7zYkEP6M",
+      "expectedTitle": "Ishaqzaade / Pareshaan",
+      "checkedAt": "2026-11-07T11:42:17.682Z",
+      "status": "playing",
+      "actualTitle": "Pareshaan | Full Song | Ishaqzaade | Parineeti Chopra, Arjun Kapoor, Shalmali Kholgade, Amit Trivedi",
+      "actualVideoId": "zQl7zYkEP6M"
+    },
+    {
+      "kind": "video",
+      "id": "fqjXS7X9_5s",
+      "expectedTitle": "Jhalla Wallah",
+      "checkedAt": "2026-11-07T11:42:29.700Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "6TYMDP84L74",
+      "expectedTitle": "Ishq Shava",
+      "checkedAt": "2026-11-07T11:42:38.353Z",
+      "status": "playing",
+      "actualTitle": "Lyrical | Ishq Shava | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | Gulzar",
+      "actualVideoId": "6TYMDP84L74"
+    },
+    {
+      "kind": "video",
+      "id": "Ei1RDCs6fOw",
+      "expectedTitle": "Jab Tak Hai Jaan",
+      "checkedAt": "2026-11-07T11:42:50.356Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "PCnzFdsHQq8",
+      "expectedTitle": "Chanchal Mann Ati Random",
+      "checkedAt": "2026-11-07T11:42:57.755Z",
+      "status": "playing",
+      "actualTitle": "Lyrical: Chanchal Mann Ati Random Full Song with Lyrics | Shuddh Desi Romance | Jaideep Sahni",
+      "actualVideoId": "PCnzFdsHQq8"
+    },
+    {
+      "kind": "video",
+      "id": "3t0dsPbruok",
+      "expectedTitle": "Shuddh Desi Romance / Tere Mere Beech Mein",
+      "checkedAt": "2026-11-07T11:43:09.826Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "DUZkUoB0Pfo",
+      "expectedTitle": "Daawat-e-Ishq / Shayarana",
+      "checkedAt": "2026-11-07T11:43:17.386Z",
+      "status": "playing",
+      "actualTitle": "Shayarana | Full Song | Daawat-e-Ishq | Parineeti Chopra | Karan Wahi | Shalmali Kholgade",
+      "actualVideoId": "DUZkUoB0Pfo"
+    },
+    {
+      "kind": "video",
+      "id": "_0zYFikA3mw",
+      "expectedTitle": "Jaadu Tone Waaliyan",
+      "checkedAt": "2026-11-07T11:43:24.672Z",
+      "status": "playing",
+      "actualTitle": "Jaadu Tone Waaliyan | Full Song | Daawat-e-Ishq | Aditya Roy Kapur | Parineeti Chopra | Shabab Sabri",
+      "actualVideoId": "_0zYFikA3mw"
+    },
+    {
+      "kind": "video",
+      "id": "zkU_0IAI9sk",
+      "expectedTitle": "Rangreli",
+      "checkedAt": "2026-11-07T11:43:36.684Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "2CeoFnb16l4",
+      "expectedTitle": "Dard Karaara",
+      "checkedAt": "2026-11-07T11:43:48.693Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "peBsfgbOlYM",
+      "expectedTitle": "Dum Laga Ke Haisha",
+      "checkedAt": "2026-11-07T11:43:54.633Z",
+      "status": "playing",
+      "actualTitle": "Moh Moh Ke Dhaage | Full Song | Dum Laga Ke Haisha | Ayushmann, Bhumi | Papon, Monali | Anu Malik",
+      "actualVideoId": "peBsfgbOlYM"
+    },
+    {
+      "kind": "video",
+      "id": "JbDktrsnH40",
+      "expectedTitle": "Moh Moh Ke Dhaage (Female)",
+      "checkedAt": "2026-11-07T11:44:04.001Z",
+      "status": "playing",
+      "actualTitle": "Moh Moh Ke Dhaage (Female) Lyrical Song | Dum Laga Ke Haisha | Ayushmann, Bhumi, Monali, Anu, Varun",
+      "actualVideoId": "JbDktrsnH40"
+    },
+    {
+      "kind": "video",
+      "id": "T-8vVY-IECk",
+      "expectedTitle": "Moh Moh Ke Dhaage (Male)",
+      "checkedAt": "2026-11-07T11:44:09.743Z",
+      "status": "playing",
+      "actualTitle": "Lyrical | Moh Moh Ke Dhaage (Male) | Song with Lyrics | Dum Laga Ke Haisha | Papon, Anu Malik, Varun",
+      "actualVideoId": "T-8vVY-IECk"
+    },
+    {
+      "kind": "video",
+      "id": "Nb3KaPh4dwM",
+      "expectedTitle": "Sunder Susheel",
+      "checkedAt": "2026-11-07T11:44:17.961Z",
+      "status": "playing",
+      "actualTitle": "Sunder Susheel | Full Song | Dum Laga Ke Haisha | Ayushmann, Bhumi | Malini, Rahul Ram | Anu Malik",
+      "actualVideoId": "Nb3KaPh4dwM"
+    },
+    {
+      "kind": "video",
+      "id": "Z5RNiWpQDX4",
+      "expectedTitle": "Je T'aime",
+      "checkedAt": "2026-11-07T11:44:24.253Z",
+      "status": "playing",
+      "actualTitle": "Je T'aime | Full Song | Befikre | Ranveer Singh, Vaani Kapoor | Sunidhi Chauhan | Vishal and Shekhar",
+      "actualVideoId": "Z5RNiWpQDX4"
+    },
+    {
+      "kind": "video",
+      "id": "nD8ALkM1x6s",
+      "expectedTitle": "Khulke Dulke",
+      "checkedAt": "2026-11-07T11:44:35.878Z",
+      "status": "playing",
+      "actualTitle": "Khulke Dulke | Full Song | Befikre | Ranveer Singh, Vaani Kapoor, Gippy, Harshdeep, Vishal & Shekhar",
+      "actualVideoId": "nD8ALkM1x6s"
+    },
+    {
+      "kind": "video",
+      "id": "o1naAWn2IsY",
+      "expectedTitle": "Labon Ka Karobaar",
+      "checkedAt": "2026-11-07T11:44:47.881Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "bIw2wdDMoAU",
+      "expectedTitle": "Love Is A Dare (Instrumental)",
+      "checkedAt": "2026-11-07T11:44:55.793Z",
+      "status": "playing",
+      "actualTitle": "Love Is A Dare - Instrumental | Befikre | Ranveer Singh | Vaani Kapoor | Vishal and Shekhar",
+      "actualVideoId": "bIw2wdDMoAU"
+    },
+    {
+      "kind": "video",
+      "id": "HoCwa6gnmM0",
+      "expectedTitle": "Nashe Si Chadh Gayi",
+      "checkedAt": "2026-11-07T11:45:07.795Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "gXe-KWe-YMs",
+      "expectedTitle": "Ude Dil Befikre",
+      "checkedAt": "2026-11-07T11:45:19.800Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "qdWZglWfCVI",
+      "expectedTitle": "You and Me",
+      "checkedAt": "2026-11-07T11:45:30.328Z",
+      "status": "playing",
+      "actualTitle": "You and Me | Full Song | Befikre | Ranveer Singh, Vaani Kapoor | Nikhil, Rachel | Vishal and Shekhar",
+      "actualVideoId": "qdWZglWfCVI"
+    },
+    {
+      "kind": "video",
+      "id": "I3IyUUXTu1c",
+      "expectedTitle": "440 Volt",
+      "checkedAt": "2026-11-07T11:45:39.654Z",
+      "status": "playing",
+      "actualTitle": "440 Volt | Full Song | Sultan | Salman Khan, Anushka Sharma | Mika Singh | Vishal & Shekhar | Irshad",
+      "actualVideoId": "I3IyUUXTu1c"
+    },
+    {
+      "kind": "video",
+      "id": "p062GuAhsRs",
+      "expectedTitle": "Baby Ko Bass Pasand Hai",
+      "checkedAt": "2026-11-07T11:45:45.441Z",
+      "status": "playing",
+      "actualTitle": "Baby Ko Bass Pasand Hai Full Song | Sultan | Salman Khan, Anushka, Vishal-Shekhar, Badshah, Shalmali",
+      "actualVideoId": "p062GuAhsRs"
+    },
+    {
+      "kind": "video",
+      "id": "a9Hxkc9YxGE",
+      "expectedTitle": "Bulleya",
+      "checkedAt": "2026-11-07T11:45:50.394Z",
+      "status": "playing",
+      "actualTitle": "Bulleya | Full Song | Sultan | Salman Khan, Anushka Sharma | Papon | Vishal & Shekhar | Irshad Kamil",
+      "actualVideoId": "a9Hxkc9YxGE"
+    },
+    {
+      "kind": "video",
+      "id": "t10sQb0Zmjs",
+      "expectedTitle": "Jag Ghoomeya",
+      "checkedAt": "2026-11-07T11:45:59.043Z",
+      "status": "playing",
+      "actualTitle": "Jag Ghoomeya Full Song | SULTAN | Salman Khan, Anushka Sharma | Rahat Fateh Ali Khan, Vishal-Shekhar",
+      "actualVideoId": "t10sQb0Zmjs"
+    },
+    {
+      "kind": "video",
+      "id": "yutKUteoZIA",
+      "expectedTitle": "Sachi Muchi",
+      "checkedAt": "2026-11-07T11:46:11.051Z",
+      "status": "inconclusive",
+      "reason": "No playing/error event within 12 seconds"
+    },
+    {
+      "kind": "video",
+      "id": "LqrdnEVlJHw",
+      "expectedTitle": "Haareya / Haareya - Ayushmann Khurrana Rock Version",
+      "checkedAt": "2026-11-07T11:46:17.851Z",
+      "status": "playing",
+      "actualTitle": "Haareya - Ayushmann Khurrana Rock Version | Full Song Audio | Meri Pyaari Bindu, Sachin-Jigar, Priya",
+      "actualVideoId": "LqrdnEVlJHw"
+    },
+    {
+      "kind": "video",
+      "id": "icNldQfojaw",
+      "expectedTitle": "Khol De Baahein",
+      "checkedAt": "2026-11-07T11:46:24.498Z",
+      "status": "playing",
+      "actualTitle": "Khol De Baahein Song | Meri Pyaari Bindu | Ayushmann, Parineeti | Monali | Sachin-Jigar | Kausar",
+      "actualVideoId": "icNldQfojaw"
+    },
+    {
+      "kind": "video",
+      "id": "D9N7qAyLofE",
+      "expectedTitle": "Maana Ke Hum Yaar Nahin (Duet)",
+      "checkedAt": "2026-11-07T11:46:30.200Z",
+      "status": "playing",
+      "actualTitle": "Maana Ke Hum Yaar Nahin | Duet | Full Song | Meri Pyaari Bindu | Ayushmann, Parineeti | Sonu Nigam",
+      "actualVideoId": "D9N7qAyLofE"
+    },
+    {
+      "kind": "video",
+      "id": "n3gPKbHeaQg",
+      "expectedTitle": "Ye Jawaani Teri",
+      "checkedAt": "2026-11-07T11:46:34.571Z",
+      "status": "playing",
+      "actualTitle": "Ye Jawaani Teri | Full Song | Meri Pyaari Bindu |Ayushmann, Parineeti| Nakash, Jonita ,Sachin-Jigar",
+      "actualVideoId": "n3gPKbHeaQg"
+    },
+    {
+      "kind": "video",
+      "id": "J2CncmmhIUQ",
+      "expectedTitle": "Chaav Laaga",
+      "checkedAt": "2026-11-07T11:46:37.793Z",
+      "status": "playing",
+      "actualTitle": "Chaav Laaga Song | Sui Dhaaga | Anushka Sharma, Varun Dhawan | Papon, Ronkini Gupta | Anu Malik",
+      "actualVideoId": "J2CncmmhIUQ"
+    },
+    {
+      "kind": "video",
+      "id": "fXtmCIHHPzI",
+      "expectedTitle": "Khatar Patar",
+      "checkedAt": "2026-11-07T11:46:45.117Z",
+      "status": "playing",
+      "actualTitle": "Khatar Patar Song | Sui Dhaaga | Anushka Sharma, Varun Dhawan | Papon | Anu Malik | Varun Grover",
+      "actualVideoId": "fXtmCIHHPzI"
+    },
+    {
+      "kind": "video",
+      "id": "Dats_XYIKHA",
+      "expectedTitle": "Sab Badhiya Hai",
+      "checkedAt": "2026-11-07T11:46:51.500Z",
+      "status": "playing",
+      "actualTitle": "Lyrical | Sab Badhiya Hai Song With Lyrics | Sui Dhaaga | Anu Malik | Varun Grover",
+      "actualVideoId": "Dats_XYIKHA"
+    },
+    {
+      "kind": "video",
+      "id": "I1kUoDczOKs",
+      "expectedTitle": "Sui Dhaaga / Tu Hi Aham",
+      "checkedAt": "2026-11-07T11:46:56.841Z",
+      "status": "playing",
+      "actualTitle": "Tu Hi Aham | Full Song | Sui Dhaaga | Anushka Sharma, Varun Dhawan, Ronkini Gupta, Anu Malik, Varun",
+      "actualVideoId": "I1kUoDczOKs"
+    },
+    {
+      "kind": "video",
+      "id": "caySD0OJJvk",
+      "expectedTitle": "Ghungroo",
+      "checkedAt": "2026-11-07T11:47:01.258Z",
+      "status": "playing",
+      "actualTitle": "Lyrical | Ghungroo Full Song | WAR | Hrithik, Vaani, Arijit Singh, Shilpa | Vishal & Shekhar, Kumaar",
+      "actualVideoId": "caySD0OJJvk"
+    },
+    {
+      "kind": "video",
+      "id": "oGneAab3e88",
+      "expectedTitle": "Jai Jai Shivshankar",
+      "checkedAt": "2026-11-07T11:47:03.738Z",
+      "status": "playing",
+      "actualTitle": "Jai Jai Shivshankar | Full Song | WAR | Hrithik, Tiger | Vishal & Shekhar, Benny | Holi Song",
+      "actualVideoId": "oGneAab3e88"
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "query": "lang:hin AND date:[1930 TO 1959]",
+  "totalSearchMatches": 93,
+  "importedRecordings": 689,
+  "releases": [
+    {
+      "id": "fe95f248-8201-4716-8b0c-bcd2e11c6270",
+      "title": "Howrah Bridge",
+      "status": "imported"
+    },
+    {
+      "id": "2f67e4cb-4883-4653-8bd5-78db9b762d32",
+      "title": "Do Bigha Zamin",
+      "status": "imported"
+    },
+    {
+      "id": "914d8a0a-0a51-4a37-a952-4d6752160ff5",
+      "title": "Hamdard",
+      "status": "imported"
+    },
+    {
+      "id": "22492cd5-a217-4e7f-89bf-56f3bd5e0503",
+      "title": "Munimji",
+      "status": "imported"
+    },
+    {
+      "id": "4a38ae64-861b-47b9-bb12-76018658e1e6",
+      "title": "Seema",
+      "status": "imported"
+    },
+    {
+      "id": "564c8f65-0613-47dd-8cc8-0d0a7d0eb7cc",
+      "title": "Main Nashe Men Hoon",
+      "status": "imported"
+    },
+    {
+      "id": "6e54e22f-841c-47d7-a1b9-e39589cc25b4",
+      "title": "Albeli",
+      "status": "imported"
+    },
+    {
+      "id": "69656769-2f14-463b-9495-39e4d94c181f",
+      "title": "Badshah",
+      "status": "imported"
+    },
+    {
+      "id": "afd689f0-68c2-4fa4-bda5-e1c708f8e98f",
+      "title": "Music of India: Rāgas and Tālas",
+      "status": "imported"
+    },
+    {
+      "id": "8dd44a8a-0a45-448c-a0b4-30f3c859e4f4",
+      "title": "Jaal",
+      "status": "imported"
+    },
+    {
+      "id": "64b3d5cc-e3d3-41cb-83c4-0fa4a69047e8",
+      "title": "Sohni Mahiwal",
+      "status": "imported"
+    },
+    {
+      "id": "92fd0f23-3af0-4afc-be87-18174fc9d608",
+      "title": "Rattan",
+      "status": "imported"
+    },
+    {
+      "id": "9974fcca-a357-4632-9cce-a56a51519cd7",
+      "title": "Mr. & Mrs. '55",
+      "status": "imported"
+    },
+    {
+      "id": "ee92a491-45f8-4e54-92c2-e8b1ab9bbe45",
+      "title": "Shabab",
+      "status": "imported"
+    },
+    {
+      "id": "7fb60788-8be7-40aa-86eb-6529fbf5706a",
+      "title": "Dastan",
+      "status": "imported"
+    },
+    {
+      "id": "807dc363-bedc-41fc-9265-c32b4bcba7e6",
+      "title": "Babul",
+      "status": "imported"
+    },
+    {
+      "id": "f6d557dc-65bf-4488-a7d1-7035a168f7af",
+      "title": "Amar",
+      "status": "imported"
+    },
+    {
+      "id": "fd5c04dd-7565-4ddd-966d-d9caeef58174",
+      "title": "Deewana",
+      "status": "imported"
+    },
+    {
+      "id": "dbea8a63-8826-4920-b878-803ca469a74d",
+      "title": "Devdas",
+      "status": "imported"
+    },
+    {
+      "id": "3fb301fb-122a-3a74-9fa1-141b9b383520",
+      "title": "Ujala",
+      "status": "imported"
+    },
+    {
+      "id": "c88c2c7f-f5cc-4e7f-8389-2eb51f6feff1",
+      "title": "Humlog",
+      "status": "imported"
+    },
+    {
+      "id": "ee4b7365-86df-48c4-94bb-c0fd62847472",
+      "title": "House No. 44",
+      "status": "imported"
+    },
+    {
+      "id": "ba003642-dc70-430a-9cf2-bbc363c8f7df",
+      "title": "Ustad Vilayatkhan Plays Sitar (The Indian Musical Instrument)",
+      "status": "imported"
+    },
+    {
+      "id": "83d6831c-a0f8-4118-afc4-1478a88709f0",
+      "title": "Mother India",
+      "status": "imported"
+    },
+    {
+      "id": "5f37dd28-64fb-40a2-8e7d-fea71ea52d99",
+      "title": "Uran Khatola",
+      "status": "imported"
+    },
+    {
+      "id": "b6a947e5-ebf9-460e-899c-7372ac9a7809",
+      "title": "Baiju Bawra",
+      "status": "imported"
+    },
+    {
+      "id": "6bf86e8f-8bd1-4f20-9dfd-2f9d67586e67",
+      "title": "Aan",
+      "status": "imported"
+    },
+    {
+      "id": "e45a6746-21e7-46e4-bd63-9f695c59b38d",
+      "title": "Jadoo",
+      "status": "imported"
+    },
+    {
+      "id": "6f53dd40-bc99-4fbb-85e8-b78e23857a24",
+      "title": "Dulari",
+      "status": "imported"
+    },
+    {
+      "id": "b15fdeaf-3300-43e5-8537-863a4f8250c4",
+      "title": "Andaz",
+      "status": "imported"
+    },
+    {
+      "id": "761a75e7-ce74-489a-b0a7-70d38ae73d65",
+      "title": "Mela",
+      "status": "imported"
+    },
+    {
+      "id": "37ab822a-59db-47dc-9054-e13dc26189a6",
+      "title": "Anokhi Ada",
+      "status": "imported"
+    },
+    {
+      "id": "59a29295-a221-43b7-a8f7-6058e70ad283",
+      "title": "Dard",
+      "status": "imported"
+    },
+    {
+      "id": "3049bd9b-854d-422e-a113-fbfc0a82aaee",
+      "title": "Anmol Ghadi",
+      "status": "imported"
+    },
+    {
+      "id": "3379bf6d-e22f-4ad7-891a-2b92e83c392a",
+      "title": "Aar Paar",
+      "status": "imported"
+    },
+    {
+      "id": "e93ee60a-fadf-497d-b975-b6182d5417fa",
+      "title": "Deedar",
+      "status": "imported"
+    },
+    {
+      "id": "3299677b-9ee3-4939-8164-68e217cf3bea",
+      "title": "Chandra Kanta / Jugnu",
+      "status": "imported"
+    },
+    {
+      "id": "06a7c98f-4e52-4883-9fab-ffed8b8b6010",
+      "title": "Poonam",
+      "status": "imported"
+    },
+    {
+      "id": "0409b03b-2c7f-4b13-a5d2-43207ccf8283",
+      "title": "Sone Ki Chidiya",
+      "status": "imported"
+    },
+    {
+      "id": "5fe881a4-9984-4eec-8553-e512bfff8756",
+      "title": "Dil Lootne Wale Jadugar",
+      "status": "imported"
+    },
+    {
+      "id": "631a52aa-f03f-42ff-a357-285486d614af",
+      "title": "Chhote Babu",
+      "status": "imported"
+    },
+    {
+      "id": "db106fc1-5734-4835-9f6f-b4d2fb60ef23",
+      "title": "Badi Bahen",
+      "status": "imported"
+    },
+    {
+      "id": "3de26eca-1854-4fd4-b6b6-207806c09f26",
+      "title": "Zindagi",
+      "status": "imported"
+    },
+    {
+      "id": "1955563b-538e-4bdc-b546-e3f857bcbf89",
+      "title": "Alibaba",
+      "status": "imported"
+    },
+    {
+      "id": "2bd488ff-037a-44a5-9a74-2333350560eb",
+      "title": "Laila Majnu",
+      "status": "imported"
+    },
+    {
+      "id": "9e4834ba-7ff9-4702-9f7a-e555194cf642",
+      "title": "Meri Bahen",
+      "status": "imported"
+    },
+    {
+      "id": "8ff52c14-ca05-4616-bd99-f381530228b5",
+      "title": "President (Badi Bahen)",
+      "status": "imported"
+    },
+    {
+      "id": "c3520027-a35b-48be-b278-44023a76a194",
+      "title": "Armaan",
+      "status": "imported"
+    },
+    {
+      "id": "aa6d5b19-5932-43ee-9bb6-6005fc9fea89",
+      "title": "Shatranj",
+      "status": "imported"
+    },
+    {
+      "id": "379f02d0-5f84-4e67-a0ea-c69c99157210",
+      "title": "Mohar",
+      "status": "imported"
+    },
+    {
+      "id": "4331e8fc-1643-4927-a0e9-5f8c6f065dec",
+      "title": "Street Singer",
+      "status": "imported"
+    },
+    {
+      "id": "f529bfb3-1563-4812-bdfc-35fc80c96406",
+      "title": "Gauri",
+      "status": "imported"
+    },
+    {
+      "id": "dca0c0a0-293c-4a6c-b751-9209999f9881",
+      "title": "Kanhaiya",
+      "status": "imported"
+    },
+    {
+      "id": "15b33c54-c38d-4add-bce6-8fc238867eb0",
+      "title": "Baghi Sipahee",
+      "status": "imported"
+    },
+    {
+      "id": "bd68204a-2bd6-4d5a-aede-56e344e81dd7",
+      "title": "Begunah",
+      "status": "imported"
+    },
+    {
+      "id": "bc97b8c6-3304-4155-94f6-c0838a453efd",
+      "title": "Kath Putli",
+      "status": "imported"
+    },
+    {
+      "id": "604dbd00-6568-4541-9f2a-aa734b39a7b3",
+      "title": "Aasman",
+      "status": "imported"
+    },
+    {
+      "id": "ea91dc59-a5ea-4653-bc1c-b2c0ad877a86",
+      "title": "Hum Sab Chor Hain",
+      "status": "imported"
+    },
+    {
+      "id": "7ff97ca2-108e-4096-b965-078a96d97fca",
+      "title": "Baaz",
+      "status": "imported"
+    },
+    {
+      "id": "413c1267-b163-4d69-9e0b-b2a232ed83fc",
+      "title": "Shatranj",
+      "status": "imported"
+    },
+    {
+      "id": "e8bcc49e-1551-4525-a609-7df7dcd5f214",
+      "title": "Tumsa Nahin Dekha",
+      "status": "imported"
+    },
+    {
+      "id": "dcbf090f-2db8-4ec1-bceb-07fe3c1cbb94",
+      "title": "बुझदिल",
+      "status": "imported"
+    },
+    {
+      "id": "d8a7f181-5995-453d-8a76-b7b52aa2db28",
+      "title": "मधोश",
+      "status": "imported"
+    },
+    {
+      "id": "090c0820-1722-4d27-a89f-de79b06d9c40",
+      "title": "Basant Bahar",
+      "status": "imported"
+    },
+    {
+      "id": "64c18dce-ddf2-4351-8708-789d450a82b3",
+      "title": "Kali Ghata",
+      "status": "imported"
+    },
+    {
+      "id": "386a3978-1d23-472c-bdb5-1177d9bd0528",
+      "title": "Sohni Mahiwal",
+      "status": "imported"
+    },
+    {
+      "id": "1a4058bf-7022-41d1-a2e1-b79f276eb706",
+      "title": "Mahal",
+      "status": "imported"
+    },
+    {
+      "id": "4a882ebe-12c0-473e-a77c-c52784d0dd02",
+      "title": "Jagte Raho",
+      "status": "imported"
+    },
+    {
+      "id": "00d1549b-bc7b-40fb-9862-8be079ae509c",
+      "title": "Ziddi",
+      "status": "imported"
+    },
+    {
+      "id": "90fcd0a6-35b6-412e-8c47-3933f15ecdfb",
+      "title": "Navrang",
+      "status": "imported"
+    },
+    {
+      "id": "cc9e7f6d-7eea-4b28-81cf-9cfcd24cf323",
+      "title": "Anjali",
+      "status": "imported"
+    },
+    {
+      "id": "1ef146a7-ff4c-40b3-93e1-2378d5a0a2fb",
+      "title": "Halaku",
+      "status": "imported"
+    },
+    {
+      "id": "60cd1342-d8a4-433a-839e-a1b835c5e27f",
+      "title": "Chham Chhama Chham",
+      "status": "imported"
+    },
+    {
+      "id": "7c9b1f6a-dce6-4bd3-ba13-358c867b9905",
+      "title": "Johnny Walker",
+      "status": "imported"
+    },
+    {
+      "id": "0652cbc3-9430-46e2-a28c-fd51bbffff8c",
+      "title": "Andolan",
+      "status": "imported"
+    },
+    {
+      "id": "7437cea6-4eed-4646-b2c8-b37e3dfe2ce6",
+      "title": "Bhagam Bhag",
+      "status": "imported"
+    },
+    {
+      "id": "2fd4f58e-85c8-4f07-a3f6-86ebb1cf0eee",
+      "title": "Chhoo Mantar",
+      "status": "imported"
+    },
+    {
+      "id": "f03dd8a8-9be5-43d6-97af-9774595fd45a",
+      "title": "Singaar",
+      "status": "imported"
+    },
+    {
+      "id": "1091a528-8a4f-48e8-b672-f37e36bbdfe6",
+      "title": "Parwana",
+      "status": "imported"
+    },
+    {
+      "id": "738bb811-8880-487a-b828-99011d053944",
+      "title": "Dholak",
+      "status": "imported"
+    },
+    {
+      "id": "01e28d83-5e40-4a01-baf3-263bacb19899",
+      "title": "मुसाफिर",
+      "status": "imported"
+    },
+    {
+      "id": "fd619cac-dc63-43dc-9b8e-ff57c7ae12a0",
+      "title": "Janam Janam Ke Phere",
+      "status": "imported"
+    },
+    {
+      "id": "d612cce4-9853-42c8-b9c0-ef79a043b689",
+      "title": "नौ दो ग्यारह",
+      "status": "imported"
+    },
+    {
+      "id": "2e9fc861-f574-49dc-ae40-80122ff4c146",
+      "title": "Paying Guest",
+      "status": "imported"
+    },
+    {
+      "id": "f96878c0-0366-477b-a88e-2f83fa47977e",
+      "title": "C.I.D.",
+      "status": "imported"
+    },
+    {
+      "id": "1eb37eed-d2f6-4d24-8db6-7eb6b7550540",
+      "title": "Police",
+      "status": "imported"
+    },
+    {
+      "id": "aa46dff6-7e27-4b13-830d-8c2cacd41cb4",
+      "title": "Nagin",
+      "status": "imported"
+    },
+    {
+      "id": "a04efa8c-88fe-408e-acc9-d34d1eed05e4",
+      "title": "Hum Bhi Insaan Hain",
+      "status": "imported"
+    },
+    {
+      "id": "ba487396-800f-4af7-9898-203b65c238d6",
+      "title": "Awaara",
+      "status": "imported"
+    },
+    {
+      "id": "cd316d52-1abe-4407-9db5-800af8bf46cf",
+      "title": "Kishore Sings For Kishore",
+      "status": "imported"
+    },
+    {
+      "id": "53bc7537-acb0-405d-8ed8-496fd17c04f4",
+      "title": "Ghar Sansar",
+      "status": "imported"
+    },
+    {
+      "id": "31ce21a0-7823-4464-922d-364131749429",
+      "title": "Tansen",
+      "status": "imported"
+    },
+    {
+      "id": "22e65e32-632a-4425-be38-707afb3a7e52",
+      "title": "Veena",
+      "status": "imported"
+    }
+  ],
+  "failures": [],
+  "checkedAt": "2026-11-06",
+  "scope": "First 100 search matches; historical release-language metadata, not verified complete Hindi film coverage"
+}

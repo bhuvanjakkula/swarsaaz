@@ -1,0 +1,2 @@
+const fs=require('node:fs');let html=fs.readFileSync('dist/index.html','utf8');if(!html.includes('src="release-index.js"'))html=html.replace('</body>','<script src="modern-release-index.js"></script><script src="release-index.js"></script></body>');fs.writeFileSync('dist/index.html',html);
+fs.appendFileSync('dist/sources.css','\na.archive-row{color:inherit;text-decoration:none}a.archive-row small{display:block}\n');

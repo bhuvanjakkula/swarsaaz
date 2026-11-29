@@ -1,0 +1,1082 @@
+{
+  "checkedAt": "2026-11-07",
+  "scope": "Hindi-tagged releases dated 2020 through today; community metadata, not verified complete Hindi film coverage",
+  "perYearLimit": 30,
+  "recordCount": 669,
+  "years": [
+    {
+      "year": 2020,
+      "query": "lang:hin AND date:[2020-01-01 TO 2020-12-31]",
+      "totalSearchMatches": 338,
+      "processedReleases": [
+        {
+          "id": "18f3b5a6-6097-49a5-87ee-173532dbe1a1",
+          "title": "The Carnival"
+        },
+        {
+          "id": "2bc82552-fd68-42d7-ad88-9ea6ec47abb7",
+          "title": "Jalebi Baby"
+        },
+        {
+          "id": "3f3a4c46-7dd4-40b7-bcd5-22ca204446ae",
+          "title": "Meharbaniyaan"
+        },
+        {
+          "id": "a5f02723-acfa-43ef-bc97-4900debdf48c",
+          "title": "Scam 1992 Theme Music"
+        },
+        {
+          "id": "5861dc71-9a74-4415-a47a-0a2d9547dde8",
+          "title": "Panchayat: Music From the Series"
+        },
+        {
+          "id": "46081eba-7798-43b6-ab01-c180df126076",
+          "title": "Panchayat: Original Score From the Series"
+        },
+        {
+          "id": "68857051-bb56-4e22-a515-792bbb0e05ca",
+          "title": "kya karoon?"
+        },
+        {
+          "id": "35477742-9b27-42c6-be87-b2aed340bbd4",
+          "title": "Godzilla"
+        },
+        {
+          "id": "93a0bec3-0113-4b7a-9532-6662118812a4",
+          "title": "Dogshot"
+        },
+        {
+          "id": "328184fb-66a5-45ab-a495-dfb542f391ef",
+          "title": "Hinduraag"
+        },
+        {
+          "id": "f722569d-bb1c-447b-bb55-604fc1a31b81",
+          "title": "Power Parvati"
+        },
+        {
+          "id": "9d059fc7-7313-4f1b-86bf-ee62fe415d01",
+          "title": "Thaare Bin Corona Prayer Song"
+        },
+        {
+          "id": "68ff619f-5f9f-4609-afe1-d538d78e2827",
+          "title": "Go Corona!"
+        },
+        {
+          "id": "42dbd360-790d-4bb4-9766-f45afc50ac80",
+          "title": "Stay Home"
+        },
+        {
+          "id": "4206dfb9-f06e-455e-b909-f8e2240d87a8",
+          "title": "Tere Jaisa Na"
+        },
+        {
+          "id": "2dbe4b05-5120-4a7b-8517-739abe3cd160",
+          "title": "Hai Dua"
+        },
+        {
+          "id": "26d2cca3-b5e6-4b94-97b9-de6c98f9c3fa",
+          "title": "Bad Boy"
+        },
+        {
+          "id": "0a30892b-1e65-4011-8254-ea3358df73bb",
+          "title": "99 Songs"
+        },
+        {
+          "id": "1bef570d-e0d9-4cee-8d9c-066be14b1840",
+          "title": "Ala Vaikunthpurramloo (Hindi Covered)"
+        },
+        {
+          "id": "653d6d13-b779-430a-8716-1174404322b5",
+          "title": "Kyun Itni Dooriyan"
+        },
+        {
+          "id": "fe21d6ee-c7c7-4992-b15b-de9c4a0f193a",
+          "title": "Socho Socho"
+        },
+        {
+          "id": "bb24790e-c90d-4c0f-a71a-bd55e62b9ed3",
+          "title": "Raah"
+        },
+        {
+          "id": "225ab2a4-1f87-4525-8096-39b2e6a30f2f",
+          "title": "Goodbyes (Instrumental)"
+        },
+        {
+          "id": "91124360-734c-4d5a-8daa-0153f7d5a978",
+          "title": "Sadak 2"
+        },
+        {
+          "id": "c8a32b51-c3ab-404d-9acd-741d976fa67c",
+          "title": "Braggodoccio"
+        },
+        {
+          "id": "9eb9a51f-3a74-407f-9f3d-e728fa4ce48a",
+          "title": "Thodi Si Zindagi"
+        },
+        {
+          "id": "89ac852d-d733-474b-8baa-7fad004953f8",
+          "title": "Kaise Hua"
+        },
+        {
+          "id": "90866916-a7a1-4e61-bd58-92f620d4e241",
+          "title": "Masla Pyaas Ka"
+        },
+        {
+          "id": "b7b9623c-bf1b-482f-95b2-a5a6668b4a87",
+          "title": "Chandni Si Raat"
+        },
+        {
+          "id": "e252d9cb-55a1-4f88-bd40-eb8e3a8fcf11",
+          "title": "Deva Hamare Ganpati Bappa"
+        },
+        {
+          "id": "fb0c8592-ec02-4f1f-b278-82a35038967b",
+          "title": "Shri Durga Chalisa"
+        },
+        {
+          "id": "971a30b4-7c89-4d8e-a271-bfac20b70f61",
+          "title": "Tu Hi Tu Meri Nas-Nas Mein"
+        },
+        {
+          "id": "6f08aab7-ba4a-44bf-8617-48b135064df0",
+          "title": "The Mashup"
+        },
+        {
+          "id": "9a48144d-38ff-41ce-885b-d0da7379981a",
+          "title": "Bandish Bandits"
+        },
+        {
+          "id": "7cb7b66b-721b-4af0-a5e3-c8addb482492",
+          "title": "Chhori Patata Hai (Meme Remix)"
+        }
+      ],
+      "excludedOlderAlbums": [
+        {
+          "id": "8e28d0e2-4d36-4f73-8820-418b985d0a74",
+          "title": "Jodhaa Akbar",
+          "firstReleaseDate": "2007"
+        }
+      ],
+      "remainingSearchMatches": 302
+    },
+    {
+      "year": 2021,
+      "query": "lang:hin AND date:[2021-01-01 TO 2021-12-31]",
+      "totalSearchMatches": 387,
+      "processedReleases": [
+        {
+          "id": "90cc2918-d5e0-4291-a87c-f6b155be8a98",
+          "title": "Skater Girl: Music from the Netflix Film"
+        },
+        {
+          "id": "7a3634cb-5d46-4901-a7b1-2a313bd2b99b",
+          "title": "Shehron Ke Raaz"
+        },
+        {
+          "id": "0ed65a17-88ff-42d8-ac9b-483f74c6797a",
+          "title": "O Re Pagli"
+        },
+        {
+          "id": "e4792272-c7d0-4253-ba29-c2148ac29663",
+          "title": "Hostel Daze: Season 2 (Music from the Amazon Original Series)"
+        },
+        {
+          "id": "8aa72540-1339-4491-99fd-05fe3b1147dd",
+          "title": "Kota Factory: Season 2 (Music from the Netflix Series)"
+        },
+        {
+          "id": "3c74de6b-5b87-4b8d-8526-39ff0771f2a7",
+          "title": "Aahaa Bhoomi (The Family Man Season 2)"
+        },
+        {
+          "id": "6af6dcfb-3414-417c-8e9a-32e136a98588",
+          "title": "Meenakshi Sundareshwar"
+        },
+        {
+          "id": "90ee93ef-780c-415d-b759-66350151ef70",
+          "title": "Saansey Meri"
+        },
+        {
+          "id": "4e3d5315-3450-4459-9145-3bd44caf13b9",
+          "title": "Dhindora"
+        },
+        {
+          "id": "aedd5922-64da-4eca-85a5-6854014471fa",
+          "title": "Gullak: Season 2: Music from the Original Series"
+        },
+        {
+          "id": "89144efe-48b5-406c-a0ff-d2bcfecd343e",
+          "title": "Aspirants: Season 1 (Music From the TVF Original Series)"
+        },
+        {
+          "id": "e0efaef7-7658-413a-a549-db9719640140",
+          "title": "Bam bam bhole"
+        },
+        {
+          "id": "b2e4397d-ab34-4c71-8966-b69d2c4f3a05",
+          "title": "Tu Hi Musafir"
+        },
+        {
+          "id": "37f258d0-351f-4b12-8456-3ffd9921a8fd",
+          "title": "Morya - Ghalin lotangan"
+        },
+        {
+          "id": "9aef96f5-7c40-4a25-9dc2-a5d17b77b024",
+          "title": "Shayad (Revisited)"
+        },
+        {
+          "id": "0c05e34f-fa76-44da-9ef8-07175be9049d",
+          "title": "Aahatein (Reprise)"
+        },
+        {
+          "id": "908c6aad-2ddb-4342-981f-e12717270061",
+          "title": "Te Amo x Tera Hone Laga Hoon (Acoustic)"
+        },
+        {
+          "id": "15029df5-6068-4bc7-816d-2dafb93bd706",
+          "title": "GOVERNMENT WALO KI MAA KI CHUD"
+        },
+        {
+          "id": "4bfdb38d-ddba-47c2-b13d-8b95b08a3325",
+          "title": "Tera ho raha hoon"
+        },
+        {
+          "id": "08fc9916-8262-4f65-ad29-bdd3601bdfc4",
+          "title": "Chhod kar chala"
+        },
+        {
+          "id": "e5f3f6cd-2e6c-46b7-a4c9-331433cc0eae",
+          "title": "Aatmvishvas"
+        },
+        {
+          "id": "a59155e4-60a8-4af2-9b5b-4798ac9b9228",
+          "title": "Baggage (Ishq Mushkil Hai)"
+        },
+        {
+          "id": "a46c831c-4dd2-4eaa-bafd-6037b43d6c80",
+          "title": "Tu Meri"
+        },
+        {
+          "id": "760d7861-540d-4dae-9680-f1a329cb7b62",
+          "title": "Kanha"
+        },
+        {
+          "id": "e3ca89e2-f7bb-44f6-a7ee-554a766a91c1",
+          "title": "Mere naina"
+        },
+        {
+          "id": "508337d3-0ab2-4cac-b4ba-4361a9a60466",
+          "title": "SONIYE VI LAUT AAJA VE TU"
+        },
+        {
+          "id": "f92583cf-c387-48ec-a7a7-442cab4ef1d3",
+          "title": "Yaadein (Instrumental)"
+        },
+        {
+          "id": "d38a8d67-db49-4257-9d3f-561aae8c3b0a",
+          "title": "Sakhi"
+        },
+        {
+          "id": "bc282ce8-7fd6-4489-a059-1e87a12e676b",
+          "title": "Teri Mitti"
+        },
+        {
+          "id": "09703605-f3e6-4667-9ea4-69e2b03908e6",
+          "title": "Vande Mataram Gaate Jaao"
+        },
+        {
+          "id": "18d8b040-959b-4180-80a8-833642021b8f",
+          "title": "Har Har Mahadev Bholenath"
+        },
+        {
+          "id": "78371504-461a-4e69-a946-7a4d560952ed",
+          "title": "Hamsar"
+        },
+        {
+          "id": "34caf20d-b3b9-49b9-92fa-db173e28fdfa",
+          "title": "Jai Hind"
+        },
+        {
+          "id": "96977a17-38e2-4969-879d-e3cd8897e631",
+          "title": "Buri Nazar"
+        },
+        {
+          "id": "868779ae-c7d1-41ee-83ee-d60ceffb72d1",
+          "title": "Up wale bhaiya"
+        },
+        {
+          "id": "9b8e11e9-c381-41fd-858d-eb54e543ba4e",
+          "title": "Insaaf dilao"
+        }
+      ],
+      "excludedOlderAlbums": [],
+      "remainingSearchMatches": 351
+    },
+    {
+      "year": 2022,
+      "query": "lang:hin AND date:[2022-01-01 TO 2022-12-31]",
+      "totalSearchMatches": 507,
+      "processedReleases": [
+        {
+          "id": "5f903426-6725-4060-8632-4e8ebb4e7d95",
+          "title": "Roohedaariyaan"
+        },
+        {
+          "id": "64345b80-3288-443a-934c-6cc9918b33ae",
+          "title": "Jai Siya Ram"
+        },
+        {
+          "id": "5553cfaa-49ea-4112-85f2-4fd425cc6ba5",
+          "title": "Pehli Baar Mile"
+        },
+        {
+          "id": "a86d3adb-833d-47e6-917c-86ebde0f1401",
+          "title": "AGAIN"
+        },
+        {
+          "id": "27fd22f9-da12-4943-b6f9-89336068efcc",
+          "title": "Kaisi Yeh Yaariaan Season 4 (Soundtrack from the Voot Original Series)"
+        },
+        {
+          "id": "93cc82d9-87f9-4794-ac46-5db83554b675",
+          "title": "Human"
+        },
+        {
+          "id": "45b54c61-a15b-4bc0-aa45-e7f17e099eca",
+          "title": "Ektarfa"
+        },
+        {
+          "id": "b3e5196f-bd80-4cef-9572-37c6fc50a0ec",
+          "title": "Teri Meri Kahani"
+        },
+        {
+          "id": "c7c1b00e-6fcb-443a-ad1f-4af7a085b4e9",
+          "title": "Muskan"
+        },
+        {
+          "id": "8f7cd080-75ec-42d0-98ee-0b9e517cc891",
+          "title": "Gatividhi"
+        },
+        {
+          "id": "dbf9da7c-e5ea-436e-a62d-920b86f5e3c8",
+          "title": "Insaan"
+        },
+        {
+          "id": "249d534b-479d-4588-b5ec-46a204b31c77",
+          "title": "Ilzaam (From the Album ’Industry’)"
+        },
+        {
+          "id": "2f6b2748-bc05-4d9e-8808-b716a016f137",
+          "title": "Shiv Shambhu Jai Mahakal"
+        },
+        {
+          "id": "a3756389-042a-4597-9f3e-e74660d3f920",
+          "title": "Jaadugar"
+        },
+        {
+          "id": "af8e6ab8-5405-4fde-af47-e90a39af58e3",
+          "title": "Gullak: Season 3: Music from the Original Series"
+        },
+        {
+          "id": "2565da77-b10e-44b0-9248-cf9672df7b6d",
+          "title": "Naya Nazariya"
+        },
+        {
+          "id": "cb79e30d-d29c-47f7-b14a-433c0eebafc5",
+          "title": "Faltu Pyar"
+        },
+        {
+          "id": "87c20260-82b5-4b42-8996-9649a2183055",
+          "title": "Plan A Plan B"
+        },
+        {
+          "id": "1a2acc97-08b0-4e58-8241-a0744cc57697",
+          "title": "Cubicles: Season 2 (Soundtrack from the Series)"
+        },
+        {
+          "id": "24a23b35-7656-454f-b41a-b33d41593f9f",
+          "title": "Chaar Dinon Ka Khwaab"
+        },
+        {
+          "id": "cb096695-e675-4ea1-aa0a-6f6815a22e7d",
+          "title": "Dholida (From “Gangubai Kathiawadi”)"
+        },
+        {
+          "id": "600fa72f-556b-4b8b-84b1-ffa54c1564d1",
+          "title": "Birja syali"
+        },
+        {
+          "id": "7ded201f-4fcf-4e17-bd5d-e60953637ade",
+          "title": "Khushi (Reprise)"
+        },
+        {
+          "id": "1dec61a1-7b89-4fea-82a9-ebaa2aa3b803",
+          "title": "Chitrakut (Original Motion Picture Soundtrack)"
+        },
+        {
+          "id": "6556f3f6-e974-4fd1-b888-2572add3c373",
+          "title": "Pyaar Tune Tabah Kardiya"
+        },
+        {
+          "id": "84e985f0-57e1-472e-86ce-b4856d8c84e0",
+          "title": "Modern Love (Mumbai) (Original Series Soundtrack)"
+        },
+        {
+          "id": "e71d69a6-cb67-4596-a8f8-058f9d070d15",
+          "title": "Dhaakad (Original Motion Picture Soundtrack)"
+        },
+        {
+          "id": "cb87b002-efa3-4933-83a8-ab2cfcb37e6b",
+          "title": "Panchayat: Season 2: Music From the Series"
+        },
+        {
+          "id": "eaca974a-3658-4dfc-94a8-77f2c5e2309a",
+          "title": "Waat Laga Denge (From “Liger”)"
+        },
+        {
+          "id": "42824da4-397d-4be1-8a39-825bd6d012dc",
+          "title": "Rangrez"
+        },
+        {
+          "id": "3343b2bf-7a66-41e0-8a5d-6e0a46d0c0ff",
+          "title": "Dariya Hai (From “ Do Baaraa”)"
+        },
+        {
+          "id": "6570d626-80c9-4312-8b75-b149b8ffb3f4",
+          "title": "Chali Jaa"
+        },
+        {
+          "id": "dd55438a-3c60-4256-9f57-ce7319d1706d",
+          "title": "Liger (Original Motion Picture Soundtrack)"
+        },
+        {
+          "id": "50c0987b-50f4-40d7-a031-2c22dcc64b87",
+          "title": "Happy Life"
+        },
+        {
+          "id": "429f1274-baba-41b4-a927-4fc6b2b49c35",
+          "title": "Mazaak"
+        },
+        {
+          "id": "3bfc50f9-8472-47a7-a142-e7e9c8ad0cb6",
+          "title": "CHASE DOWN"
+        }
+      ],
+      "excludedOlderAlbums": [],
+      "remainingSearchMatches": 471
+    },
+    {
+      "year": 2023,
+      "query": "lang:hin AND date:[2023-01-01 TO 2023-12-31]",
+      "totalSearchMatches": 579,
+      "processedReleases": [
+        {
+          "id": "25ffb274-eb24-43d4-b8e0-60a7248707dc",
+          "title": "Roke Na Ruke Naina"
+        },
+        {
+          "id": "96cf16e9-e274-4183-afaa-fe9773d1df4f",
+          "title": "O Sanam"
+        },
+        {
+          "id": "374db5d0-ca02-40b2-b753-92f1f0624e73",
+          "title": "Tujhe Apna Bana Lu"
+        },
+        {
+          "id": "08481550-f8a5-428f-976c-b2700b2564fd",
+          "title": "Ve Diljaaniya"
+        },
+        {
+          "id": "9864b15a-ca63-4f03-b2fb-d2a96656b8ff",
+          "title": "Sara Zamana"
+        },
+        {
+          "id": "66148225-25a3-4ae9-9961-9bf1ab91191f",
+          "title": "Sun Maahi - The EP"
+        },
+        {
+          "id": "108909de-b81f-487e-b8d1-2c0dcbbb1d2f",
+          "title": "She"
+        },
+        {
+          "id": "7d5edb9d-c6c2-430b-b05b-dd0645e5da75",
+          "title": "Main Bhi Subhash Hoon"
+        },
+        {
+          "id": "2473974e-9322-4e93-becb-a05ddd99dee6",
+          "title": "Mahesh Mahadev’s Raag Bhimsen"
+        },
+        {
+          "id": "761cb6a0-448d-4e38-af95-7a0a206ff96e",
+          "title": "Guddi Riddim"
+        },
+        {
+          "id": "091c7492-8a08-4896-afb9-7694d14282e0",
+          "title": "Taaza Khabar"
+        },
+        {
+          "id": "405bbd8d-9887-470a-9c3b-88278e0fecfe",
+          "title": "Dooriyan"
+        },
+        {
+          "id": "a648a69b-9460-401c-80b7-e0cc233c332d",
+          "title": "Naina Milayke"
+        },
+        {
+          "id": "99a6bc09-5c80-49cd-a595-813481fb2dcf",
+          "title": "Y City"
+        },
+        {
+          "id": "ce86b4a2-0853-4482-a74d-c0c5094e71e5",
+          "title": "Akhiyaan (Acoustic)"
+        },
+        {
+          "id": "d4883efa-3def-41ae-ab62-f360aab93db1",
+          "title": "Teri Roshni Pakad Lun"
+        },
+        {
+          "id": "e9c77266-ee1a-4c66-9ddf-d1b4dbafbbcf",
+          "title": "Dhappa (From “Trial Period”)"
+        },
+        {
+          "id": "f6d3b12f-ada3-4799-bc8e-6d8148afe557",
+          "title": "Deewana Deewana"
+        },
+        {
+          "id": "356e0f4d-106c-49fe-afc7-011ad17a281c",
+          "title": "Khwab"
+        },
+        {
+          "id": "f8470c00-2647-483c-b2c9-632704623a26",
+          "title": "Marham"
+        },
+        {
+          "id": "f3e2f24a-25d7-4b48-a9b0-34bfe7d4cc72",
+          "title": "Home Enjoy 2"
+        },
+        {
+          "id": "e3d68ea4-8402-45eb-b234-837f16bf2ab8",
+          "title": "Pyaro Lage Desh"
+        },
+        {
+          "id": "3d0e4820-6962-426d-be5a-1ac22bd17e4b",
+          "title": "Guns & Gulaabs: Season 1"
+        },
+        {
+          "id": "b4701ab6-37a3-4b3c-bfc9-1db7b9e74c12",
+          "title": "Akela"
+        },
+        {
+          "id": "87317f9d-6d15-42f6-b049-48bd1436d6ed",
+          "title": "Ishq Tera"
+        },
+        {
+          "id": "09a4a9f4-9698-4a2b-b7e9-c7c29dd63696",
+          "title": "Kohrra (Soundtrack from the Netflix Series)"
+        },
+        {
+          "id": "1c51a9aa-73bb-47a3-8cab-3d09f5b62a00",
+          "title": "Dhindhora Baje Re (From \"Rocky Aur Rani Kii Prem Kahaani\")"
+        },
+        {
+          "id": "fedabcf4-9971-4b98-8faa-bfa773a68b43",
+          "title": "Tum Kya Mile - Shreya’s Version (From “Rocky Aur Rani Kii Prem Kahaani”)"
+        },
+        {
+          "id": "b2011f02-7350-4961-b372-2d91e5475d85",
+          "title": "The leaves"
+        },
+        {
+          "id": "014d5089-0461-44c8-88c9-a24f37732912",
+          "title": "I found my life"
+        },
+        {
+          "id": "f04cb395-21f5-4912-9a03-ddd4dcb7e060",
+          "title": "Instrumental transition"
+        },
+        {
+          "id": "8ef08f9e-e111-4d27-9d08-e1cb5961989a",
+          "title": "Mere Ho Jao"
+        },
+        {
+          "id": "4cc3fb16-50b7-43d7-a062-9e6c2047eb90",
+          "title": "Kya Leke Aaya Jagat Mein"
+        },
+        {
+          "id": "7fec0ef4-497d-42bd-a456-44aacabb7911",
+          "title": "Future Mehbooba"
+        },
+        {
+          "id": "0b739e1a-804d-4c12-969f-91a1beb286ad",
+          "title": "Hum Tum Tum Hum"
+        },
+        {
+          "id": "f3fec587-f83e-49c0-814b-22e22cdb055d",
+          "title": "Kalla Ve"
+        }
+      ],
+      "excludedOlderAlbums": [],
+      "remainingSearchMatches": 543
+    },
+    {
+      "year": 2024,
+      "query": "lang:hin AND date:[2024-01-01 TO 2024-12-31]",
+      "totalSearchMatches": 370,
+      "processedReleases": [
+        {
+          "id": "36194bbe-035b-4fb8-9d61-868cade213c2",
+          "title": "Maamla Legal Hai: Soundtrack from the Netflix Series"
+        },
+        {
+          "id": "7b517ecc-41f0-4b95-bbd7-9f8e0a4c14ec",
+          "title": "Our Shivba"
+        },
+        {
+          "id": "7b020680-4927-4f65-b61a-80afbe1ee044",
+          "title": "Aawara"
+        },
+        {
+          "id": "daa795f7-8e49-457d-aaef-689e6e742a96",
+          "title": "Rang Tera"
+        },
+        {
+          "id": "414bde8b-7e2b-42f4-b8b9-fd0846b468f8",
+          "title": "Baaton Ki Baatein"
+        },
+        {
+          "id": "93d323d4-19c9-4082-883f-d79935e4cc68",
+          "title": "Keh Na Paya"
+        },
+        {
+          "id": "9a90b9a0-349c-45f3-9fd0-822687d4238f",
+          "title": "Hoon Galat"
+        },
+        {
+          "id": "ede33c3e-7512-4178-84d8-82b540662cc0",
+          "title": "Meera: The Way of the Storm"
+        },
+        {
+          "id": "9015a890-4c94-43ca-98e7-4cc61e1be5de",
+          "title": "Yeh Meri Family: Season 3: Music from the TVF Original Series"
+        },
+        {
+          "id": "7b311f00-09cf-4d44-8580-3bbfdc086531",
+          "title": "Papa Tu Hai Na (From “Shaitaan”)"
+        },
+        {
+          "id": "a1cb4bdb-6427-4ff3-a98c-afc234a2cc45",
+          "title": "Shaitaan"
+        },
+        {
+          "id": "9c34b96c-b44f-4ccb-9c00-dea85c474a5b",
+          "title": "Tu Hai Kahaan (From “Do Aur Do Pyaar”)"
+        },
+        {
+          "id": "a7dd2e4c-2475-4ef3-8aef-7b8c32af6e22",
+          "title": "kaidi"
+        },
+        {
+          "id": "561981da-e6c9-433d-bfad-077696ce002a",
+          "title": "Khoya huaa Pyar"
+        },
+        {
+          "id": "ebb7f3b2-b3d4-4a1f-84ac-887a6b605758",
+          "title": "Glory"
+        },
+        {
+          "id": "04ed8473-45af-42f5-b90a-6c5237bf38b8",
+          "title": "Kaise"
+        },
+        {
+          "id": "e7d5d287-7f66-47d4-a515-6a102e07cd8d",
+          "title": "Deepo Ka Qawwali"
+        },
+        {
+          "id": "582435ee-2cd7-4e61-a1a6-0be4a9bd8433",
+          "title": "Deepo Ki Raat"
+        },
+        {
+          "id": "f124692d-4ad0-4cdd-aefe-cb70674bd7fa",
+          "title": "4 Dost"
+        },
+        {
+          "id": "baa13a2f-9be2-4f80-ba66-4d9d59365109",
+          "title": "Chain of Light"
+        },
+        {
+          "id": "29a38a1e-4400-401c-9128-ba018c80b4d6",
+          "title": "दीपों की रात (Night of Lamps)"
+        },
+        {
+          "id": "62adf863-8b36-4849-9350-87032cf89206",
+          "title": "Jadui Muhabbat"
+        },
+        {
+          "id": "5e3b263f-11bd-4580-acbb-4165276864a3",
+          "title": "changed"
+        },
+        {
+          "id": "44c159ea-5699-4000-b0da-6327d3985f11",
+          "title": "Tu Hai Nhi"
+        },
+        {
+          "id": "1387f2fd-b581-4747-97ef-adddd03fd2e5",
+          "title": "Parindey"
+        },
+        {
+          "id": "a98b62fc-7a7a-497f-a60b-2c520fa3dcfa",
+          "title": "Humdard Banunga"
+        },
+        {
+          "id": "02e4b291-5487-411c-a429-011f68f88957",
+          "title": "New Year Naye Bahane"
+        },
+        {
+          "id": "15cf0853-c109-47f5-815d-02e41f51fe51",
+          "title": "Soma"
+        },
+        {
+          "id": "919ec392-4296-426e-92d8-99dab089142a",
+          "title": "Panghatwa"
+        },
+        {
+          "id": "85ede07d-3455-4e10-b0cd-c67ddde8493f",
+          "title": "Bezaar"
+        },
+        {
+          "id": "e5a8b91c-dcfd-4614-8756-dbf2512a091c",
+          "title": "Chuigam Fobari"
+        },
+        {
+          "id": "6de70341-9eb7-43d0-9dd1-7fee3014f1da",
+          "title": "Aaj Bhi"
+        },
+        {
+          "id": "351a0d90-88a3-4810-994b-1322a3ef6836",
+          "title": "Out of Control"
+        },
+        {
+          "id": "053a3d19-333a-4789-9d33-7aa8e4e3a98b",
+          "title": "Jigra"
+        },
+        {
+          "id": "823102b7-84dd-4d45-aa13-3be6d14c2c90",
+          "title": "जीवन की यादें"
+        }
+      ],
+      "excludedOlderAlbums": [
+        {
+          "id": "4ce835c4-caeb-4d85-9fd9-fd7548c653ea",
+          "title": "Aya Sawan Jhoom Ke",
+          "firstReleaseDate": "1969"
+        }
+      ],
+      "remainingSearchMatches": 334
+    },
+    {
+      "year": 2025,
+      "query": "lang:hin AND date:[2025-01-01 TO 2025-12-31]",
+      "totalSearchMatches": 416,
+      "processedReleases": [
+        {
+          "id": "a37ec24d-ef20-4d41-8dc3-6deb291b6cfc",
+          "title": "Le Aayi"
+        },
+        {
+          "id": "2e558554-c160-42a0-8c85-4f039dc7f58e",
+          "title": "Yeh Jo Din"
+        },
+        {
+          "id": "1b212a8c-eb01-4476-9da3-ab65a78f1bd8",
+          "title": "Mahare Chakkar"
+        },
+        {
+          "id": "7e0b6036-20c0-4d9c-b2b3-1ded9ab8fa2b",
+          "title": "Aaja Sajna"
+        },
+        {
+          "id": "276e50bb-5d91-4abc-8e54-421d81cf10aa",
+          "title": "Aisi Aisa"
+        },
+        {
+          "id": "60fcc3cc-b405-4f58-9d8d-00e2e9cd2881",
+          "title": "Bada Naam Karenge: Extended Edition"
+        },
+        {
+          "id": "16d48d57-af2a-4af8-a578-26280841865d",
+          "title": "Teri Parchaiyaan"
+        },
+        {
+          "id": "3d0a06c2-f366-41e2-909d-9a8599ce615c",
+          "title": "Dhoom Dhaam"
+        },
+        {
+          "id": "6a605277-9dc2-4a5c-9883-7fb8a606682b",
+          "title": "Bada Naam Karenge"
+        },
+        {
+          "id": "e1c5ea59-4f82-4f18-b6aa-b0ad6fc9bbd0",
+          "title": "Pyaar Aata Hai"
+        },
+        {
+          "id": "3f774419-eb42-4527-b558-579afe5ec2fe",
+          "title": "Krishna Stuti"
+        },
+        {
+          "id": "5ba8c976-f337-443f-ab9c-14cb7c9589c0",
+          "title": "Chhaava"
+        },
+        {
+          "id": "671d3598-6821-4e72-ba0c-9da2f8ace460",
+          "title": "Water"
+        },
+        {
+          "id": "a8735ade-fb0c-48c9-a481-b2d750e4d5d7",
+          "title": "Infamous"
+        },
+        {
+          "id": "822d1987-c68e-4539-9d36-5d28bc858308",
+          "title": "With You"
+        },
+        {
+          "id": "ab83b45b-c918-4048-918f-bef25db17a86",
+          "title": "Ye Dil Tum Bin - Unplugged"
+        },
+        {
+          "id": "37f9dcc0-d7d2-4073-a419-42c671a61616",
+          "title": "Teri Deewani Rock Version"
+        },
+        {
+          "id": "71ef0a2f-0d4f-48b3-b495-53a692f39af9",
+          "title": "Dhoom Dhaam"
+        },
+        {
+          "id": "7333c7c6-cf27-4a7d-b480-c7c195dd6cbb",
+          "title": "Aachari Baa"
+        },
+        {
+          "id": "4e4e5bae-efca-4cf1-956c-8895d8728e0b",
+          "title": "Akaal"
+        },
+        {
+          "id": "afef9ddb-8ec5-4a17-b941-7d8531f4aeaa",
+          "title": "ANTITONE"
+        },
+        {
+          "id": "48091b38-c65d-4267-86d9-e17abc763ee2",
+          "title": "Mazhab (Reimagined)"
+        },
+        {
+          "id": "bc55a017-2637-4fca-9390-4fcda4fe4588",
+          "title": "Ram Bhajan Kar Mann"
+        },
+        {
+          "id": "26ddfbe3-1807-40fe-a46d-3a4b8882680d",
+          "title": "The rich"
+        },
+        {
+          "id": "c09aba44-38e2-4856-9d2e-a32e86a6ebef",
+          "title": "Sajna"
+        },
+        {
+          "id": "590a7a8b-8e98-456d-bc63-c55ae61d0cb7",
+          "title": "Maan Jao"
+        },
+        {
+          "id": "4d8a8387-9e3e-4964-bd3f-b8c47a4d90a6",
+          "title": "Chori Chupke"
+        },
+        {
+          "id": "93faccbc-ad22-4037-8607-4cc38435924b",
+          "title": "Sabr"
+        },
+        {
+          "id": "247c7c06-94c5-4324-8af3-5c79b821b8e1",
+          "title": "Ye Raat Ye Chandni"
+        },
+        {
+          "id": "494be5b5-991f-485e-9ee3-8ff438cf7e68",
+          "title": "Kya Ye Main Hoon"
+        },
+        {
+          "id": "e95fea39-4580-4eaa-b96a-9d408ebc454f",
+          "title": "Kaash"
+        },
+        {
+          "id": "75f3835e-45cd-42ea-9344-446858f8e7f4",
+          "title": "Fern der Wurzel (Neuaufnahme 2025)"
+        },
+        {
+          "id": "51e9ff9f-2147-44c1-b848-c6ad1801f823",
+          "title": "The Royals"
+        },
+        {
+          "id": "3aef3cdc-cf0c-4d14-a75d-56ce50c2c0f9",
+          "title": "TERE BAAT ME DAM NAHI"
+        },
+        {
+          "id": "3c3900d8-0e7a-4250-ba98-8ae25aba3213",
+          "title": "Shehron Ki Shaam"
+        }
+      ],
+      "excludedOlderAlbums": [
+        {
+          "id": "41352acb-6e8a-4c70-825c-53d743c8f7a3",
+          "title": "Ziddi",
+          "firstReleaseDate": "1963"
+        }
+      ],
+      "remainingSearchMatches": 380
+    },
+    {
+      "year": 2026,
+      "query": "lang:hin AND date:[2026-01-01 TO 2026-11-06]",
+      "totalSearchMatches": 364,
+      "processedReleases": [
+        {
+          "id": "5eb3fa8e-159e-41dc-97ce-4c74bed59a67",
+          "title": "don't trust me"
+        },
+        {
+          "id": "f1b361fe-3c2f-472e-84e5-e5644402f815",
+          "title": "Munda caim"
+        },
+        {
+          "id": "2fd84eab-3c21-4687-a1a0-6edd6f096544",
+          "title": "Gangster King"
+        },
+        {
+          "id": "fbafb5e6-f258-435b-88bf-7a3b85ebbfbc",
+          "title": "Saajan"
+        },
+        {
+          "id": "4cb515de-cb66-43ad-b413-a09ce210b3ee",
+          "title": "Fame Us"
+        },
+        {
+          "id": "66b41f4d-56e7-4a10-8700-2d64ee8c2e0f",
+          "title": "Le Jaa"
+        },
+        {
+          "id": "7577fd32-8fac-4b18-b9b0-ff7b6b039f2e",
+          "title": "Abhar Tera"
+        },
+        {
+          "id": "2586e102-d18e-413c-a209-ae1d1a3dda8c",
+          "title": "Rab Se"
+        },
+        {
+          "id": "f704cbc7-660b-450d-a5e6-d855b3da9369",
+          "title": "Bhajan Clubbing"
+        },
+        {
+          "id": "554ec2b8-2a34-494a-8163-85a652d9d7f3",
+          "title": "Nazrein"
+        },
+        {
+          "id": "51c56520-9aa1-47fa-a583-e6b05cd225fa",
+          "title": "Pavitra Aatma"
+        },
+        {
+          "id": "29b46d08-4ae7-465e-ad99-0826cdec396b",
+          "title": "Patang"
+        },
+        {
+          "id": "5f5e6509-f732-4082-a734-ba807c93f125",
+          "title": "Baaten Kehne Do"
+        },
+        {
+          "id": "814aabd0-8057-43fa-91f4-315a7b10b0c0",
+          "title": "Arzoo"
+        },
+        {
+          "id": "9e51c0f2-03fa-4b11-95e2-34bb44d756a0",
+          "title": "Rooh"
+        },
+        {
+          "id": "83b02977-f7ba-4b80-b3c6-a0608708df67",
+          "title": "Always Unbowed"
+        },
+        {
+          "id": "980dc78a-bf6a-47e0-8dde-d0f2408742fd",
+          "title": "DARWAZE"
+        },
+        {
+          "id": "74d85931-e66c-4933-8868-18de1f26978e",
+          "title": "Thakkarnagar stylee"
+        },
+        {
+          "id": "9a908fc9-f41d-4a4d-9e22-c6a2eead5135",
+          "title": "Cypher"
+        },
+        {
+          "id": "f2e23a5e-81aa-4421-8cbe-65b88833db66",
+          "title": "Yeshu Tera Lahoo"
+        },
+        {
+          "id": "55b70cbc-8cef-4e4e-994c-bc14eb044e2c",
+          "title": "No Range"
+        },
+        {
+          "id": "ce60ac8e-2aec-410e-b903-ab6354aa9024",
+          "title": "Tere Naam Se (Acoustic)"
+        },
+        {
+          "id": "2b6a9d74-01d0-4739-9e1c-ce7535d6f591",
+          "title": "Ek Din"
+        },
+        {
+          "id": "361f7c72-db9e-40f6-aaae-2ac98b41cb08",
+          "title": "Gumshuda"
+        },
+        {
+          "id": "d00c135f-da58-4a32-aea5-d8e052e0761b",
+          "title": "Mahakala"
+        },
+        {
+          "id": "0466e5fe-11ef-4388-8307-19bb4caf1dc8",
+          "title": "Haar Kar"
+        },
+        {
+          "id": "6c4f9b69-ede7-44bc-83dd-821b37054f84",
+          "title": "Haseen Raatein"
+        },
+        {
+          "id": "4a8fc4b3-0f4e-40ea-8395-69ef7bc3b904",
+          "title": "3 Am in Prague"
+        },
+        {
+          "id": "f28e7fb4-cd6a-4a05-aa02-962d849d04d1",
+          "title": "Ravir Crave"
+        },
+        {
+          "id": "77aea2fe-dfdf-4e54-97d3-6b95f6ca051e",
+          "title": "Gumraah"
+        },
+        {
+          "id": "82552e1c-675b-4575-a126-902d1ff245f8",
+          "title": "Jee Liya"
+        },
+        {
+          "id": "75d85460-be0a-4540-9149-f2d1e3a9822c",
+          "title": "Arzoo"
+        },
+        {
+          "id": "ea820d16-71a2-4d82-bc57-e9aab1573ead",
+          "title": "Thodi Kam"
+        },
+        {
+          "id": "42a7c6be-1527-4005-89a3-3049204f7532",
+          "title": "Ladki Kathiyawadi"
+        },
+        {
+          "id": "89b93a98-8818-4ce8-a190-b029979f1303",
+          "title": "Agyakaari 2"
+        }
+      ],
+      "excludedOlderAlbums": [],
+      "remainingSearchMatches": 329
+    }
+  ],
+  "failures": []
+}

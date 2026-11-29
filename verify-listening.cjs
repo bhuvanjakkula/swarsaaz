@@ -1,0 +1,11 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const buttons=['all','romantic','reflective','devotional','folk','instrumental'].map(m=>({dataset:{listenMood:m},classList:{toggle(){}},setAttribute(){},addEventListener(n,f){this.click=f}}));
+const players=Array.from({length:8},()=>({events:{},addEventListener(n,f){this.events[n]=f},pause(){this.paused=true},querySelector(){return {addEventListener(){}}}}));
+let cards;const section={querySelectorAll(q){if(q==='audio,video')return players;if(q==='[data-listen-mood]')return buttons;return cards}};
+const context=vm.createContext({document:{createElement(t){return t==='section'?section:{}},querySelector(q){return q==='nav'?{append(){}}:q.startsWith('footer')?{}:{before(){}}}}});
+vm.runInContext(fs.readFileSync('dist/listen.js','utf8'),context);
+const records=vm.runInContext('openRecordings',context);assert.equal(records.length,8);assert.equal(new Set(records.map(r=>r.url)).size,8);assert(records.every(r=>r.moods.length&&r.licenseUrl.startsWith('https://creativecommons.org/')));
+cards=records.map((r,i)=>({dataset:{listenMoods:r.moods.join(' ')},querySelector(){return players[i]}}));
+buttons[1].click();assert.equal(cards.filter(c=>!c.hidden).length,2);assert(cards.filter(c=>!c.hidden).every(c=>c.dataset.listenMoods.includes('romantic')));assert(players[0].paused);
+buttons[0].click();assert(cards.every(c=>!c.hidden));players[3].events.play();assert(players[4].paused);assert(section.innerHTML.includes('8 recordings · play here'));assert(section.innerHTML.includes('controls preload="none"'));assert(!section.innerHTML.includes('undefined'));
+console.log('11 listening-room checks passed: 8 unique records, rights links, romantic filter, reset, pause behavior, count and player markup.');

@@ -1,0 +1,1437 @@
+{
+  "origin": "http://127.0.0.1:8787",
+  "results": [
+    {
+      "kind": "video",
+      "id": "ksgwsHJ-tds",
+      "expectedTitle": "Aayega Aanewala",
+      "checkedAt": "2026-11-06T17:34:37.879Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "-fiPfbomafI",
+      "expectedTitle": "Awara Hoon",
+      "checkedAt": "2026-11-06T17:34:39.565Z",
+      "status": "playing",
+      "actualTitle": "Original LP Recording | Awara Hoon | Raj Kapoor | Awara | Mukesh | LP Classics",
+      "actualVideoId": "-fiPfbomafI"
+    },
+    {
+      "kind": "video",
+      "id": "ydgapb13HEE",
+      "expectedTitle": "Pyar Hua Ikrar Hua",
+      "checkedAt": "2026-11-06T17:34:47.950Z",
+      "status": "playing",
+      "actualTitle": "Pyar Hua Iqrar Hua | Shree 420 | Lata Mangeshkar | Manna Dey | Shankar-Jaikishan",
+      "actualVideoId": "ydgapb13HEE"
+    },
+    {
+      "kind": "video",
+      "id": "yZ_UkMJHEAk",
+      "expectedTitle": "Ajeeb Dastan Hai Yeh",
+      "checkedAt": "2026-11-06T17:34:53.141Z",
+      "status": "playing",
+      "actualTitle": "Ajib Dastan Hai Yeh | Video Song | Dil Apna Aur Preet Parai | Raaj Kumar, Meena K | Lata Mangeshkar",
+      "actualVideoId": "yZ_UkMJHEAk"
+    },
+    {
+      "kind": "video",
+      "id": "hJNMhtz0-tM",
+      "expectedTitle": "Abhi Na Jao Chhod Kar",
+      "checkedAt": "2026-11-06T17:34:54.371Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "br6C4U3Dyfo",
+      "expectedTitle": "Lag Ja Gale",
+      "checkedAt": "2026-11-06T17:34:55.019Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "RHYdkkBbEVQ",
+      "expectedTitle": "Aaj Phir Jeene Ki Tamanna Hai",
+      "checkedAt": "2026-11-06T17:34:56.236Z",
+      "status": "playing",
+      "actualTitle": "Aaj Phir Jeene Ki Tamanna Hai | Guide | Lata Mangeshkar | S.D. Burman | Shailendra",
+      "actualVideoId": "RHYdkkBbEVQ"
+    },
+    {
+      "kind": "video",
+      "id": "JNtZj3NaUFw",
+      "expectedTitle": "Yeh Shaam Mastani",
+      "checkedAt": "2026-11-06T17:34:58.244Z",
+      "status": "playing",
+      "actualTitle": "Yeh Sham Mastani",
+      "actualVideoId": "JNtZj3NaUFw"
+    },
+    {
+      "kind": "video",
+      "id": "-PwDZUbHpuI",
+      "expectedTitle": "Chingari Koi Bhadke",
+      "checkedAt": "2026-11-06T17:34:58.739Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "DqmEJdDZtgA",
+      "expectedTitle": "Rimjhim Gire Sawan",
+      "checkedAt": "2026-11-06T17:34:59.252Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "TeSbx5cWgRo",
+      "expectedTitle": "Ek Ladki Ko Dekha",
+      "checkedAt": "2026-11-06T17:35:00.374Z",
+      "status": "playing",
+      "actualTitle": "Ek Ladki Ko Dekha",
+      "actualVideoId": "TeSbx5cWgRo"
+    },
+    {
+      "kind": "video",
+      "id": "g0eO74UmRBs",
+      "expectedTitle": "Kal Ho Naa Ho",
+      "checkedAt": "2026-11-06T17:35:01.390Z",
+      "status": "playing",
+      "actualTitle": "Kal Ho Naa Ho (Title Track) - Full Video | Shah Rukh Khan, Saif Ali Khan, Preity Zinta | Sonu Nigam",
+      "actualVideoId": "g0eO74UmRBs"
+    },
+    {
+      "kind": "video",
+      "id": "4sMdGz8rbcs",
+      "expectedTitle": "Iktara",
+      "checkedAt": "2026-11-06T17:35:02.764Z",
+      "status": "playing",
+      "actualTitle": "Iktara | Wake Up Sid | Ranbir Kapoor | Konkona Sen | Kavita Seth | Amitabh Bhattacharya | 4K",
+      "actualVideoId": "4sMdGz8rbcs"
+    },
+    {
+      "kind": "video",
+      "id": "81qmmlsIE3k",
+      "expectedTitle": "Tum Hi Ho",
+      "checkedAt": "2026-11-06T17:35:04.003Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "V3NHpNmYY8U",
+      "expectedTitle": "Ilahi",
+      "checkedAt": "2026-11-06T17:35:04.695Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "BgIpNU0EnDk",
+      "expectedTitle": "Apna Bana Le",
+      "checkedAt": "2026-11-06T17:35:05.582Z",
+      "status": "playing",
+      "actualTitle": "Apna Bana Le 8K Video | Arijit Singh | Bhediya | Varun Dhawan & Kriti Sanon | Sachin-Jigar, Amitabh",
+      "actualVideoId": "BgIpNU0EnDk"
+    },
+    {
+      "kind": "video",
+      "id": "ROy7t9TPDPs",
+      "expectedTitle": "Tere Liye",
+      "checkedAt": "2026-11-06T17:35:05.882Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "CYdW_f2pNXA",
+      "expectedTitle": "Mubarak Mubarak",
+      "checkedAt": "2026-11-06T17:35:06.235Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "DzBM136liSo",
+      "expectedTitle": "Jo Bhi Kasmein",
+      "checkedAt": "2026-11-06T17:35:07.328Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "sq2MVbuHs-M",
+      "expectedTitle": "Raaj Karega Maalik (From \"Maalik\")",
+      "checkedAt": "2026-11-06T17:35:07.760Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "zRaoAWEY9Jo",
+      "expectedTitle": "Rang Jo Lagyo",
+      "checkedAt": "2026-11-06T17:35:08.115Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "T4wr-y_bqB8",
+      "expectedTitle": "Yeh Dil Deewana",
+      "checkedAt": "2026-11-06T17:35:08.421Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "G0X3GscNsMc",
+      "expectedTitle": "Johnny Johnny",
+      "checkedAt": "2026-11-06T17:35:08.713Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "eAo1d5kx9L8",
+      "expectedTitle": "Dil Ka Rishta",
+      "checkedAt": "2026-11-06T17:35:09.108Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "3wGPjDTqJxI",
+      "expectedTitle": "Aye Dil Laya Hai Bahaar",
+      "checkedAt": "2026-11-06T17:35:09.417Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "pGar-UN2cfc",
+      "expectedTitle": "Meri Kahani",
+      "checkedAt": "2026-11-06T17:35:09.730Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "0OLJaYETWoA",
+      "expectedTitle": "Hum Pyaar Hai Tumhare / Hum Yaar Hai Tumhare",
+      "checkedAt": "2026-11-06T17:35:10.008Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "jGBj55PMihM",
+      "expectedTitle": "Tera Fitoor",
+      "checkedAt": "2026-11-06T17:35:10.313Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "8XEisjR49QY",
+      "expectedTitle": "Meri Tarah Tum Bhi",
+      "checkedAt": "2026-11-06T17:35:10.615Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "_nIla8CB1vM",
+      "expectedTitle": "Ek Din Teri Raahon",
+      "checkedAt": "2026-11-06T17:35:10.962Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "j4xlOb3B5Ro",
+      "expectedTitle": "Soldier Soldier Meethi Baaten",
+      "checkedAt": "2026-11-06T17:35:11.234Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "ydWsfNb4GME",
+      "expectedTitle": "Is This Love",
+      "checkedAt": "2026-11-06T17:35:11.527Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "tSCqmnCayg8",
+      "expectedTitle": "Lat Lag Gayee",
+      "checkedAt": "2026-11-06T17:35:11.836Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "dbkBLTaHA1U",
+      "expectedTitle": "Bade Miyan Toh Bade Miyan",
+      "checkedAt": "2026-11-06T17:35:12.195Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "y9pchPAluus",
+      "expectedTitle": "Dulha Bhi Lajawab Hai",
+      "checkedAt": "2026-11-06T17:35:12.512Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "OnguJHHi4Yk",
+      "expectedTitle": "Choti Si Pyarisi Nanhisi",
+      "checkedAt": "2026-11-06T17:35:12.860Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "uc-17mY-J8w",
+      "expectedTitle": "Tere Ishq Mein Naachenge",
+      "checkedAt": "2026-11-06T17:35:13.154Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "useznoRhrWU",
+      "expectedTitle": "Tera Hone Laga Hoon",
+      "checkedAt": "2026-11-06T17:35:13.511Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Y_SPdSq-Vak",
+      "expectedTitle": "Tu Qatil Tera Dil Qatil",
+      "checkedAt": "2026-11-06T17:35:13.802Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Hd2M-_0TCHU",
+      "expectedTitle": "Hum Khush Hue",
+      "checkedAt": "2026-11-06T17:35:14.211Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "DxfACtUpihE",
+      "expectedTitle": "College Ki Ladkiyon",
+      "checkedAt": "2026-11-06T17:35:14.514Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "0KJa6u3Mfpk",
+      "expectedTitle": "Haste Suraj Ki",
+      "checkedAt": "2026-11-06T17:35:14.826Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "8fBzRDPH04k",
+      "expectedTitle": "Phoolon Sa Chehra Tera",
+      "checkedAt": "2026-11-06T17:35:15.130Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "bm_RkWt2uHk",
+      "expectedTitle": "Jadoo Ki Jhappi",
+      "checkedAt": "2026-11-06T17:35:15.449Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "hTCWy4LOReM",
+      "expectedTitle": "Qayamat",
+      "checkedAt": "2026-11-06T17:35:15.755Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "VFAnkjtGTcY",
+      "expectedTitle": "Har Kisike Dil Mein",
+      "checkedAt": "2026-11-06T17:35:16.120Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "53l2DkivxJs",
+      "expectedTitle": "Tu Jaane Na",
+      "checkedAt": "2026-11-06T17:35:16.411Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "kbkFmB5-KpQ",
+      "expectedTitle": "Gela Gela Gela",
+      "checkedAt": "2026-11-06T17:35:16.818Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "f92Pa3DWsaw",
+      "expectedTitle": "Veerey Di Wedding",
+      "checkedAt": "2026-11-06T17:35:17.121Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "YjWg36dYVYo",
+      "expectedTitle": "Kitna Pyaara Hai",
+      "checkedAt": "2026-11-06T17:35:17.471Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "QKfGl39ZJWI",
+      "expectedTitle": "Pardesi Pardesi",
+      "checkedAt": "2026-11-06T17:35:17.752Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "nD7F40pQpyc",
+      "expectedTitle": "Be Intehaan",
+      "checkedAt": "2026-11-06T17:35:18.096Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "HTPB7BKte5M",
+      "expectedTitle": "Deewana Mujhe Kar Gaya",
+      "checkedAt": "2026-11-06T17:35:18.388Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "0_8MoEecre8",
+      "expectedTitle": "Main Sehra Bandh Ke",
+      "checkedAt": "2026-11-06T17:35:18.674Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "92sru7hki_U",
+      "expectedTitle": "Dua Kijiye",
+      "checkedAt": "2026-11-06T17:35:18.978Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "ECZp_xpyxN0",
+      "expectedTitle": "Kisi Din Banoongi Main",
+      "checkedAt": "2026-11-06T17:35:19.280Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "ImfYyI_DyEA",
+      "expectedTitle": "Tu Mujhe Kabool",
+      "checkedAt": "2026-11-06T17:35:19.639Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "2vRdzTzR4tI",
+      "expectedTitle": "Tera Naam Doon",
+      "checkedAt": "2026-11-06T17:35:19.949Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "82Y3gIDsjII",
+      "expectedTitle": "Aankh Teri Chalke Toh",
+      "checkedAt": "2026-11-06T17:35:20.305Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Bcbld7PQUk0",
+      "expectedTitle": "Chota Bachcha Jaan Ke",
+      "checkedAt": "2026-11-06T17:35:20.594Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Iv3K0sVXmIg",
+      "expectedTitle": "Tumsa Koi Pyaara",
+      "checkedAt": "2026-11-06T17:35:20.935Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "AtBJ6K3zru0",
+      "expectedTitle": "Shukriya Shukriya",
+      "checkedAt": "2026-11-06T17:35:21.215Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Qsk8onj4Zh8",
+      "expectedTitle": "Ek Dil Hai",
+      "checkedAt": "2026-11-06T17:35:21.512Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "6cGt-j2ze8c",
+      "expectedTitle": "Ek Dilruba Hai",
+      "checkedAt": "2026-11-06T17:35:21.809Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "4r3ONwstDhU",
+      "expectedTitle": "Sona Kitna Sona Hai",
+      "checkedAt": "2026-11-06T17:35:22.090Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "vBeEy1QT2qY",
+      "expectedTitle": "Piya O Re Piya",
+      "checkedAt": "2026-11-06T17:35:22.392Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "kd1Gpd5b9-c",
+      "expectedTitle": "Dheere Dheere Pyar Ko",
+      "checkedAt": "2026-11-06T17:35:22.746Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "_lBlJUjy5Vg",
+      "expectedTitle": "Raghunandana (From \"HanuMan\") [Kannada]",
+      "checkedAt": "2026-11-06T17:35:23.046Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "NlMGZsJFk0w",
+      "expectedTitle": "O Mere Dholna",
+      "checkedAt": "2026-11-06T17:35:23.415Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "MnR5YqU-0GI",
+      "expectedTitle": "O Mere Khuda",
+      "checkedAt": "2026-11-06T17:35:23.714Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Q7rEqETf5qs",
+      "expectedTitle": "Aakhir Tumhein Aana Hai",
+      "checkedAt": "2026-11-06T17:35:24.076Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "gzUPV_NaXS4",
+      "expectedTitle": "Tu Na Jaa Mere Baadshah",
+      "checkedAt": "2026-11-06T17:35:24.363Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "KuysuMXViuE",
+      "expectedTitle": "Kitna Pyaara Tujhe Rabne Banaya",
+      "checkedAt": "2026-11-06T17:35:24.770Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "SwHFlp8X11A",
+      "expectedTitle": "Apni Bhi Zindagi Mein",
+      "checkedAt": "2026-11-06T17:35:25.078Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "4BL1RBU_HwE",
+      "expectedTitle": "Heeriye",
+      "checkedAt": "2026-11-06T17:35:25.383Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "EwAxJbaUZtc",
+      "expectedTitle": "Teri Yaad Yaad Yaad",
+      "checkedAt": "2026-11-06T17:35:25.691Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "B2aHXbnu9dI",
+      "expectedTitle": "Main Agar Saamne",
+      "checkedAt": "2026-11-06T17:35:26.105Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "NRV3F-rqJ2c",
+      "expectedTitle": "Mere Bina Tu",
+      "checkedAt": "2026-11-06T17:35:26.392Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "H2id2Uw98_s",
+      "expectedTitle": "Tujhko Hi Dulhan Banaoonga",
+      "checkedAt": "2026-11-06T17:35:26.693Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "2M4VOboBc-M",
+      "expectedTitle": "Meri Mehbooba",
+      "checkedAt": "2026-11-06T17:35:26.979Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "bYWJgi9G8Os",
+      "expectedTitle": "Aaye Ho Meri Zindagi Mein",
+      "checkedAt": "2026-11-06T17:35:27.267Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "VAAbKQUJGa4",
+      "expectedTitle": "Ek Chumma Tu Mujhko",
+      "checkedAt": "2026-11-06T17:35:27.572Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "YJUI_IN6PNI",
+      "expectedTitle": "Chaaha Hai Tujhko",
+      "checkedAt": "2026-11-06T17:35:27.873Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Lr7uDm2qNMI",
+      "expectedTitle": "Khal Nayak Hoon Main",
+      "checkedAt": "2026-11-06T17:35:28.177Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "01yGWaKhZ_8",
+      "expectedTitle": "Aashayein",
+      "checkedAt": "2026-11-06T17:35:28.477Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "l-6T4riV1_M",
+      "expectedTitle": "Utha Le Jaoonga",
+      "checkedAt": "2026-11-06T17:35:28.762Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "RQqYw5nJK7A",
+      "expectedTitle": "Tu Dharti Pe Chaahe Jahan Bhi",
+      "checkedAt": "2026-11-06T17:35:29.055Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "pHJ4yX69V_k",
+      "expectedTitle": "Ek Raja Hai Ek Rani Hai",
+      "checkedAt": "2026-11-06T17:35:30.125Z",
+      "status": "playing",
+      "actualTitle": "Ek Raja Hai Ek Rani Hai - Full Video | Ek Rishtaa | Amitabh Bachchan, Rakhee",
+      "actualVideoId": "pHJ4yX69V_k"
+    },
+    {
+      "kind": "video",
+      "id": "uQAv2IwrdXo",
+      "expectedTitle": "Mallika Gandha (From \"Telusu Kada\")",
+      "checkedAt": "2026-11-06T17:35:30.420Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "FeD9pnUuSWs",
+      "expectedTitle": "Neendein Meri Churake",
+      "checkedAt": "2026-11-06T17:35:30.722Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "S1st8FCEgkY",
+      "expectedTitle": "Aankhon Mein Base Ho Tum",
+      "checkedAt": "2026-11-06T17:35:30.997Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "4gibyw0XnUU",
+      "expectedTitle": "Itna Main Chaahoon",
+      "checkedAt": "2026-11-06T17:35:31.323Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "W49bb08RErg",
+      "expectedTitle": "Tumse Milne Ko Dil",
+      "checkedAt": "2026-11-06T17:35:31.646Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "3u6lLWGjFLY",
+      "expectedTitle": "Naina (From \"Crew\")",
+      "checkedAt": "2026-11-06T17:35:32.022Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "E4HtYArLiwc",
+      "expectedTitle": "Pucho Zara Pucho",
+      "checkedAt": "2026-11-06T17:35:32.405Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "4-iYxi9yG6w",
+      "expectedTitle": "Yaaron Sun Lo Zara",
+      "checkedAt": "2026-11-06T17:35:32.685Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "l1lH4y8jC08",
+      "expectedTitle": "Hum Aise Karenge Pyar",
+      "checkedAt": "2026-11-06T17:35:32.978Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "t01dV5JJsPw",
+      "expectedTitle": "Jaana Na Nain Milake",
+      "checkedAt": "2026-11-06T17:35:33.406Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "FNpV3DQWUf8",
+      "expectedTitle": "Aapke Pyaar Mein Hum",
+      "checkedAt": "2026-11-06T17:35:33.671Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "9JYT_dyGW7k",
+      "expectedTitle": "Yeh Bandhan Toh",
+      "checkedAt": "2026-11-06T17:35:33.967Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "x8J8FmysCRw",
+      "expectedTitle": "Bairiyaa",
+      "checkedAt": "2026-11-06T17:35:34.259Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "RHF89v5KIjI",
+      "expectedTitle": "Badal Gayi Hai Yeh Duniya",
+      "checkedAt": "2026-11-06T17:35:34.540Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "_W4Q6SFtHPQ",
+      "expectedTitle": "Main Rang Sharbaton Ka",
+      "checkedAt": "2026-11-06T17:35:34.831Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "3Ns-IT3CTvE",
+      "expectedTitle": "Tere Aane Se",
+      "checkedAt": "2026-11-06T17:35:35.125Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "7BdS3RFs_2s",
+      "expectedTitle": "Chunnari Chunnari",
+      "checkedAt": "2026-11-06T17:35:35.437Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "PZYHgQye74c",
+      "expectedTitle": "Dil Deewana Kehta Hai",
+      "checkedAt": "2026-11-06T17:35:35.737Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Qr0U87JRL6Q",
+      "expectedTitle": "Ek Ladki Hai Ek Ladka Hai",
+      "checkedAt": "2026-11-06T17:35:36.024Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "BSJa1UytM8w",
+      "expectedTitle": "Saiyaara",
+      "checkedAt": "2026-11-06T17:35:36.757Z",
+      "status": "playing",
+      "actualTitle": "Saiyaara Title Song | Ahaan Panday, Aneet Padda | Tanishk Bagchi, Faheem A, Arslan N | Irshad Kamil",
+      "actualVideoId": "BSJa1UytM8w"
+    },
+    {
+      "kind": "video",
+      "id": "cUmUOb7j3dc",
+      "expectedTitle": "Dhun",
+      "checkedAt": "2026-11-06T17:35:37.615Z",
+      "status": "playing",
+      "actualTitle": "Dhun Song | Saiyaara | Ahaan Panday, Aneet Padda | Mithoon | Arijit Singh",
+      "actualVideoId": "cUmUOb7j3dc"
+    },
+    {
+      "kind": "video",
+      "id": "AERdH8Mk238",
+      "expectedTitle": "Tanha Main",
+      "checkedAt": "2026-11-06T17:35:38.638Z",
+      "status": "playing",
+      "actualTitle": "Tanha Main | AMAN | Official Visualiser | Raah Records | New Release",
+      "actualVideoId": "AERdH8Mk238"
+    },
+    {
+      "kind": "video",
+      "id": "DWaZ4MPG7c4",
+      "expectedTitle": "Sahare",
+      "checkedAt": "2026-11-06T17:35:39.944Z",
+      "status": "playing",
+      "actualTitle": "Sahare | New Hindi Romantic Song 2026 | Sushmita Srivastava",
+      "actualVideoId": "DWaZ4MPG7c4"
+    },
+    {
+      "kind": "video",
+      "id": "1Nf8eQ9dkGY",
+      "expectedTitle": "Kaho Naa Pyaar Hai",
+      "checkedAt": "2026-11-06T17:35:40.936Z",
+      "status": "playing",
+      "actualTitle": "Kaho Naa Pyar Hai - Lyrical Video | Hrithik Roshan | Ameesha Patel | Udit Narayan | Alka Yagnik",
+      "actualVideoId": "1Nf8eQ9dkGY"
+    },
+    {
+      "kind": "video",
+      "id": "pDAI7vfjHGo",
+      "expectedTitle": "Main Shayar To Nahin",
+      "checkedAt": "2026-11-06T17:35:41.915Z",
+      "status": "playing",
+      "actualTitle": "Main Shayar To Nahi | Original Recording | Bobby | Dimple | Rishi Kapoor | Laxmikant Pyarelal",
+      "actualVideoId": "pDAI7vfjHGo"
+    },
+    {
+      "kind": "video",
+      "id": "nKjDzvVECfk",
+      "expectedTitle": "Bhanware Ki Gunjan",
+      "checkedAt": "2026-11-06T17:35:43.026Z",
+      "status": "playing",
+      "actualTitle": "Kal Aaj Aur Kal | Aap Yahan Aaye Kisliye | Bhanware Ki Gunjan | Randhir Kapoor | Babita | Raj Kapoor",
+      "actualVideoId": "nKjDzvVECfk"
+    },
+    {
+      "kind": "video",
+      "id": "lxGBhu_5cNc",
+      "expectedTitle": "Mohabbat Bade Kaam Ki Cheez Hai",
+      "checkedAt": "2026-11-06T17:35:43.509Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "video",
+      "id": "Cm2MqoCvTw8",
+      "expectedTitle": "Aage Bhi Jane Na Tu",
+      "checkedAt": "2026-11-06T17:35:43.875Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLE62730E88C2D4556",
+      "expectedTitle": "Daag",
+      "checkedAt": "2026-11-06T17:35:44.944Z",
+      "status": "playing",
+      "actualTitle": "Daag | Official Trailer | Rajesh Khanna, Sharmila Tagore , Raakhee | Yash Chopra | Old Movie Trailer",
+      "actualVideoId": "2pjy6031Dvk"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLE5AAC17E7AAB025B",
+      "expectedTitle": "Kabhi Kabhie",
+      "checkedAt": "2026-11-06T17:35:45.245Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL0E5EF4E788F088A9",
+      "expectedTitle": "Kaala Patthar",
+      "checkedAt": "2026-11-06T17:35:45.551Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL59A2BF76A9EC3A6D",
+      "expectedTitle": "Silsila",
+      "checkedAt": "2026-11-06T17:35:45.896Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLF67E8E00A1DA9E9F",
+      "expectedTitle": "Chandni",
+      "checkedAt": "2026-11-06T17:35:47.367Z",
+      "status": "playing",
+      "actualTitle": "Chandni | Official Trailer | Vinod Khanna | Rishi Kapoor | Sridevi | Waheeda Rehman",
+      "actualVideoId": "KmPvEh4O4tE"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLB36021B85A36C327",
+      "expectedTitle": "Lamhe",
+      "checkedAt": "2026-11-06T17:35:48.508Z",
+      "status": "playing",
+      "actualTitle": "Lamhe | Official Trailer | Anil Kapoor, Sridevi, Anupam Kher, Waheeda Rehman | Yash Chopra",
+      "actualVideoId": "LlTMJ_-2khg"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLF39274874BEB9567",
+      "expectedTitle": "Darr",
+      "checkedAt": "2026-11-06T17:35:49.571Z",
+      "status": "playing",
+      "actualTitle": "Darr | Official Trailer | Shah Rukh Khan, Juhi Chawla, Sunny Deol, Anupam Kher, Tanvi | Yash Chopra",
+      "actualVideoId": "u_5ov9yZj20"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL9C69BEE963348FB8",
+      "expectedTitle": "Dilwale Dulhania Le Jayenge",
+      "checkedAt": "2026-11-06T17:35:50.505Z",
+      "status": "playing",
+      "actualTitle": "Dilwale Dulhania Le Jayenge | 25 Years Weeks Trailer | Shah Rukh Khan, Kajol | Aditya Chopra | DDLJ",
+      "actualVideoId": "oIZ4U21DRlM"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLB8894BA4EF13DA73",
+      "expectedTitle": "Dil To Pagal Hai",
+      "checkedAt": "2026-11-06T17:35:52.267Z",
+      "status": "playing",
+      "actualTitle": "Dil To Pagal Hai | Official Trailer | Shah Rukh Khan, Madhuri Dixit, Karisma Kapoor, Akshay Kumar",
+      "actualVideoId": "Hd2GHab-tjo"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL070E8147E08EBCFB",
+      "expectedTitle": "Mohabbatein",
+      "checkedAt": "2026-11-06T17:35:53.436Z",
+      "status": "playing",
+      "actualTitle": "Mohabbatein | Official Trailer | Amitabh Bachchan, Shah Rukh Khan, Aishwarya Rai | Aditya Chopra",
+      "actualVideoId": "6pbG4aVrs5E"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL2C25F22D9028FB0E",
+      "expectedTitle": "Hum Tum",
+      "checkedAt": "2026-11-06T17:35:54.556Z",
+      "status": "playing",
+      "actualTitle": "Hum Tum Song | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Babul Supriyo | Jatin-Lalit, Prasoon Joshi",
+      "actualVideoId": "94XJ_F4Z71g"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLA0620636734328D4",
+      "expectedTitle": "Veer-Zaara",
+      "checkedAt": "2026-11-06T17:35:55.772Z",
+      "status": "playing",
+      "actualTitle": "Veer-Zaara | Official Trailer | Shah Rukh Khan | Preity Zinta | Rani Mukerji | Yash Chopra",
+      "actualVideoId": "OSaVImLnnsw"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLD5CF6F5DE573933B",
+      "expectedTitle": "Bunty Aur Babli",
+      "checkedAt": "2026-11-06T17:35:56.833Z",
+      "status": "playing",
+      "actualTitle": "Bunty Aur Babli | Musical Trailer | Amitabh Bachchan, Abhishek Bachchan, Rani Mukerji, Aishwarya Rai",
+      "actualVideoId": "IVI4ObUL7Yw"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL2BF727B09E5BC417",
+      "expectedTitle": "Salaam Namaste",
+      "checkedAt": "2026-11-06T17:35:57.196Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL6CE78C1B3F896A41",
+      "expectedTitle": "Dhoom:2",
+      "checkedAt": "2026-11-06T17:35:58.097Z",
+      "status": "playing",
+      "actualTitle": "DHOOM:2 | Official Trailer | Hrithik Roshan, Abhishek Bachchan, Aishwarya Rai, Uday Chopra, Bipasha",
+      "actualVideoId": "oRIIeyIa6nE"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLD0AB96E343585DA1",
+      "expectedTitle": "Fanaa",
+      "checkedAt": "2026-11-06T17:35:58.480Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL0418961D2800A74A",
+      "expectedTitle": "Aaja Nachle",
+      "checkedAt": "2026-11-06T17:35:58.867Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL2733C85E9CFCC71B",
+      "expectedTitle": "Bachna Ae Haseeno",
+      "checkedAt": "2026-11-06T17:36:00.032Z",
+      "status": "playing",
+      "actualTitle": "Bachna Ae Haseeno | Official Trailer | Ranbir Kapoor, Deepika Padukone, Bipasha Basu, Minissha Lamba",
+      "actualVideoId": "ipSKYH-rE6A"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL91A20F9AEEDF08A4",
+      "expectedTitle": "Rab Ne Bana Di Jodi",
+      "checkedAt": "2026-11-06T17:36:00.360Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL97514D9F6551AE52",
+      "expectedTitle": "Tashan",
+      "checkedAt": "2026-11-06T17:36:01.362Z",
+      "status": "playing",
+      "actualTitle": "Tashan Trailer | Akshay Kumar, Saif Ali Khan, Kareena Kapoor, Anil Kapoor | Vijay Krishna Acharya",
+      "actualVideoId": "KEazXPDj7a0"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL50E9659E2471DAD2",
+      "expectedTitle": "New York",
+      "checkedAt": "2026-11-06T17:36:01.739Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL3137530AC0F0E2FC",
+      "expectedTitle": "Band Baaja Baaraat",
+      "checkedAt": "2026-11-06T17:36:02.114Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL2A4FF9A42E16D557",
+      "expectedTitle": "Mere Brother Ki Dulhan",
+      "checkedAt": "2026-11-06T17:36:02.524Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL36F621C258D4F182",
+      "expectedTitle": "Ek Tha Tiger",
+      "checkedAt": "2026-11-06T17:36:03.746Z",
+      "status": "playing",
+      "actualTitle": "10 Years Of Tiger | Salman Khan, Katrina Kaif | Tiger 3 - Releasing Diwali 2023",
+      "actualVideoId": "RSkCY2gE_Nc"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL99FCC69ACDA0769A",
+      "expectedTitle": "Ishaqzaade",
+      "checkedAt": "2026-11-06T17:36:05.154Z",
+      "status": "playing",
+      "actualTitle": "Ishaqzaade - Official Trailer | Arjun Kapoor | Parineeti Chopra",
+      "actualVideoId": "46kTKQ0C2Ek"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLyrUPCH7ysIQNE3wzRL91JPp-CH1tQlyp",
+      "expectedTitle": "Jab Tak Hai Jaan",
+      "checkedAt": "2026-11-06T17:36:06.460Z",
+      "status": "playing",
+      "actualTitle": "Jiya Re Song | Jab Tak Hai Jaan | Shah Rukh Khan, Anushka Sharma | A R Rahman | Gulzar | Neeti Mohan",
+      "actualVideoId": "beEEYmepfsc"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj9vzbe95I3yeg9G4YrIZK3d",
+      "expectedTitle": "Shuddh Desi Romance",
+      "checkedAt": "2026-11-06T17:36:07.924Z",
+      "status": "playing",
+      "actualTitle": "Shuddh Desi Romance Trailer | Sushant Singh Rajput | Rishi Kapoor | Parineeti Chopra | Vaani Kapoor",
+      "actualVideoId": "o2Hle83Plpo"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj8kg7tOcRgY23IXtiqUV-dK",
+      "expectedTitle": "Daawat-e-Ishq",
+      "checkedAt": "2026-11-06T17:36:08.954Z",
+      "status": "playing",
+      "actualTitle": "Daawat-e-Ishq | Official Trailer | Aditya Roy Kapur | Parineeti Chopra | Habib Faisal",
+      "actualVideoId": "rtsHlYO6TUc"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj_MOBSuaEgZZkXwGvQlJLo1",
+      "expectedTitle": "Dum Laga Ke Haisha",
+      "checkedAt": "2026-11-06T17:36:10.226Z",
+      "status": "playing",
+      "actualTitle": "Dum Laga Ke Haisha | Official Trailer | Ayushmann Khurrana | Bhumi Pednekar | Sharat Katariya",
+      "actualVideoId": "lFZpPpSU3k0"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj_-emFy59-dUj1gp2PevTPW",
+      "expectedTitle": "Befikre",
+      "checkedAt": "2026-11-06T17:36:10.583Z",
+      "status": "provider-error",
+      "code": 150,
+      "reason": "Embedding disabled"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj-xTCuqFcCqMrk_2KfUfUSp",
+      "expectedTitle": "Sultan",
+      "checkedAt": "2026-11-06T17:36:11.567Z",
+      "status": "playing",
+      "actualTitle": "Sultan | Video Jukebox | Salman Khan | Anushka Sharma | Vishal & Sheykhar | Irshad Kamil",
+      "actualVideoId": "UVyzpfcsPMs"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj9pYYi2n51J5YiqUblDwIDW",
+      "expectedTitle": "Meri Pyaari Bindu",
+      "checkedAt": "2026-11-06T17:36:12.485Z",
+      "status": "playing",
+      "actualTitle": "Meri Pyaari Bindu | Official Trailer | Ayushmann Khurrana | Parineeti Chopra | Akshay Roy",
+      "actualVideoId": "fTax2lxxAvU"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj_vc9cmjQ9Rov_DVIPa3MsB",
+      "expectedTitle": "Sui Dhaaga - Made In India",
+      "checkedAt": "2026-11-06T17:36:13.659Z",
+      "status": "playing",
+      "actualTitle": "Sui Dhaaga | Official Trailer | Anushka Sharma, Varun Dhawan | Sharat Katariya | Maneesh Sharma",
+      "actualVideoId": "VUe3p23AJMo"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj-4Ipr8fQDq6_LnAZWpUX-J",
+      "expectedTitle": "War",
+      "checkedAt": "2026-11-06T17:36:14.506Z",
+      "status": "playing",
+      "actualTitle": "WAR | Trailer | Hrithik Roshan | Tiger Shroff | Vaani Kapoor | Siddharth Anand | YRF Spy Universe",
+      "actualVideoId": "tQ0mzXRk-oM"
+    },
+    {
+      "kind": "playlist",
+      "id": "PLcVfz1-_0rj-CdaAEYtkA01rQq0IcPxrk",
+      "expectedTitle": "Pathaan",
+      "checkedAt": "2026-11-06T17:36:15.523Z",
+      "status": "playing",
+      "actualTitle": "Pathaan Trailer | Shah Rukh Khan | Deepika Padukone | John Abraham | Siddharth A | YRF Spy Universe",
+      "actualVideoId": "vqu4z34wENw"
+    },
+    {
+      "kind": "playlist",
+      "id": "PL267B942947E27013",
+      "expectedTitle": "Rocket Singh - Salesman of the Year",
+      "checkedAt": "2026-11-06T17:36:16.696Z",
+      "status": "playing",
+      "actualTitle": "Rocket Singh - Salesman of the Year | Official Trailer | Ranbir Kapoor | Shimit Amin",
+      "actualVideoId": "yQKXMw4Lq9E"
+    },
+    {
+      "kind": "native",
+      "id": "Krishna_Madho_Ram_Narayan.ogg",
+      "expectedTitle": "Krishna Madho Ram Narayan",
+      "checkedAt": "2026-11-06T17:36:19.201Z",
+      "status": "playing",
+      "actualTitle": "Krishna Madho Ram Narayan"
+    },
+    {
+      "kind": "native",
+      "id": "विवाह_गीत.webm",
+      "expectedTitle": "Vivah Geet · विवाह गीत",
+      "checkedAt": "2026-11-06T17:36:20.062Z",
+      "status": "playing",
+      "actualTitle": "Vivah Geet · विवाह गीत"
+    },
+    {
+      "kind": "native",
+      "id": "Carnatic_flute.ogg",
+      "expectedTitle": "Carnatic Flute · Mayamalavagowla",
+      "checkedAt": "2026-11-06T17:36:21.542Z",
+      "status": "playing",
+      "actualTitle": "Carnatic Flute · Mayamalavagowla"
+    },
+    {
+      "kind": "native",
+      "id": "Aan_Baan_Jiya_Mein_Lago.ogg",
+      "expectedTitle": "Aan Baan Jiya Mein Lago",
+      "checkedAt": "2026-11-06T17:36:23.230Z",
+      "status": "playing",
+      "actualTitle": "Aan Baan Jiya Mein Lago"
+    },
+    {
+      "kind": "native",
+      "id": "Thumari_By_Gauhar_Jaan_Recorded_in_1905.ogg",
+      "expectedTitle": "Thumri · Gauhar Jaan, 1905",
+      "checkedAt": "2026-11-06T17:36:24.995Z",
+      "status": "playing",
+      "actualTitle": "Thumri · Gauhar Jaan, 1905"
+    },
+    {
+      "kind": "native",
+      "id": "Hai_Gokul_Ghar_Ke_Chora_-_Khyal_Multani.ogg",
+      "expectedTitle": "Hai Gokul Ghar Ke Chora",
+      "checkedAt": "2026-11-06T17:36:27.183Z",
+      "status": "playing",
+      "actualTitle": "Hai Gokul Ghar Ke Chora"
+    },
+    {
+      "kind": "native",
+      "id": "Jangala_Kakhano_Posh_Meneng.ogg",
+      "expectedTitle": "Jangala Kakhano Posh Meneng",
+      "checkedAt": "2026-11-06T17:36:29.059Z",
+      "status": "playing",
+      "actualTitle": "Jangala Kakhano Posh Meneng"
+    },
+    {
+      "kind": "native",
+      "id": "Sitar_sample_yaman.ogg",
+      "expectedTitle": "Sitar · Raga Yaman",
+      "checkedAt": "2026-11-06T17:36:30.064Z",
+      "status": "playing",
+      "actualTitle": "Sitar · Raga Yaman"
+    }
+  ]
+}
