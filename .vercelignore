@@ -1,0 +1,16 @@
+metadata-cache/
+.local-data/
+__pycache__/
+*.pdf
+*.jpg
+*.py
+*.ps1
+*.cjs
+*.mjs
+!stamp-assets.cjs
+*.md
+test-all-features.mjs
+*.json
+!package.json
+!vercel.json
+!dist/**
